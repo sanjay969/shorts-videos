@@ -21,7 +21,7 @@ Data so far (insights.md): US viewers watch longer (38 s vs 28 s), US-rooted sto
 
 1. **Topic mix every day:** 2 US-rooted mysteries / strange true stories plus 1 timely US hook (holiday, news, anniversary this week). Never 3 of the same theme (no more single-person "pinned" days unless the owner pins them).
 2. **First 1 second decides everything:** the strangest fact with a number, spoken and on screen, and frame 1 already in motion. No intro, no title card.
-3. **Retention:** 20-30 s, a visual change every 1-2 s, captions on every word, and the last line loops into the first so the replay counts.
+3. **Retention:** 20-30 s, a visual change every 1-2 s, captions on every word. The last spoken sentence is always COMPLETE (owner, 29 Nov 2026); the replay loop is done with the picture (last shot returns to the cover framing), never by cutting the sentence.
 4. **Comment bait:** the description and the last on-screen beat ask one simple either/or question ("Would you have brought him back?"). Comments push Shorts in the feed.
 5. **Subscriber conversion:** one 2-second subscribe beat at ~70%, phrased as a promise ("Follow for a new unsolved case every night"), never at the start.
 6. **Series identity:** keep the same character style, caption style and music bed, so a viewer recognises the channel in 1 frame.
@@ -111,7 +111,7 @@ Root causes found on 28 Nov: Shorts were rendered at 24 fps and the share copy w
       `cp -r kit/tall-tale/{tools,src,index.html,sheet.html} ~/faceless-shorts/<slug>/`
       The kit has the extra props, sea.js, town.js, winter.js and sky.js. See `kit/examples/*.shots.js` for full shot lists to learn from (don't copy them).
    2. Write script.json:
-      - 20–30 s total (the last line leads back into the first so it loops)
+      - 20–30 s total; the last line is a complete sentence with ~0.6 s after it (`"outro": 0.6`), and the last shot returns to the cover framing so the picture loops
       - the first line (0–1.5 s) is the most shocking fact or a direct question; no intro
       - 10–14 short lines, one short subscribe prompt ~70% through
       - voice `af_heart` (female voice, owner preference; never am_michael)
@@ -175,3 +175,4 @@ Build and long jobs: read `plan/next-build.json` first and follow its `shorts`, 
 7. (29 Nov) Length: Shorts 20-28 s (all 28 Nov Shorts were 22-26 s; keep it).
 8. (29 Nov) The long job pushes the long before 8:00 PM ET so it uploads in the 8:15 PM ET slot, not after the last Short.
 9. (29 Nov pm) Part 1 / Part 2 titles keep the WIN pattern: ordinary people + a concrete number or $ (e.g. "It Chased Their Car at 100 MPH (Part 1)"). Evidence: 28 Nov meteorite $500 = 1,050 views in 8 h vs "27 Men Vanished..." 347 in 9.6 h.
+10. (29 Nov, OWNER DECISION, Sanjay: "end full baat nai ho pa rhi") The last spoken line of every Short is a COMPLETE sentence with ~0.6 s of breath after it (script.json "outro": 0.6). Never end mid-sentence or on a hanging word ("because", "and", "until"). This replaces the old "last line leads straight back into the first line" loop rule everywhere, including the build prompt's retention rule. Loop with the picture instead: the last shot returns to the cover framing. Evidence: 29 Nov series Short ended "...don't try it, because" and the owner flagged it as cut off.
