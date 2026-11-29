@@ -1,0 +1,26 @@
+{
+ "voice": "af_heart",
+ "speed": 1.15,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "What Happens If You Don't Sleep for 11 Days",
+ "hi": ["lying", "sick", "forgot", "person.", "pinball.", "fine,", "awake", "remember"],
+ "sources": [
+  "Wikipedia, 'Randy Gardner sleep deprivation experiment': 17-year-old Point Loma High School student, San Diego, Dec 1963-Jan 1964, 11 days 25 minutes (264.4 h), science fair project; monitored by Stanford's William C. Dement and Navy Lt. Cmdr. John J. Ross; Ross reported moodiness, concentration and memory problems, paranoia and hallucinations; on day 10 he beat Dement at pinball; asked to subtract 7 repeatedly from 100 he stopped at 65 and said he had forgotten what he was doing; slept 14 h 46 min afterwards; follow-up sleep tests normal",
+  "NPR, 'Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record' (Jan 28, 2024): began Dec 28, 1963, ended Jan 8, 1964, 264 hours; three days in he had nausea and trouble remembering things; slept 14 hours; 'medically perfectly healthy'; insomnia decades later",
+  "IFLScience, 'A boy went without sleep for an 11-day school project and hallucinations kicked in' (Ross's account: on day 4 he mistook a street sign for a person)",
+  "Guinness World Records (2023): no longer monitors the record because of the health risks"
+ ],
+ "lines": [
+  {"text": "A seventeen-year-old stayed awake for eleven days, and by day four, his brain started lying to him.", "caps": "A | 17-year-old~seventeen-year-old | stayed | awake | for | 11 days,~eleven | and by | day 4,~four | his brain | started | *lying | to him."},
+  {"text": "San Diego, 1963, a science fair project.", "caps": "San Diego, | 1963,~nineteen | a science | fair | project."},
+  {"text": "Day three, he couldn't remember things.", "caps": "Day 3,~three | he couldn't | *remember | things."},
+  {"text": "Day four, a street sign became a person.", "caps": "Day 4,~four | a street | sign | became | a *person."},
+  {"text": "But on day ten, he still beat a sleep scientist at pinball.", "caps": "But on | day 10,~ten | he still | beat | a sleep | scientist | at *pinball."},
+  {"text": "Day eleven, counting down from a hundred by sevens, he stopped at sixty-five, and forgot why.", "caps": "Day 11,~eleven | counting | down | from 100~hundred | by 7s,~sevens | he stopped | at 65,~sixty-five | and *forgot | why."},
+  {"text": "Follow for tomorrow's what-if.", "caps": "Follow | for | tomorrow's | what-if."},
+  {"text": "He slept fourteen hours and woke up fine, but please, don't try it, because", "caps": "He slept | 14 hours~fourteen | and woke | up *fine, | but | please, | don't | try it, | because", "gap": 0.05}
+ ]
+}

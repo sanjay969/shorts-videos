@@ -1,5 +1,342 @@
 [
  {
+  "file": "1-sleep-11-days.mp4",
+  "cover": "1-sleep-11-days.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If You Don't Sleep for 11 Days",
+  "title_options": [
+   "What Happens If You Don't Sleep for 11 Days",
+   "What Happens If You Stay Awake for 264 Hours",
+   "What Happens If You Skip Sleep for 11 Days?",
+   "What Happens If a Teen Stays Awake 11 Days",
+   "What Happens If You Never Sleep? Day 11"
+  ],
+  "cover_text": "11 DAYS AWAKE",
+  "hook": "A seventeen-year-old stayed awake for eleven days, and by day four, his brain started lying to him.",
+  "mid_hook": "But on day ten, he still beat a sleep scientist at pinball.",
+  "loop_line": "He slept fourteen hours and woke up fine, but please, don't try it, because -> (loops to) a seventeen-year-old stayed awake for eleven days...",
+  "est_seconds": 27.6,
+  "drone_shots": 1,
+  "description": "In 1963 a San Diego high-school student stayed awake for 11 days for a science fair project. By day four a street sign turned into a person. Could you last even three days? #whatif #science #sleep #truestory #shorts",
+  "tags": [
+   "what happens if you don't sleep",
+   "randy gardner",
+   "11 days awake",
+   "sleep deprivation",
+   "what if",
+   "science",
+   "true story"
+  ],
+  "voice": "Kokoro af_heart x1.15",
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "plan_why": "Afternoon check: body what-if is still the best sub converter (Thanksgiving what-if 3,092 views, 3 subs, 20-26 Nov). Number in title (11 days) matches the WIN pattern. Series episode under the fixed 'What Happens If You…' title start. Re-verify facts (Wikipedia 'Randy Gardner sleep deprivation experiment', NPR 28 Jan 2024).",
+  "plan_change": "none: plan title, hook and cover_text used as written (hook spoken as 'seventeen ... eleven days'; 'straight' dropped for time).",
+  "fix_rules_applied": [
+   "Rule 1 sign-off: Short 1 (series) speaks 'Follow for tomorrow's what-if' (series wording from the build prompt) with a FOLLOW FOR MORE button beat as the end card, right before the payoff; Short 2 (Part 1) ends 'Part 2 tomorrow. Follow so you don't miss it.' with PART 2 / TOMORROW + FOLLOW button (no outro card added after the loop, per the build prompt).",
+   "Rule 2: 'slot' field written in every entry (series / part 1; trailer entry kept).",
+   "Rule 3: Part 1 title ends '(Part 1)'; last 3 s are an unresolved cliffhanger (Dec 15, 1967, rush hour, red eyes on the bridge tower), no loop; Part 2 tomorrow = same stem + '(Part 2)' with a 2-s 'Yesterday:' recap.",
+   "Rule 4/9: titles carry a concrete number about ordinary people ('11 Days', '100 MPH' + two young couples).",
+   "Rule 5: cover text max 3 words: '11 DAYS AWAKE' (3), 'IT KEPT UP' (3).",
+   "Rule 6: trailer 3-flight19-trailer.mp4 already in the folder, so only slots 1 and 2 were built (3 Shorts total).",
+   "Rule 7: lengths 27.6 s and 28.3 s (inside the 18-30 s build-prompt range; Mothman is 0.3 s over the analysis 28 s guide because the cliffhanger + Part 2 line needed the time).",
+   "Rule 8: long-job rule, not applicable to this build."
+  ],
+  "sources": [
+   "en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+   "npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "iflscience.com (day-4 street sign hallucination, Ross's account)"
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 0,
+     "visual_quality": 0,
+     "animation_smoothness": 0,
+     "pacing": 7,
+     "caption_readability": 0,
+     "voice_sound": 0,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "first draft 101 words / ~33 s",
+     "'San Diego, 1963' line felt like filler",
+     "loop line claimed he 'still holds the record' (not true after unmonitored attempts)"
+    ],
+    "fixed": [
+     "cut to 84 words, 27.6 s",
+     "kept place/date but merged with 'a science fair project'",
+     "loop line rewritten to 'please, don't try it, because' -> line 1"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 6,
+     "visual_quality": 7,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "cover red circle on his forehead, hook text over his head",
+     "people cut off at frame edges in S05, S06, S09, S10, S11",
+     "sleeping Randy hidden behind the 2D clock",
+     "drone opened on flat box rooftops",
+     "number rows over his face"
+    ],
+    "fixed": [
+     "cover reframed (face big, circle on eyes, text above)",
+     "re-aimed 5 shots between the people / wider lens",
+     "clock moved beside the bed, head visible",
+     "drone starts lower along the street (facades, palms)",
+     "numbers smaller and higher"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft video",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "cover held 1.6 s with only a slow push",
+     "numbers overlapped the wall calendar",
+     "'14 HOURS' label duplicated the caption",
+     "science fair shot cropped both people"
+    ],
+    "fixed": [
+     "punch-in + thud on 'awake'",
+     "wall calendar hidden in the counting shots",
+     "label removed",
+     "wider fair framing"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "D final file",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 9,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "motion_check on the final: DEAD 16.4-17.5 s (start of the day-11 shot)"
+    ],
+    "fixed": [
+     "added DAY 11 slam, yawn-stretch and an orbit; re-rendered 16.4-19.47 s at full quality and spliced it in; motion_check clean"
+    ]
+   }
+  ],
+  "final_scores": {
+   "hook_0_1s": 8,
+   "frame1_cover": 9,
+   "visual_quality": 8,
+   "animation_smoothness": 8,
+   "pacing": 8,
+   "caption_readability": 8,
+   "voice_sound": 8,
+   "story_payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "factual_accuracy": 8
+  }
+ },
+ {
+  "file": "2-mothman-p1.mp4",
+  "cover": "2-mothman-p1.cover.jpg",
+  "slot": "part 1",
+  "title": "It Chased Their Car at 100 MPH (Part 1)",
+  "title_options": [
+   "It Chased Their Car at 100 MPH (Part 1)",
+   "They Floored It to 100 MPH. It Kept Up (Part 1)",
+   "What Kept Pace With Their Car at 100 MPH? (Part 1)",
+   "4 Friends, 100 MPH and Red Eyes (Part 1)",
+   "The Red-Eyed Thing on Route 62 (Part 1)"
+  ],
+  "cover_text": "IT KEPT UP",
+  "hook": "Two young couples floored it to a hundred miles an hour, and the thing with red eyes kept up.",
+  "mid_hook": "And they weren't the only ones.",
+  "loop_line": "none (Part 1 cliffhanger): 'Then, on December fifteenth, 1967, at rush hour... Part 2 tomorrow. Follow so you don't miss it.'",
+  "est_seconds": 28.3,
+  "drone_shots": 3,
+  "part2": {
+   "date_et": "2026-11-30",
+   "slot": 2,
+   "title": "It Chased Their Car at 100 MPH (Part 2)",
+   "topic": "Silver Bridge collapse, Point Pleasant WV, Dec 15 1967 (46 dead) and why people linked it to the sightings; open with a 2-s 'Yesterday:' recap"
+  },
+  "description": "West Virginia, November 1966: two young couples said a 7-foot winged thing with glowing red eyes chased their car past the old TNT area. About 100 people reported it. What do you think they saw? Part 2 tomorrow. #mystery #truestory #mothman #unsolved #shorts",
+  "tags": [
+   "mothman",
+   "point pleasant",
+   "west virginia mystery",
+   "tnt area",
+   "1966",
+   "true story",
+   "unsolved mystery"
+  ],
+  "voice": "Kokoro af_heart x1.2",
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "plan_why": "Changed title this afternoon: last night's only WIN was ordinary people + a concrete number ('Why She Paid $500 for the Rock That Hit Her' 1,050 public views in 8 h) while titles without a person/number lagged ('27 Men Vanished Off Florida in One Night' 347 in 9.6 h). Mothman = strange true US story told as REPORTED sightings (Nov 15 1966, Scarberry/Mallette couples near the TNT area, Point Pleasant WV; ~100 mph per History.com). Part 1 cliffhanger: 'Then, on Dec 15, 1967, at rush hour...'. End with 'Part 2 tomorrow. Follow so you don't miss it.' Part 2 = tomorrow's slot 2: 'It Chased Their Car at 100 MPH (Part 2)' = Silver Bridge collapse, 46 dead.",
+  "plan_change": "none: plan title, hook and cover_text used as written (hook spoken with 'a hundred').",
+  "fix_rules_applied": [
+   "Rule 1 sign-off: Short 1 (series) speaks 'Follow for tomorrow's what-if' (series wording from the build prompt) with a FOLLOW FOR MORE button beat as the end card, right before the payoff; Short 2 (Part 1) ends 'Part 2 tomorrow. Follow so you don't miss it.' with PART 2 / TOMORROW + FOLLOW button (no outro card added after the loop, per the build prompt).",
+   "Rule 2: 'slot' field written in every entry (series / part 1; trailer entry kept).",
+   "Rule 3: Part 1 title ends '(Part 1)'; last 3 s are an unresolved cliffhanger (Dec 15, 1967, rush hour, red eyes on the bridge tower), no loop; Part 2 tomorrow = same stem + '(Part 2)' with a 2-s 'Yesterday:' recap.",
+   "Rule 4/9: titles carry a concrete number about ordinary people ('11 Days', '100 MPH' + two young couples).",
+   "Rule 5: cover text max 3 words: '11 DAYS AWAKE' (3), 'IT KEPT UP' (3).",
+   "Rule 6: trailer 3-flight19-trailer.mp4 already in the folder, so only slots 1 and 2 were built (3 Shorts total).",
+   "Rule 7: lengths 27.6 s and 28.3 s (inside the 18-30 s build-prompt range; Mothman is 0.3 s over the analysis 28 s guide because the cliffhanger + Part 2 line needed the time).",
+   "Rule 8: long-job rule, not applicable to this build."
+  ],
+  "sources": [
+   "smithsonianmag.com/blogs/smithsonian-center-folklife-cultural-heritage/2021/10/21/mothman-point-pleasant-west-virginia/",
+   "history.com/articles/mothman-legend"
+  ],
+  "note": "Told as what the witnesses reported, not as fact. Original winged silhouette, generic toons.",
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook_0_1s": 9,
+     "frame1_cover": 0,
+     "visual_quality": 0,
+     "animation_smoothness": 0,
+     "pacing": 7,
+     "caption_readability": 0,
+     "voice_sound": 0,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 7
+    },
+    "problems_found": [
+     "31 s first take",
+     "'chased them toward town' and witness claims stated as fact"
+    ],
+    "fixed": [
+     "trimmed to 28.3 s at x1.2",
+     "'They said it rose up like a helicopter' + description says 'reported'"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook_0_1s": 9,
+     "frame1_cover": 3,
+     "visual_quality": 4,
+     "animation_smoothness": 7,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "cover: creature invisible, headlight glare white-out",
+     "whole night set too dark, drone shots near black",
+     "creature vanished in the high drone chase (cut-out seen from above)",
+     "red eyes hidden behind the head",
+     "newspaper masthead clipped, people grid red over the 100 label"
+    ],
+    "fixed": [
+     "cover rebuilt: creature big behind the car, glare cut",
+     "brighter moon/hemi, lighter fog/greens, exposure up",
+     "lower drone + tilted, bigger cut-out",
+     "eye sprites depthTest off, offset forward",
+     "masthead shortened, grid white, label moved"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft video",
+    "scores": {
+     "hook_0_1s": 9,
+     "frame1_cover": 7,
+     "visual_quality": 7,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "eyes merged into one red blob (cover + close-up)",
+     "last 1.2 s DEAD (motion_check)",
+     "people grid overlapped ~100 label"
+    ],
+    "fixed": [
+     "per-shot eye scale (0.9 cover, 0.4 close-up)",
+     "bigger pull-back + roll on the bridge, pulsing eyes and text",
+     "smaller grid, label below"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "D final file",
+    "scores": {
+     "hook_0_1s": 9,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [],
+    "fixed": [],
+    "note": "1440x2560, 30 fps, MBLUR=2, 28.35 s, -13.6 LUFS, motion_check clean, thumbnail readable at 180 px"
+   }
+  ],
+  "final_scores": {
+   "hook_0_1s": 9,
+   "frame1_cover": 8,
+   "visual_quality": 8,
+   "animation_smoothness": 8,
+   "pacing": 8,
+   "caption_readability": 8,
+   "voice_sound": 8,
+   "story_payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "factual_accuracy": 8
+  }
+ },
+ {
   "file": "3-flight19-trailer.mp4",
   "cover": "3-flight19-trailer.cover.jpg",
   "slot": "trailer",

@@ -1,0 +1,65 @@
+{
+ "voice": "af_heart",
+ "speed": 1.2,
+ "lead": 0.05,
+ "outro": 0.5,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "It Chased Their Car at 100 MPH (Part 1)",
+ "hi": [
+  "kept",
+  "red",
+  "eyes.",
+  "helicopter,",
+  "mothman.",
+  "rush",
+  "part"
+ ],
+ "sources": [
+  "Smithsonian Center for Folklife and Cultural Heritage / Smithsonian Magazine (Oct 21, 2021), 'Mothman, Point Pleasant, West Virginia': Nov 15, 1966, Roger and Linda Scarberry and Steve and Mary Mallette near the abandoned armory and power plant on State Route 62; a figure six to seven feet tall with eyes that shone bright red in the headlights; it 'rose up like a helicopter'; their car reached a hundred miles per hour and the creature followed, easily keeping pace",
+  "History.com, 'The Mothman legend' (Oct 2026): the two couples near the abandoned World War II ammunition plant known as the 'TNT Area', about 7 miles north of Point Pleasant; large red glowing eyes; an Athens Messenger editor dubbed it 'Mothman'; an estimated 100 sightings reported; the Silver Bridge collapsed on December 15, 1967, 46 people died",
+  "Presented as REPORTED sightings (what the witnesses said), not as fact. Part 2 (Nov 30) covers the Silver Bridge collapse and why people linked the two."
+ ],
+ "lines": [
+  {
+   "text": "Two young couples floored it to a hundred miles an hour, and the thing with red eyes kept up.",
+   "caps": "Two young | couples | floored it | to 100~hundred | miles an hour, | and the | thing | with red | eyes | *kept | up."
+  },
+  {
+   "text": "West Virginia, November 1966.",
+   "caps": "West | Virginia, | November | 1966.~nineteen"
+  },
+  {
+   "text": "They were passing an old World War Two TNT plant,",
+   "caps": "They were | passing | an old | World War II~world | TNT~tnt | plant,"
+  },
+  {
+   "text": "when their headlights hit something.",
+   "caps": "when their | headlights | hit | something."
+  },
+  {
+   "text": "Six or seven feet tall, wings, and glowing red eyes.",
+   "caps": "6 or 7~six | feet | tall, | wings, | and glowing | red | eyes."
+  },
+  {
+   "text": "They said it rose up like a helicopter, and chased them.",
+   "caps": "They said | it rose | up | like a | helicopter, | and | chased | them."
+  },
+  {
+   "text": "And they weren't the only ones.",
+   "caps": "And they | weren't | the only | ones."
+  },
+  {
+   "text": "About a hundred people reported it. The papers called it Mothman.",
+   "caps": "About | 100~hundred | people | reported | it. | The papers | called it | Mothman."
+  },
+  {
+   "text": "Then, on December fifteenth, 1967, at rush hour...",
+   "caps": "Then, | on | Dec 15,~december | 1967,~nineteen | at *rush | hour..."
+  },
+  {
+   "text": "Part 2 tomorrow. Follow so you don't miss it.",
+   "caps": "Part 2~part | tomorrow. | Follow | so you | don't | miss it."
+  }
+ ]
+}
