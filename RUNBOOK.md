@@ -170,7 +170,8 @@ Build and long jobs: read `plan/next-build.json` first and follow its `shorts`, 
 2. (29 Nov) Every meta.json entry has a "slot" field: series / true story / part 1 / part 2 / trailer.
 3. (29 Nov) Part 1: title ends "(Part 1)", last 2 s = unresolved cliffhanger (no loop). Part 2 (next day, slot 2): same title stem + "(Part 2)", opens with a 2-s "Yesterday:" recap, then pays off and loops.
 4. (29 Nov) Title = concrete number or $ amount + a personal "why" twist about one ordinary person, under 50 chars.
-5. (29 Nov) Cover text max 3 words.
+5. (29 Nov) Cover text max 3 words, trailer Shorts included (29 Nov trailer had 4: "5 BOMBERS GOT LOST"). Long job checks the word count before pushing.
 6. (29 Nov) If the long job already queued a trailer Short for an ET date, the daily build only fills the missing slots (max 3 Shorts per date).
 7. (29 Nov) Length: Shorts 20-28 s (all 28 Nov Shorts were 22-26 s; keep it).
 8. (29 Nov) The long job pushes the long before 8:00 PM ET so it uploads in the 8:15 PM ET slot, not after the last Short.
+9. (29 Nov pm) Part 1 / Part 2 titles keep the WIN pattern: ordinary people + a concrete number or $ (e.g. "It Chased Their Car at 100 MPH (Part 1)"). Evidence: 28 Nov meteorite $500 = 1,050 views in 8 h vs "27 Men Vanished..." 347 in 9.6 h.
