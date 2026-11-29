@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T03:39:43.603641Z",
+ "generated_utc": "2026-11-29T08:39:56.994652Z",
  "errors": [],
  "channel": {
-  "viewCount": "42719",
-  "subscriberCount": "46",
+  "viewCount": "42863",
+  "subscriberCount": "47",
   "hiddenSubscriberCount": false,
-  "videoCount": "42"
+  "videoCount": "39"
  },
  "videos_public": [
   {
@@ -13,7 +13,7 @@
    "title": "What Really Happened to Flight 19? 27 Men, No Trace",
    "published": "2026-11-29T03:11:19Z",
    "duration": "PT8M34S",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -22,26 +22,26 @@
    "title": "He Walked Into a Bar and Never Walked Out",
    "published": "2026-11-29T02:01:32Z",
    "duration": "PT26S",
-   "views": 52,
-   "likes": 2,
-   "comments": 0
+   "views": 430,
+   "likes": 6,
+   "comments": 1
   },
   {
    "id": "rp5uMPV4gvI",
    "title": "Why She Paid $500 for the Rock That Hit Her",
    "published": "2026-11-29T00:31:34Z",
    "duration": "PT23S",
-   "views": 742,
-   "likes": 17,
-   "comments": 0
+   "views": 1050,
+   "likes": 16,
+   "comments": 1
   },
   {
    "id": "GXnKlS_62-w",
    "title": "27 Men Vanished Off Florida in One Night",
    "published": "2026-11-28T23:01:17Z",
    "duration": "PT27S",
-   "views": 111,
-   "likes": 1,
+   "views": 347,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -67,7 +67,7 @@
    "title": "The JFK Witness No One Ever Found",
    "published": "2026-11-27T09:36:48Z",
    "duration": "PT29S",
-   "views": 294,
+   "views": 302,
    "likes": 5,
    "comments": 0
   },
@@ -76,7 +76,7 @@
    "title": "Why She Built Stairs Into the Ceiling",
    "published": "2026-11-27T09:35:48Z",
    "duration": "PT31S",
-   "views": 1107,
+   "views": 1112,
    "likes": 17,
    "comments": 0
   },
@@ -86,7 +86,7 @@
    "published": "2026-11-27T09:35:07Z",
    "duration": "PT30S",
    "views": 989,
-   "likes": 9,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -276,7 +276,7 @@
    "duration": "PT55S",
    "views": 1332,
    "likes": 21,
-   "comments": 1
+   "comments": 2
   },
   {
    "id": "Njl5w5xBTBA",
@@ -1436,7 +1436,7 @@
   "rows": [
    [
     "SHORTS",
-    12773
+    12748
    ],
    [
     "YT_SEARCH",
@@ -1779,6 +1779,22 @@
  },
  "recent_comments": [
   {
+   "thread_id": "Ugx76iX0_VVoL-2gayN4AaABAg",
+   "video_id": "Razs_4cSFqs",
+   "author": "@RedactHour",
+   "text": "Cameras covered every exit. What do you think happened to Brian?",
+   "published": "2026-11-29T03:44:16Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgxHTM1mOvxAN7-PkXp4AaABAg",
+   "video_id": "rp5uMPV4gvI",
+   "author": "@RedactHour",
+   "text": "Who should have kept the meteorite: Ann, or the landlady who owned the house? \ud83e\udd14",
+   "published": "2026-11-29T03:44:16Z",
+   "replies": 0
+  },
+  {
    "thread_id": "Ugz8Ya_bIyjWfEYFNaV4AaABAg",
    "video_id": "R-dVnvXFZhY",
    "author": "@jebeabrigoso3669",
@@ -1824,7 +1840,7 @@
    "author": "@Reflexo_17",
    "text": "Yea the capten should be executet for that \ud83d\ude24",
    "published": "2026-11-19T17:26:00Z",
-   "replies": 0
+   "replies": 1
   },
   {
    "thread_id": "UgyKWvK1ZH8AhpYL6U94AaABAg",
