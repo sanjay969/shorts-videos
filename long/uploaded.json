@@ -45,10 +45,13 @@
     "date": "2026-11-29",
     "file": "long/2026-11-29/flight19-what-happened.mp4",
     "title": "What Really Happened to Flight 19? 27 Men, No Trace",
-    "video_id": null,
-    "url": null,
+    "video_id": "9Jwr3x4zOfc",
+    "url": "https://www.youtube.com/watch?v=9Jwr3x4zOfc",
     "privacy_intended": "public",
     "made_for_kids": false,
-    "duration_s": 513.04
+    "duration_s": 513.04,
+    "privacy": "public",
+    "via": "github-actions",
+    "uploaded_at": "2026-11-29T03:10:43Z"
   }
 ]
