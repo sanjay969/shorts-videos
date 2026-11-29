@@ -220,7 +220,7 @@ export function buildShots(E) {
   { const st = W('please', 7) - 0.12;
     add({ id: 'S16', at: st, note: 'loop: Randy wags a finger at the viewer (DON\'T TRY IT); the room drops back to night and the camera pushes in, ending on the cover framing', draw(lt, d, t, blit) {
       const k = eio(clamp(lt / d)); denOnly(randy); const night = clamp((lt - d * 0.45) / (d * 0.3)); D.morning(1 - night); D.cal.set(night > 0.5 ? 11 : 12, night > 0.5 ? 1 : 0); D.clk.set(3.2); D.pin.update(t);
-      randy.at(0.5, 0, -3.7); randy.set({ mood: night > 0.5 ? 'shock' : 'angry', armR: [95 + Math.sin(t * 14) * 12, -40], armL: [20, 10], blink: blink(t), talk: night > 0.5 ? 0 : talk(t), bob: breathe(t) });
+      randy.at(0.5, 0, -3.7); const done = t > Le(7); randy.set({ mood: done ? 'shock' : 'angry', armR: done ? [70, -60] : [95 + Math.sin(t * 14) * 12, -40], holdR: done ? CUP : undefined, v: done ? 'cup' : 'n', armL: done ? [30, -20] : [20, 10], blink: done ? 0 : blink(t), talk: done ? 0 : talk(t), bob: breathe(t) });
       shoot(ds, [randy], V3(lerp(1.0, 0.55, k), lerp(1.55, 1.72, k), lerp(-0.6, -2.05, k)), null, V3(lerp(0.55, 0.5, k), lerp(1.42, 1.5, k), -3.7), null, 0, { ...LKn, fov: lerp(52, 50, k), aperture: 0.00012 });
       blit(); zoomBlur(GL(), clamp((lt - d * 0.6) / (d * 0.4)) * 0.7, { cy: 900 }); topShade(0.45 + night * 0.1);
       pill("DON'T TRY IT", lt / 0.25, 330, 'rgba(200,40,58,0.92)', 70);

@@ -14,8 +14,8 @@
   "cover_text": "11 DAYS AWAKE",
   "hook": "A seventeen-year-old stayed awake for eleven days, and by day four, his brain started lying to him.",
   "mid_hook": "But on day ten, he still beat a sleep scientist at pinball.",
-  "loop_line": "He slept fourteen hours and woke up fine, but please, don't try it, because -> (loops to) a seventeen-year-old stayed awake for eleven days...",
-  "est_seconds": 27.6,
+  "loop_line": "He slept fourteen hours and woke up fine. But please, never try this yourself. (complete last sentence; the picture still returns to the cover framing for the replay)",
+  "est_seconds": 28.2,
   "drone_shots": 1,
   "description": "In 1963 a San Diego high-school student stayed awake for 11 days for a science fair project. By day four a street sign turned into a person. Could you last even three days? #whatif #science #sleep #truestory #shorts",
   "tags": [
@@ -152,6 +152,16 @@
     ],
     "fixed": [
      "added DAY 11 slam, yawn-stretch and an orbit; re-rendered 16.4-19.47 s at full quality and spliced it in; motion_check clean"
+    ]
+   },
+   {
+    "pass": 4,
+    "stage": "owner feedback",
+    "problems_found": [
+     "Sanjay (29 Nov): the ending felt cut off ('...don't try it, because' did not finish the sentence)"
+    ],
+    "fixed": [
+     "last line rewritten as a complete sentence, voice re-made, 23.1 s to the end re-rendered at full quality (30 fps, MBLUR=2) and spliced in; 28.2 s, -14.0 LUFS, motion_check clean"
     ]
    }
   ],
