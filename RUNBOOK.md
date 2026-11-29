@@ -163,3 +163,14 @@ Root causes found on 28 Nov: Shorts were rendered at 24 fps and the share copy w
    Note: `publish_at` only works for YouTube Partner accounts, so upload as public directly.
 4. Immediately `git pull --rebase`, add the video ID to `queue/YYYY-MM-DD/uploaded.json`, commit and push (retry on conflict). Upload only ONE short per run.
 5. Report a short Hinglish summary: title and watch link. If the queue is missing or all are uploaded, upload nothing and say so.
+
+## AUTO-FIX RULES (written by the daily analysis job; max 15, newest data wins)
+Build and long jobs: read `plan/next-build.json` first and follow its `shorts`, `long` and `fix_rules`. These rules are standing until the analysis job replaces them.
+1. (29 Nov) Every Short ends with the spoken sign-off "Follow for one strange true story every night" + end card. A Part 1 ends with "Part 2 tomorrow. Follow so you don't miss it." instead. Evidence: 25-26 Nov 0 subs on 3,378 views despite 94% avg view.
+2. (29 Nov) Every meta.json entry has a "slot" field: series / true story / part 1 / part 2 / trailer.
+3. (29 Nov) Part 1: title ends "(Part 1)", last 2 s = unresolved cliffhanger (no loop). Part 2 (next day, slot 2): same title stem + "(Part 2)", opens with a 2-s "Yesterday:" recap, then pays off and loops.
+4. (29 Nov) Title = concrete number or $ amount + a personal "why" twist about one ordinary person, under 50 chars.
+5. (29 Nov) Cover text max 3 words.
+6. (29 Nov) If the long job already queued a trailer Short for an ET date, the daily build only fills the missing slots (max 3 Shorts per date).
+7. (29 Nov) Length: Shorts 20-28 s (all 28 Nov Shorts were 22-26 s; keep it).
+8. (29 Nov) The long job pushes the long before 8:00 PM ET so it uploads in the 8:15 PM ET slot, not after the last Short.

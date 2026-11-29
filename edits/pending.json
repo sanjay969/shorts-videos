@@ -1,1 +1,9 @@
-[]
+[
+ {"op": "playlist_add", "playlist_title": "Unsolved American Mysteries", "video_ids": ["9Jwr3x4zOfc", "GXnKlS_62-w", "Razs_4cSFqs", "BJDfXIyBmNE", "GXvDPcpOkHU"]},
+ {"op": "playlist_add", "playlist_title": "Strange True History", "video_ids": ["rp5uMPV4gvI", "gL7PGV1eOUI", "-wP4No1l0wc", "VRKBvkMlwn0", "1bThWQbjIa4", "uta1Ader5SM", "KE_ab8u98hA", "ObUXq52xsds", "ijnKYbVsMAE", "VSx7Sw84KV4"]},
+ {"op": "playlist_add", "playlist_title": "What Happens If You…", "video_ids": ["1kfidDVWTVw"]},
+ {"op": "prepend_description", "video_id": "GXnKlS_62-w", "text": "▶ Full story: What Really Happened to Flight 19? https://youtu.be/9Jwr3x4zOfc"},
+ {"op": "reply_comment", "comment_id": "UgzmX2_e4iB0XZRCqwR4AaABAg", "text": "A lot of people were furious with him in 1912 too! The inquiry blamed him, but he was never charged. Do you think the radio operator should have stayed awake?"},
+ {"op": "comment", "video_id": "rp5uMPV4gvI", "text": "Who should have kept the meteorite: Ann, or the landlady who owned the house? 🤔"},
+ {"op": "comment", "video_id": "Razs_4cSFqs", "text": "Cameras covered every exit. What do you think happened to Brian?"}
+]

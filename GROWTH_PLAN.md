@@ -58,3 +58,7 @@ Rules: 25–30 s, first 2 s = strangest fact + number, payoff in the last second
 | Week ending | Subs | Subs/1K | US 28d | Median Short | Returning | Best Short | Long views (Search+Shorts) | Test result |
 |---|---|---|---|---|---|---|---|---|
 | 28 Nov 2026 (baseline) | 46 | 1.1 | 37% | 1,230 | 0.1% | Thanksgiving dinner 3,089 | 0 | — |
+| 29 Nov 2026 | 46 (+0 public count; +25 gained / 8 lost 20–26 Nov) | 1.3 (20–26 Nov) | 43% (1–26 Nov) | 1,047 (Shorts 20–27 Nov, public) | n/a (0.1% on 28 Nov) | Thanksgiving dinner 3,092 | 2 (King Tut, Search) | no test ran (baseline week); 0 subs 25–26 Nov despite 94% avg view on holiday Shorts |
+
+**Week of 30 Nov test (ONE):** two-part story. Mothman Part 1 (29 Nov, 7:30 PM) → Part 2 (30 Nov, 7:30 PM). Win = Part 2 views ≥ 60% of Part 1 and Part 2 subs/1K ≥ 2.0. Rules changed this Sunday (2): spoken sign-off + end card mandatory on every Short; cover text max 3 words.
+vs targets (31 Dec): subs 46/150, subs/1K 1.3/2.0, US 28d 43%/55%, median 1,047/2,000 → behind on all; subs conversion is the main gap.

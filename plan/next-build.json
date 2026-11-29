@@ -1,0 +1,49 @@
+{
+  "written_ist": "2026-11-29 09:25",
+  "run": "morning",
+  "for_et_date": "2026-11-29",
+  "note": "queue/2026-11-29/ already holds slot 3 (3-flight19-trailer.mp4, made by the long job). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder.",
+  "shorts": [
+    {
+      "file_slot": 1,
+      "slot": "series",
+      "topic": "What happens to your body and brain if you stay awake for 11 days (Randy Gardner, San Diego high-school student, Dec 1963-Jan 1964, 264 hours; day 2 focus problems, day 4 hallucinations, day 11 slurred speech, then slept 14 hours and recovered)",
+      "title": "What Happens If You Don't Sleep for 11 Days",
+      "hook": "A 17-year-old stayed awake for 11 days straight, and by day four his brain started lying to him.",
+      "cover_text": "11 DAYS AWAKE",
+      "why": "Body what-if is the only format Studio rates as bringing viewers back (Thanksgiving what-if 3,092 views, 67% avg view, 3 subs on 20-26 Nov). Series episode #1 under the fixed 'What Happens If You…' title start. Re-verify facts (Wikipedia 'Randy Gardner sleep deprivation experiment', NPR 28 Jan 2024)."
+    },
+    {
+      "file_slot": 2,
+      "slot": "part 1",
+      "topic": "Mothman, Point Pleasant, West Virginia: Nov 15, 1966 two couples report a 6-7 ft winged creature with glowing red eyes near the old TNT area; ~100 sightings over the next 13 months (present as reported sightings, not fact). Cliffhanger: 'Then, on Dec 15, 1967, at rush hour...' (Part 2 tomorrow = the Silver Bridge collapse, 46 dead, and why people linked the two)",
+      "title": "A Red-Eyed Creature Haunted This Town (Part 1)",
+      "hook": "For 13 months, people in one small town said a winged creature with red eyes was following their cars.",
+      "cover_text": "RED EYES",
+      "why": "No Part 1/Part 2 has been made yet (28 Nov build had no plan file), and two-parters are GROWTH_PLAN's main returning-viewer tool. Slot 3 is taken by the trailer today, so Part 1 goes in slot 2 and Part 2 goes in tomorrow's slot 2. Strange true US story + small-town ordinary people = same family as last night's WIN (meteorite, 742 views in 3 h). Silver Bridge anniversary is Dec 15. End with: 'Part 2 tomorrow. Follow so you don't miss it.'"
+    },
+    {
+      "file_slot": 3,
+      "slot": "trailer",
+      "topic": "(already built by the long job) trailer for What Really Happened to Flight 19? 27 Men, No Trace",
+      "title": "Flight 19: His Students Begged Him to Fly West",
+      "hook": "Five Navy bombers got lost off Florida, and the students knew the way home.",
+      "cover_text": "5 BOMBERS GOT LOST",
+      "why": "Bridge to the long 9Jwr3x4zOfc (0 views so far). Do not rebuild; keep the file as is."
+    }
+  ],
+  "long": {
+    "topic": "Brian Shaffer, Ohio State med student who vanished from the Ugly Tuna Saloona, Columbus, April 1, 2006: rode the escalator up at 1:15 AM on camera, no camera saw him leave, bar had one public exit; theories (construction-zone exit, planned disappearance, foul play), his father and girlfriend, the Unsolved Mysteries revival spotlight (Nov 2026)",
+    "search_phrase": "what happened to brian shaffer",
+    "title": "What Happened to Brian Shaffer? The Bar With No Exit",
+    "why": "Searchable US mystery with fresh demand (Unsolved Mysteries revival spotlighted Columbus cases, WOSU 16 Nov 2026), far less big-channel saturation than D.B. Cooper/Roanoke, and its topic Short Razs_4cSFqs is already live = ready-made Related-video bridge. Afternoon run may switch if the Shaffer Short flops."
+  },
+  "fix_rules": [
+    "Every Short must end with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). Evidence: 25-26 Nov = 0 subs on 3,378 views even though the holiday Shorts held 94% avg view.",
+    "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry. 28 Nov meta had none, so the analysis cannot join slot to results.",
+    "Part 1 title ends with '(Part 1)', last 2 s is a real unresolved cliffhanger, no payoff loop; Part 2 uses the same title stem + '(Part 2)' and opens with a 2-s 'Yesterday:' recap.",
+    "Title = concrete number or $ amount + a personal 'why' twist about one ordinary person (WIN: 'Why She Paid $500 for the Rock That Hit Her' 742 views in 3 h vs 'He Walked Into a Bar...' 52 in 1.6 h, '27 Men Vanished...' 111 in 4.6 h).",
+    "Cover text max 3 words (meteorite 'FROM SPACE?' won; 'WHERE DID THEY GO?' was slowest).",
+    "When the long job has already queued a trailer Short, build only the missing slots (max 3 Shorts per ET date)."
+  ]
+}
