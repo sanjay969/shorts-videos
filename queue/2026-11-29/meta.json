@@ -1,0 +1,29 @@
+[
+ {
+  "file": "3-flight19-trailer.mp4",
+  "cover": "3-flight19-trailer.cover.jpg",
+  "slot": "trailer",
+  "related_long_title": "What Really Happened to Flight 19? 27 Men, No Trace",
+  "title": "Flight 19: His Students Begged Him to Fly West",
+  "title_options": [
+   "Flight 19: His Students Begged Him to Fly West",
+   "They Knew the Way Home. 27 Men Vanished",
+   "His Compasses Died. His Students Knew the Way"
+  ],
+  "cover_text": "5 BOMBERS GOT LOST",
+  "hook": "Five Navy bombers got lost off Florida, and the students knew the way home.",
+  "voice": "Kokoro af_heart x1.08",
+  "est_seconds": 21.5,
+  "description": "Dec. 5, 1945: the leader of Flight 19 radioed that both his compasses were out. His students begged him to fly west. He turned east. Then the rescue plane vanished too. Full documentary on the channel: What Really Happened to Flight 19? #flight19 #bermudatriangle #truestory #shorts",
+  "tags": [
+   "flight 19",
+   "what happened to flight 19",
+   "bermuda triangle",
+   "navy mystery",
+   "1945",
+   "true story",
+   "unsolved mystery"
+  ],
+  "note": "Trailer Short for long/2026-11-29 (the Shorts -> long bridge). 9 PM ET slot. Sanjay: set Related video = the long once both are live. The daily build should add slots 1 and 2 only (max 3 Shorts)."
+ }
+]

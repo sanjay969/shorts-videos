@@ -1,0 +1,22 @@
+{
+ "title": "Flight 19: They Knew the Way Home",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.12,
+ "music": "tension",
+ "hi": ["west", "east", "keys", "vanished", "compasses", "nothing"],
+ "lines": [
+  { "text": "Five Navy bombers got lost off Florida," },
+  { "text": "and the students knew the way home.", "gap": 0.2 },
+  { "text": "Their leader radioed, both my compasses are out." },
+  { "text": "He was sure they were over the Florida Keys." },
+  { "text": "They weren't." },
+  { "text": "A student begged, if we could just fly west, we would get home." },
+  { "text": "They turned east." },
+  { "text": "Then the rescue plane vanished too." },
+  { "text": "Twenty-seven men. Not one wreck, ever.", "caps": "27 men.~twentyseven | Not one | wreck, | ever." },
+  { "text": "The full story of Flight 19 is on our channel." }
+ ]
+}

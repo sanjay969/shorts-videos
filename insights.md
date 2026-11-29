@@ -71,3 +71,8 @@ Backups: Two Civil War bullets that fused mid-air · What if you never cut your 
 Re-verify every fact with a web search at build time. Topics already done (topics-done.txt) are excluded.
 
 Sources: history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html · history.com/articles/the-mysterious-disappearance-of-flight-19 · encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/ · astronomy.com (Nov. 30, 1954: first known human injury via a meteorite) · wosu.org/2026-11-16/true-crime-original-unsolved-mysteries-revived-with-new-host-puts-spotlight-on-columbus-case-joey-labute-brian-shaffer-jordan-murphy
+
+## Long video 29 Nov 2026 (IST) — Flight 19
+- pending playlist: Unsolved American Mysteries — What Really Happened to Flight 19? 27 Men, No Trace (long/2026-11-29, add once it has a video_id)
+- Bridge: topic Short "27 Men Vanished Off Florida in One Night" (GXnKlS_62-w, live 28 Nov 6 PM ET) + trailer Short queue/2026-11-29/3-flight19-trailer.mp4 ("Flight 19: His Students Begged Him to Fly West", 9 PM ET 29 Nov). Sanjay sets Related video on both -> the long.
+- Test: first long with search title + anniversary hook (81 years on Dec 5) + same-day topic Short. Check impressions + Search/Shorts traffic on ~6 Dec.

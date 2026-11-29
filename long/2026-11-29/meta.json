@@ -1,0 +1,292 @@
+{
+ "file": "flight19-what-happened.mp4",
+ "thumbnail": "thumbnail.jpg",
+ "title": "What Really Happened to Flight 19? 27 Men, No Trace",
+ "title_options": [
+  "What Really Happened to Flight 19?",
+  "What Really Happened to Flight 19? 27 Men, No Trace",
+  "Flight 19: The Mystery Nobody Solved in 81 Years",
+  "Why Did Flight 19 Vanish? The Last Radio Calls",
+  "The Truth About Flight 19 and the Bermuda Triangle",
+  "What Happened to Flight 19? \"Both My Compasses Are Out\"",
+  "Why Did 6 Navy Planes Vanish Off Florida in 1945?",
+  "Flight 19: The Rescue Plane That Vanished Too"
+ ],
+ "title_choice_why": "search phrase 'what happened to flight 19' in the first 5 words, question form, one concrete detail (27 men), 51 chars, does not give the answer away; paid off in Part 9",
+ "search_phrase": "what happened to flight 19",
+ "thumbnail_text": "BOTH COMPASSES DEAD.",
+ "thumbnail_variants": {
+  "thumb-a.jpg": "CHOSEN: shocked leader in the canopy + red-circled broken compass, 'BOTH COMPASSES DEAD.' (adds the cause-of-trouble the title does not say; readable at 320x180)",
+  "thumb-b.jpg": "night formation + 'THEY KNEW THE WAY HOME' + red arrow (too dark at 320x180)",
+  "thumb-c.jpg": "seabed wreck + '27 MEN. NEVER FOUND.' + ? (repeats the title)"
+ },
+ "description": "What happened to Flight 19? On December 5, 1945, five Navy TBM Avenger bombers vanished off Florida, and the rescue plane sent to find them disappeared too.\n27 men. Six aircraft. Not one confirmed piece of wreckage in 81 years.\nUsing the Navy's own records and the flight's last radio calls, here is what most likely really happened, and how it turned into the Bermuda Triangle legend.\n\nCHAPTERS\n0:00 27 Men Vanished in One Night\n0:35 The Training Flight\n1:37 \"Both My Compasses Are Out\"\n2:43 \"If We Could Just Fly West\"\n3:52 Night Falls\n4:36 The Rescue Plane (Training 49)\n5:29 The Search\n5:53 Who Was to Blame?\n6:30 The Bermuda Triangle Legend\n7:27 What Really Happened to Flight 19\n\nSOURCES\n- Naval History and Heritage Command, H-Gram 057-4: \"The Disappearance of Flight 19 and Training 49, 5 December 1945\" (history.navy.mil)\n- National Archives, Prologue blog (2017): \"Uncertain as to in what position lay the Peninsula of Florida: The Official Record and the Loss of Flight 19\"\n- Smithsonian Magazine: \"How the Disappearance of Flight 19, a Navy Squadron Lost in 1945, Fueled the Legend of the Bermuda Triangle\"\n- History.com: \"The Mysterious Disappearance of Flight 19\"\n- NOAA position on the Bermuda Triangle (as quoted by Smithsonian Magazine)\nRadio quotes are from the Navy record as published by these sources; times are approximate and sources differ slightly. \"Most likely\" conclusions are the historians' best explanation, not proven fact.\n\nAll visuals are original cartoon illustrations made in code; people are generic characters, and planes, maps and documents are illustrative reconstructions, not archival material. Narration uses an AI voice.\n\n#Flight19 #BermudaTriangle #UnsolvedMysteries #NavyHistory #TrueStory",
+ "tags": [
+  "what happened to flight 19",
+  "flight 19",
+  "flight 19 bermuda triangle",
+  "bermuda triangle",
+  "lost squadron",
+  "TBM Avenger",
+  "training 49",
+  "PBM Mariner",
+  "navy history",
+  "unsolved mysteries",
+  "1945 disappearance",
+  "mystery documentary"
+ ],
+ "hook": "Five Navy bombers took off from Florida, and not one of them ever came back. It was December fifth, nineteen forty-five. Then the plane sent to rescue them disappeared too. Twenty-seven men. Six aircraft. One night. And in more than eighty years, not one confirmed piece of wreckage has been found. The flight leader's last radio calls were written down, word for word. He said his compasses were dead. He was sure he knew where he was. He was wrong. And the young men flying with him could hear it. So what really happened to Flight 19? Stay with me, because the answer is in the Navy's own records,",
+ "hook_check": {
+  "first_line_at_s": 0.1,
+  "first_line": "Five Navy bombers took off from Florida, and not one of them ever came back.",
+  "big_question_at_s": 27.386,
+  "answer_promise_at_s": 29.512,
+  "subscribe_first_at_s": 224.861,
+  "drone_shot_in_first_30s": "0.0 s dusk drone dive onto the 5 bombers",
+  "visual_change_max_s": 3.75,
+  "language": "English only",
+  "no_intro_no_fade": true,
+  "verdict": "PASS: opens on the drone dive over the five bombers at 0.0 s with the most shocking fact (5 bombers, none came back, rescue plane vanished too); big question at ~27 s, promise of the answer from the Navy records at ~29.5 s; first subscribe at ~3:46; title, thumbnail (dead compasses) and first 30 s all promise the same story"
+ },
+ "duration_s": 513.04,
+ "voice": "Kokoro af_heart x1.08",
+ "topic": "Flight 19 + Training 49, Dec 5 1945 (81st anniversary next Saturday). Expands the channel's Short '27 Men Vanished Off Florida in One Night' (GXnKlS_62-w, live 28 Nov 6 PM ET)",
+ "plan_why": "No plan/next-build.json on main this run; topic = insights.md Topic idea #1 (Flight 19, 'also a strong long-video pick'): 81st anniversary Dec 5, origin of the Bermuda Triangle legend, US mystery, and it expands a Short posted the same day.",
+ "fix_rules_applied": [
+  "insights 28 Nov: search-first title with the search phrase in the first 5 words ('What Really Happened to Flight 19?')",
+  "insights 28 Nov: every long gets its own trailer Short in a 6-9 PM ET slot the next day (queue/2026-11-29/3-flight19-trailer.mp4, 9 PM slot)",
+  "insights 28 Nov: long expands a Short with an audience (Flight 19 Short live 28 Nov) -> Related video to be set by Sanjay",
+  "insights 28 Nov: news hook / anniversary angle (81 years on Dec 5) instead of an evergreen mega-topic",
+  "RUNBOOK ONE VOICE: Kokoro af_heart x1.08 for the long AND the trailer (never am_michael)",
+  "RUNBOOK SMOOTHNESS 28 Nov: 30 fps, every move eased, camera never static, whip/drone zoom-blur, finish.sh long (HEVC 2-pass) instead of 1.1 Mbps H.264",
+  "RUNBOOK ANIMATION rules for longs: a visual change every 3-4 s (max shot 3.75 s), maps/date cards/lower thirds, SFX on pops and slams",
+  "RUNBOOK hard rules: no AI images, generic toons only, brightness bloom 0.12/threshold 1.08/aperture <=0.0002, respectful treatment of the 27 men",
+  "Long chapters + sources + AI-voice/illustration disclosure in the description; one mid-video subscribe CTA (~3:46) and one at the end, none in the first 60 s"
+ ],
+ "drone_shots": [
+  "0:00 dusk drone dive onto the formation",
+  "0:38 airfield drone (NAS Fort Lauderdale)",
+  "0:58 day drone dive after takeoff",
+  "3:43 sunset drone (5:30 PM)",
+  "4:45 night drone on the PBM Mariner",
+  "5:30-5:55 search drones over ships and planes",
+  "7:05 seabed drone over the 1991 wrecks",
+  "8:05 day drone (NOAA)",
+  "8:22 dusk drone (81 years)"
+ ],
+ "chapters": [
+  [
+   "He vanished at sea",
+   0.1
+  ],
+  [
+   "The Training Flight",
+   35.9
+  ],
+  [
+   "Both My Compasses Are Out",
+   97.6
+  ],
+  [
+   "If We Would Just Fly West",
+   163.5
+  ],
+  [
+   "Night Falls",
+   232.8
+  ],
+  [
+   "The Rescue Plane",
+   276.1
+  ],
+  [
+   "The Search",
+   329.6
+  ],
+  [
+   "Who Was to Blame?",
+   353.3
+  ],
+  [
+   "The Bermuda Triangle Legend",
+   390.2
+  ],
+  [
+   "What Really Happened",
+   447.2
+  ]
+ ],
+ "related_short": {
+  "title": "27 Men Vanished Off Florida in One Night",
+  "video_id": "GXnKlS_62-w"
+ },
+ "self_review": [
+  {
+   "pass": "A-script",
+   "scores": {
+    "First-30-s hook": 7,
+    "Open loops": 8,
+    "Pacing": 8,
+    "Structure": 8,
+    "Payoff": 8,
+    "Factual accuracy": 7,
+    "Title/thumbnail/hook match": 8
+   },
+   "problems_found": [
+    "first line opened on the date instead of the most shocking fact",
+    "said 'radios on the ground' picked up the 3:40 exchange (it was Lt. Cox, airborne)",
+    "PBM 'built to land on the open ocean' overstated",
+    "270-degree call (5:15) placed after the 5:30 sunset line",
+    "board quote attributed loosely"
+   ],
+   "fixed": [
+    "line 1 is now 'Five Navy bombers took off from Florida, and not one of them ever came back'",
+    "Cox hears it on his radio",
+    "'could land on the water to pick up survivors'",
+    "chronology reordered",
+    "'One report said...' + exact NHHC wording"
+   ]
+  },
+  {
+   "pass": 1,
+   "scores": {
+    "First-30-s hook": 6,
+    "Thumbnail + title": 7,
+    "Visual quality": 5,
+    "Animation smoothness": 7,
+    "Pacing / retention": 8,
+    "Narration + sound": 7,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 7,
+    "Factual accuracy": 9,
+    "Search-friendliness": 9
+   },
+   "problems_found": [
+    "black sky + hard water edge in every drone/high air shot (sky dome and wave mesh stayed at the origin)",
+    "propeller of a parked plane blocking Taylor and the duty officer",
+    "seabed wrecks unreadable in green murk",
+    "board members read as floating heads",
+    "Cox lower third over a radio room (he was airborne)",
+    "carrier USS Solomons line showed the tanker deck",
+    "'Head west, dammit' shown on Taylor instead of a student",
+    "map scale bar under the captions, fix-circle label cut off",
+    "fireball read as an orange moon",
+    "stamp SFX silently missing (wrong cue name)",
+    "thumbnail text over the pilot's face"
+   ],
+   "fixed": [
+    "sky dome + clouds follow the camera, 9 km water plane, day fog 120-700 m",
+    "Taylor moved 6 m clear of the planes",
+    "seabed fog 18-120 m, fewer shafts, camera spotlight, exposure 1.25",
+    "officers stand behind the table, board close-ups replaced by screen shots",
+    "Cox lower third on an airborne chase shot",
+    "Solomons line now a radar room + radar scope",
+    "student wing shot",
+    "scale bar top-right, label clamped",
+    "smaller, faster blast + flames + flash",
+    "cue type fixed to 'stamp' and mix rebuilt",
+    "thumbnail re-cropped, words kept in the left 560 px"
+   ]
+  },
+  {
+   "pass": 2,
+   "scores": {
+    "First-30-s hook": 7,
+    "Thumbnail + title": 9,
+    "Visual quality": 8,
+    "Animation smoothness": 7,
+    "Pacing / retention": 8,
+    "Narration + sound": 8,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 8,
+    "Factual accuracy": 9,
+    "Search-friendliness": 9
+   },
+   "problems_found": [
+    "full-speed draft motion check: 156 s of low-motion stretches (slow map pushes, slow chase/side moves, seabed dolly)",
+    "opening drone frame was a grey far-away formation (weak first frame)",
+    "night scenes too bright/grey"
+   ],
+   "fixed": [
+    "map push 6% -> 16% plus a lat/lon pan",
+    "chase/side moves 2x wider, seabed shots now orbit",
+    "opening drone starts close on the formation, no haze",
+    "night tint 0.32 -> 0.46"
+   ]
+  },
+  {
+   "pass": 3,
+   "scores": {
+    "First-30-s hook": 8,
+    "Thumbnail + title": 9,
+    "Visual quality": 8,
+    "Animation smoothness": 8,
+    "Pacing / retention": 8,
+    "Narration + sound": 8,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 8,
+    "Factual accuracy": 9,
+    "Search-friendliness": 9
+   },
+   "problems_found": [
+    "re-rendered master: low-motion time down from 156 s to 94 s (longest 3.5 s, slow push-ins on interiors/maps; every shot still has an eased camera move and a cut every <=3.75 s)",
+    "end shot: the formation is half hidden by a cloud",
+    "picture is rendered at 50% 3D resolution (2D text/captions full res) because of the 2-core render box"
+   ],
+   "fixed": [
+    "accepted for this upload (time limit before the US-evening upload); logged as lessons for the next long"
+   ]
+  },
+  {
+   "pass": "trailer-1",
+   "scores": {
+    "First-30-s hook": 8,
+    "Visual quality": 5,
+    "Animation smoothness": 7,
+    "Captions": 7
+   },
+   "problems_found": [
+    "black skies (same sky-dome bug)",
+    "end-card subtitle overflowing",
+    "NO WRECKAGE stamp over the MEN label"
+   ],
+   "fixed": [
+    "sky follow + water plane",
+    "smaller subtitle",
+    "stamp moved down"
+   ]
+  },
+  {
+   "pass": "trailer-2",
+   "scores": {
+    "First-30-s hook": 8,
+    "Visual quality": 8,
+    "Animation smoothness": 7,
+    "Captions": 6
+   },
+   "problems_found": [
+    "MBLUR=2 blended caption changes into ghosted double words",
+    "2 dead stretches (map 7.4-8.9 s, end card 19.8-21.4 s)"
+   ],
+   "fixed": [
+    "re-rendered with MBLUR=1",
+    "map card zoom + tilt, end shot orbit + pulsing card -> motion check 0 dead seconds"
+   ]
+  }
+ ],
+ "final_file": {
+  "codec": "HEVC (hvc1) 2-pass via finish.sh long, ~1.3 Mbps + AAC 160k",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "size_mb": 90.2,
+  "video_frames": 15370,
+  "loudness": "-14 LUFS integrated, -1.5 dBTP (mix)",
+  "master": "x264 CRF 14, 30 fps, 3D layer at 50% res, 2D text full res",
+  "note": "finish.sh pass 2 stopped 22 frames (0.7 s of end silence) early: 'Incomplete CU-tree stats file'; file decodes fully"
+ },
+ "trailer_short": {
+  "file": "queue/2026-11-29/3-flight19-trailer.mp4",
+  "title": "Flight 19: His Students Begged Him to Fly West",
+  "slot": "9 PM ET 29 Nov"
+ }
+}

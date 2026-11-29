@@ -1,0 +1,2 @@
+Flight 19 long (16:9) + trailer, 29 Nov 2026. To reuse for a landscape long: copy kit/tall-tale, set W,H = 1920,1080 in src/core/lib.js + engine.js (grade shader: d.y *= 0.5625), main.js GL size = W*RES x H*RES, index.html canvases 1920x1080, capture.mjs window-size + sheet scale 384:216; replace src/core/captions.js with captions-landscape.js; add ov.js; main.js draws chapterCard() for script.chapters.
+Render on the 2-core box: two capture.mjs video processes in parallel (0..half, half..end) at QS="&res=0.5&aa=0", then concat + mux data/mix.wav (~50 min for 8.5 min).

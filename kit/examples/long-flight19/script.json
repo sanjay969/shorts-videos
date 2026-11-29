@@ -1,0 +1,491 @@
+{
+ "title": "What Really Happened to Flight 19?",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lead": 0.1,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "tension",
+ "chapters": [
+  {
+   "n": 0,
+   "title": "He vanished at sea",
+   "line": 0
+  },
+  {
+   "n": 1,
+   "title": "The Training Flight",
+   "line": 12
+  },
+  {
+   "n": 2,
+   "title": "Both My Compasses Are Out",
+   "line": 28
+  },
+  {
+   "n": 3,
+   "title": "If We Would Just Fly West",
+   "line": 42
+  },
+  {
+   "n": 4,
+   "title": "Night Falls",
+   "line": 60
+  },
+  {
+   "n": 5,
+   "title": "The Rescue Plane",
+   "line": 72
+  },
+  {
+   "n": 6,
+   "title": "The Search",
+   "line": 85
+  },
+  {
+   "n": 7,
+   "title": "Who Was to Blame?",
+   "line": 90
+  },
+  {
+   "n": 8,
+   "title": "The Bermuda Triangle Legend",
+   "line": 100
+  },
+  {
+   "n": 9,
+   "title": "What Really Happened",
+   "line": 113
+  }
+ ],
+ "lines": [
+  {
+   "text": "Five Navy bombers took off from Florida,"
+  },
+  {
+   "text": "and not one of them ever came back."
+  },
+  {
+   "text": "It was December fifth, nineteen forty-five.",
+   "caps": "It was December 5, 1945.~it"
+  },
+  {
+   "text": "Then the plane sent to rescue them disappeared too."
+  },
+  {
+   "text": "Twenty-seven men. Six aircraft. One night.",
+   "caps": "27 men.~twentyseven | Six aircraft.~six | One night.~one"
+  },
+  {
+   "text": "And in more than eighty years, not one confirmed piece of wreckage has been found.",
+   "caps": "And in more than~and | 80 years,~eighty | not one confirmed piece | of wreckage~of | has been found.~has"
+  },
+  {
+   "text": "The flight leader's last radio calls were written down, word for word."
+  },
+  {
+   "text": "He said his compasses were dead. He was sure he knew where he was."
+  },
+  {
+   "text": "He was wrong. And the young men flying with him could hear it."
+  },
+  {
+   "text": "So what really happened to Flight 19?",
+   "caps": "So what really happened~so | to Flight 19?~to"
+  },
+  {
+   "text": "Stay with me, because the answer is in the Navy's own records,"
+  },
+  {
+   "text": "and it's stranger, and sadder, than the legend.",
+   "gap": 0.75
+  },
+  {
+   "text": "Fort Lauderdale, Florida. The war has been over for three months."
+  },
+  {
+   "text": "At the Naval Air Station, five TBM Avenger torpedo bombers are fueled and lined up on the ramp."
+  },
+  {
+   "text": "Each one carries enough gas for about five and a half hours.",
+   "caps": "Each one carries~each | enough gas~enough | for about 5.5 hours.~for"
+  },
+  {
+   "text": "On board, fourteen men. Six from the Navy, eight Marines.",
+   "caps": "On board,~on | 14 men.~fourteen | 6 from the Navy,~six | 8 Marines.~eight"
+  },
+  {
+   "text": "Most of them are students, learning to navigate over open water."
+  },
+  {
+   "text": "Their mission has a dull name. Navigation Problem Number One.",
+   "caps": "Their mission~their | has a dull name.~has | Navigation Problem No. 1.~navigation"
+  },
+  {
+   "text": "Fly east to a reef called Hens and Chickens Shoals, and drop practice bombs."
+  },
+  {
+   "text": "Then fly a big triangle over the Bahamas, and come home."
+  },
+  {
+   "text": "Three hundred and sixteen miles. About two hours and forty minutes.",
+   "caps": "316 miles.~three | About 2 hours 40 minutes.~about"
+  },
+  {
+   "text": "The instructor leading them is Lieutenant Charles Taylor."
+  },
+  {
+   "text": "He's twenty-eight, a combat veteran, with about twenty-five hundred hours in the air.",
+   "caps": "He's 28,~he's | a combat veteran,~a | with about 2,500 hours~with | in the air.~in"
+  },
+  {
+   "text": "But Taylor arrives late, and asks the duty officer to find someone else to lead this flight."
+  },
+  {
+   "text": "The request is turned down."
+  },
+  {
+   "text": "And one more detail, easy to miss. Every one of the five planes was missing its clock."
+  },
+  {
+   "text": "At ten minutes past two in the afternoon, Flight 19 takes off.",
+   "caps": "At 2:10 PM,~at | Flight 19 takes off.~flight"
+  },
+  {
+   "text": "It will never land.",
+   "gap": 0.75
+  },
+  {
+   "text": "The practice bombing goes fine. The planes turn, and head out over the Bahamas."
+  },
+  {
+   "text": "Then, at about three forty, another instructor flying nearby, Lieutenant Robert Cox, hears a strange conversation on his radio.",
+   "caps": "Then, at about 3:40 PM,~then | another instructor flying nearby,~another | Lieutenant Robert Cox,~lieutenant | hears a strange conversation~hears | on his radio.~on"
+  },
+  {
+   "text": "One pilot asks another for a compass reading."
+  },
+  {
+   "text": "The answer. I don't know where we are. We must have got lost after that last turn."
+  },
+  {
+   "text": "Cox calls out, asking who needs help."
+  },
+  {
+   "text": "Taylor answers. Both my compasses are out, and I am trying to find Fort Lauderdale."
+  },
+  {
+   "text": "I am over land, but it's broken. I'm sure I'm in the Keys, but I don't know how far down."
+  },
+  {
+   "text": "The Florida Keys. The chain of islands off the southern tip of Florida."
+  },
+  {
+   "text": "If he really was over the Keys, home was to the north. So that's the way he wanted to go."
+  },
+  {
+   "text": "But most historians now believe the islands under him were in the Bahamas, far to the east."
+  },
+  {
+   "text": "And from there, flying north or east leads only one place. The open Atlantic."
+  },
+  {
+   "text": "Cox tells him to put the sun on his left wing, and fly up the coast."
+  },
+  {
+   "text": "But the sun is sinking. The wind is rising. And the sea below is covered in whitecaps."
+  },
+  {
+   "text": "In the next hour, the young pilots in the other planes would start begging to turn around.",
+   "gap": 0.75
+  },
+  {
+   "text": "Back on land, radio stations up and down the coast try to help."
+  },
+  {
+   "text": "The flight is told what lost planes off Florida are told in the afternoon. Fly west, toward land."
+  },
+  {
+   "text": "Taylor is asked to switch to the emergency search frequency, where more stations could hear him."
+  },
+  {
+   "text": "He refuses. He's afraid of losing contact with his own planes."
+  },
+  {
+   "text": "Instead, he leads them north-east. Then east. Back and forth over the water."
+  },
+  {
+   "text": "And on the radio, other voices break in. The students."
+  },
+  {
+   "text": "Dammit, if we could just fly west, we would get home."
+  },
+  {
+   "text": "Head west, dammit."
+  },
+  {
+   "text": "They were right."
+  },
+  {
+   "text": "Taylor makes a call. We will fly two seventy degrees west, until landfall, or running out of gas.",
+   "caps": "Taylor makes a call.~taylor | We will fly 270 degrees west,~we | until landfall,~until | or running out of gas.~or"
+  },
+  {
+   "text": "By five thirty, the sun is down, and the weather is closing in.",
+   "caps": "By 5:30 PM,~by | the sun is down,~the | and the weather~and | is closing in.~is"
+  },
+  {
+   "text": "Around six, stations on land finally fix the flight's position from its radio signal.",
+   "caps": "Around 6 PM,~around | stations on land~stations | finally fix the flight's position~finally | from its radio signal.~from"
+  },
+  {
+   "text": "North of the Bahamas. Well east of Florida. Over open ocean."
+  },
+  {
+   "text": "That position was never radioed to the flight."
+  },
+  {
+   "text": "And minutes later, Taylor turns them around again."
+  },
+  {
+   "text": "We didn't fly far enough east. We may as well just turn around and fly east again."
+  },
+  {
+   "text": "If you like real mysteries told straight, subscribe. There's a new one here every few days."
+  },
+  {
+   "text": "Because tonight's story is far from over.",
+   "gap": 0.75
+  },
+  {
+   "text": "Now it's dark. Rain, low clouds, and winds near thirty knots.",
+   "caps": "Now it's dark.~now | Rain, low clouds,~rain | and winds near 30 knots.~and"
+  },
+  {
+   "text": "They have been in the air for more than four hours. Fuel is running out.",
+   "caps": "They have been in the air~they | for more than 4 hours.~for | Fuel is running out.~fuel"
+  },
+  {
+   "text": "And then comes the transmission that people still quote today."
+  },
+  {
+   "text": "All planes close up tight. We'll have to ditch unless landfall."
+  },
+  {
+   "text": "When the first plane drops below ten gallons, we all go down together.",
+   "caps": "When the first plane~when | drops below 10 gallons,~drops | we all go down together.~we"
+  },
+  {
+   "text": "Think about what that means."
+  },
+  {
+   "text": "Five planes, in the dark, over a rough sea, ready to hit the water side by side, so no one goes down alone."
+  },
+  {
+   "text": "The last transmission anyone heard from Taylor came at four minutes past seven.",
+   "caps": "The last transmission~the | anyone heard from Taylor~anyone | came at 7:04 PM.~came"
+  },
+  {
+   "text": "After that, silence."
+  },
+  {
+   "text": "By the fuel math alone, every tank would have been dry by about seven forty.",
+   "caps": "By the fuel math alone,~by | every tank would have been dry~every | by about 7:40 PM.~by"
+  },
+  {
+   "text": "But this story doesn't end with Flight 19."
+  },
+  {
+   "text": "Because at seven twenty-seven, another plane takes off to find them.",
+   "caps": "Because at 7:27 PM,~because | another plane~another | takes off to find them.~takes",
+   "gap": 0.75
+  },
+  {
+   "text": "From Naval Air Station Banana River, up the coast, a PBM Mariner flying boat roars into the night."
+  },
+  {
+   "text": "Call sign, Training 49. Thirteen men on board.",
+   "caps": "Call sign,~call | Training 49.~training | 13 men on board.~thirteen"
+  },
+  {
+   "text": "The Mariner was a giant twin-engine seaplane that could land on the water to pick up survivors."
+  },
+  {
+   "text": "But it had a reputation. Crews called it the flying gas tank."
+  },
+  {
+   "text": "Fuel fumes could build up inside the hull. One spark could be enough."
+  },
+  {
+   "text": "At seven thirty, Training 49 sends a routine radio message.",
+   "caps": "At 7:30 PM,~at | Training 49~training | sends a routine radio message.~sends"
+  },
+  {
+   "text": "It is never heard from again."
+  },
+  {
+   "text": "About twenty minutes later, a tanker ship, the Gaines Mills, sees a burst of flame.",
+   "caps": "About 20 minutes later,~about | a tanker ship,~a | the Gaines Mills,~the | sees a burst of flame.~sees"
+  },
+  {
+   "text": "Flames a hundred feet high, burning on the water for about ten minutes.",
+   "caps": "Flames 100 feet high,~flames | burning on the water~burning | for about 10 minutes.~for"
+  },
+  {
+   "text": "The crew searches with spotlights. They find an oil slick. No survivors."
+  },
+  {
+   "text": "At the same moment, the aircraft carrier U.S.S. Solomons is watching on radar.",
+   "caps": "At the same moment,~at | the carrier USS Solomons~the | is watching on radar.~is"
+  },
+  {
+   "text": "One blip vanishes from the screen, at the same spot."
+  },
+  {
+   "text": "Six aircraft. Twenty-seven men. Gone in a single night.",
+   "caps": "6 aircraft.~six | 27 men.~twentyseven | Gone in a single night.~gone",
+   "gap": 0.75
+  },
+  {
+   "text": "At first light, the Navy launches one of the largest air and sea searches in history."
+  },
+  {
+   "text": "More than three hundred boats and planes. More than three hundred thousand square miles of ocean.",
+   "caps": "More than 300~more | boats and planes.~boats | More than 300,000~more | square miles of ocean.~square"
+  },
+  {
+   "text": "For five days, they comb the Atlantic and the coast of Florida.",
+   "caps": "For 5 days,~for | they comb the Atlantic~they | and the coast of Florida.~and"
+  },
+  {
+   "text": "One report even claimed six life rafts had been spotted. It was a mistake."
+  },
+  {
+   "text": "They find nothing. No confirmed trace of any plane, and not one of the twenty-seven men.",
+   "caps": "They find nothing.~they | No confirmed trace~no | of any plane,~of | and not one of the 27 men.~and",
+   "gap": 0.75
+  },
+  {
+   "text": "So the Navy needed an answer."
+  },
+  {
+   "text": "A board of investigation went through every radio log, and its report pointed at one man."
+  },
+  {
+   "text": "Lieutenant Taylor."
+  },
+  {
+   "text": "One report said he had become so hopelessly confused, he'd suffered something akin to mental aberration."
+  },
+  {
+   "text": "Back in Texas, his mother, Katherine Taylor, refused to accept it."
+  },
+  {
+   "text": "With a lawyer, she fought the Navy's findings."
+  },
+  {
+   "text": "She said, it just can't be possible that so many could disappear without a trace."
+  },
+  {
+   "text": "And she won. In nineteen forty-seven, Taylor's record was cleared.",
+   "caps": "And she won.~and | In 1947,~in | Taylor's record was cleared.~taylor's"
+  },
+  {
+   "text": "The official cause became four words. Causes or reasons unknown."
+  },
+  {
+   "text": "And those four words opened the door to a legend.",
+   "gap": 0.75
+  },
+  {
+   "text": "In nineteen sixty-four, a writer named Vincent Gaddis published a magazine story called The Deadly Bermuda Triangle.",
+   "caps": "In 1964,~in | a writer named Vincent Gaddis~a | published a magazine story~published | called The Deadly Bermuda Triangle.~called"
+  },
+  {
+   "text": "Flight 19 was his centerpiece. He called it, the lost patrol."
+  },
+  {
+   "text": "Ten years later, a bestselling book went even further."
+  },
+  {
+   "text": "In the real radio log, Taylor tells Cox, don't come after me."
+  },
+  {
+   "text": "In the book, that line grows a new ending. They look like they are from outer space."
+  },
+  {
+   "text": "That ending is not in the Navy's record."
+  },
+  {
+   "text": "In nineteen seventy-seven, Hollywood brought Flight 19 back in Close Encounters of the Third Kind.",
+   "caps": "In 1977,~in | Hollywood brought Flight 19 back~hollywood | in Close Encounters~in | of the Third Kind.~of"
+  },
+  {
+   "text": "In the movie, the missing men step off a spaceship, not a day older."
+  },
+  {
+   "text": "Then, in nineteen ninety-one, it looked like the real mystery was finally solved.",
+   "caps": "Then, in 1991,~then | it looked like~it | the real mystery~the | was finally solved.~was"
+  },
+  {
+   "text": "A deep-sea search team found five Avenger bombers lying on the seabed off Fort Lauderdale."
+  },
+  {
+   "text": "Five planes. The same type. In one place."
+  },
+  {
+   "text": "But when they checked the numbers on the wrecks, they did not match Flight 19."
+  },
+  {
+   "text": "Training crashes were common off Florida during the war. These were other lost planes.",
+   "gap": 0.75
+  },
+  {
+   "text": "So, what really happened to Flight 19?"
+  },
+  {
+   "text": "Here's what the evidence points to, according to the Navy's own historians."
+  },
+  {
+   "text": "A flight leader who believed he was over the Keys, when he was most likely over the Bahamas."
+  },
+  {
+   "text": "Every turn he made to reach Florida took his men further out to sea."
+  },
+  {
+   "text": "His students sensed it. But in a formation, you follow your leader."
+  },
+  {
+   "text": "Somewhere east of Florida, in the dark, in heavy seas, they most likely ran out of fuel and went down together."
+  },
+  {
+   "text": "A plane hitting rough water at night can break apart, and the storm would scatter whatever floated."
+  },
+  {
+   "text": "The rescue plane most likely caught fire in the air, the danger its crews had always feared."
+  },
+  {
+   "text": "No Bermuda Triangle needed."
+  },
+  {
+   "text": "NOAA, the U.S. ocean agency, says there's no evidence that disappearances happen there more often than anywhere else at sea."
+  },
+  {
+   "text": "But the hardest part of this story isn't the mystery."
+  },
+  {
+   "text": "It's that the answer was right there on the radio. Fly west."
+  },
+  {
+   "text": "Twenty-seven men are still out there, somewhere under the Atlantic.",
+   "caps": "27 men~twentyseven | are still out there,~are | somewhere under the Atlantic.~somewhere"
+  },
+  {
+   "text": "This December fifth, it will be eighty-one years.",
+   "caps": "This December 5th,~this | it will be 81 years.~it"
+  },
+  {
+   "text": "If this story stayed with you, subscribe, and tell me in the comments. Should the Navy ever stop looking for Flight 19?"
+  }
+ ]
+}
