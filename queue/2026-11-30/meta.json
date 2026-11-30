@@ -1,5 +1,198 @@
 [
  {
+  "file": "1-nails-never-cut.mp4",
+  "cover": "1-nails-never-cut.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If You Never Cut Your Nails",
+  "title_options": [
+   "What Happens If You Never Cut Your Nails",
+   "What Happens If You Stop Cutting Your Nails",
+   "What Happens If Your Nails Grow 30 Years",
+   "What Happens If You Never Trim Your Nails?",
+   "What Happens If Your Nails Reach 28 Feet"
+  ],
+  "cover_text": "30 YEARS UNCUT",
+  "cover_text_words": 3,
+  "hook": "One woman in Utah didn't cut her nails for thirty years, and they grew to twenty-eight feet.",
+  "mid_hook": "They get heavy, so every little thing becomes a puzzle. ... But months later, one second took them all.",
+  "loop_line": "She survived, but thirty years of nails were gone. (complete last sentence + 0.6 s breath; the last shot pushes back into the exact cover framing with her nails gone, so the replay snaps to the 30-year nails)",
+  "est_seconds": 26.1,
+  "drone_shots": 1,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "voice": "Kokoro af_heart x1.15",
+  "description": "Lee Redmond of Salt Lake City, Utah stopped cutting her fingernails in 1979. By 2008 they measured about 28 feet in total, a world record. Then one second in 2009 changed everything. Could you live with nails like that for even a week? #whatif #science #truestory #nails #shorts",
+  "tags": [
+   "what happens if you never cut your nails",
+   "longest fingernails",
+   "lee redmond",
+   "world record nails",
+   "what if",
+   "science",
+   "true story"
+  ],
+  "plan_why": "Doubling down on last night's WIN: 'What Happens If You Don't Sleep for 11 Days' = 1,077 public views in 4.7 h (29 Nov 6:01 PM ET), already above the ~980 median, 19 likes, and a viewer comment 'liked saved and subbed'. Same format: one ordinary American + extreme body result + a number. Afternoon check (08:41 UTC 30 Nov): sleep Short 1,109 views in 9.7 h, best of the night; fact check OK (Guinness: Lee Redmond, nails uncut since 1979, 28 ft in 2008, broken in a Feb 2009 car crash).",
+  "plan_change": "none: plan title, hook and cover_text used as written (hook spoken with 'thirty years' and 'twenty-eight feet').",
+  "sources": [
+   "guinnessworldrecords.com/records/hall-of-fame/lee-redmond-longest-fingernails-on-a-pair-of-hands (Salt Lake City; nails grown since 1979; 8.65 m / 28 ft 4.5 in in 2008)",
+   "guinnessworldrecords.com/news/2023/8/how-woman-with-longest-fingernails-tragically-broke-them-in-car-crash-757262 (car crash, Feb 2009)",
+   "upi.com/Odd_News/2009/02/13/Record-setting-fingernails-broken",
+   "nbcnews.com 'Crash breaks woman's record-length fingernails' (Feb 2009)"
+  ],
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 26.1 s.",
+   "Sign-off: series Short speaks 'Follow for tomorrow's what-if' (build-prompt series wording, same as yesterday's series Short) with the FOLLOW FOR MORE button beat right before the payoff; last spoken line is a complete sentence + 0.6 s breath (owner rule 10).",
+   "'slot' written: series.",
+   "Part 2 rules: n/a for this Short (see Short 2).",
+   "Title has a concrete number in the cover text (30 YEARS) and the hook (28 feet, 30 years) about one ordinary person; title 40 chars; cover text 3 words.",
+   "Trailer already queued (3-shaffer-trailer.mp4), so only slots 1 and 2 were built.",
+   "long_video_id: no long exists for this topic, so none set.",
+   "Long-job rules (finish.sh, 8 PM push): not applicable to this build; finish.sh short mode used.",
+   "Next Part 1 = one named American: no Part 1 built today (trailer holds slot 3)."
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 0,
+     "visual_quality": 0,
+     "animation_smoothness": 0,
+     "pacing": 7,
+     "caption_readability": 0,
+     "voice_sound": 0,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 8
+    },
+    "problems_found": [
+     "'In 2008, Guinness measured them' line flat",
+     "'a year later' inaccurate (measured 2008, crash Feb 2009)"
+    ],
+    "fixed": [
+     "rewritten 'In 2008, Guinness named them a world record.'",
+     "'But months later, one second took them all.'"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 6,
+     "visual_quality": 6,
+     "animation_smoothness": 7,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "nails hung off the frame edges (arms out wide) and were small",
+     "red circle landed on the caption/torso, not the nails",
+     "'a few inches' ECU showed an empty window with half a face",
+     "driving shot camera inside the hood (blue blob)",
+     "record certificate covered her head",
+     "crash flash + tint washed the frame pink",
+     "blurred toon head in the foreground of the shard shot"
+    ],
+    "fixed": [
+     "new pose: hands in front of the chest, nails 1.2x hang over the body; tighter cover framing",
+     "circle on the hands/nails",
+     "reframed to a medium on both hands",
+     "camera 6.6 m in front of the car",
+     "certificate scaled 0.78 and moved up",
+     "flash 0.55 / tint 0.35",
+     "camera moved, other cars hidden"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "B frames",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 7,
+     "visual_quality": 7,
+     "animation_smoothness": 7,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 7,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "frame 0 caught a blink (eyes shut on the cover)",
+     "pink nails read like worms/noodles",
+     "face filled > half the frame in the 'few inches' shot",
+     "end red circle on her neck"
+    ],
+    "fixed": [
+     "cover blink offset",
+     "tapered ivory nail ribbons with nail plates, slower corkscrew; teal blouse for contrast",
+     "camera pulled back to 2.1 m",
+     "circle on the bare hands"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "C draft full speed",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 7,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "crash: car near the bottom edge and 1.2 s near-static after the hit"
+    ],
+    "fixed": [
+     "camera now orbits/cranes after the hit and aims at the car; stronger short flash"
+    ]
+   },
+   {
+    "pass": 4,
+    "stage": "D final file",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "factual_accuracy": 9
+    },
+    "problems_found": [],
+    "fixed": [],
+    "checks": "26.07 s, 1440x2560 h264 30 fps, 24.9 MB, -14.3 LUFS, peak -0.4 dBFS, motion_check 0 DEAD, frame 1 readable at 180 px, last shot returns to the cover framing"
+   }
+  ],
+  "final_scores": {
+   "hook_0_1s": 8,
+   "frame1_cover": 8,
+   "visual_quality": 8,
+   "animation_smoothness": 8,
+   "pacing": 8,
+   "caption_readability": 8,
+   "voice_sound": 8,
+   "story_payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "factual_accuracy": 9
+  }
+ },
+ {
   "file": "3-shaffer-trailer.mp4",
   "cover": "3-shaffer-trailer.cover.jpg",
   "slot": "trailer",
