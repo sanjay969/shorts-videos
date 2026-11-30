@@ -1,19 +1,55 @@
 {
- "generated_utc": "2026-11-29T10:30:58.409731Z",
+ "generated_utc": "2026-11-30T03:41:02.959713Z",
  "errors": [],
  "channel": {
-  "viewCount": "42863",
-  "subscriberCount": "49",
+  "viewCount": "37198",
+  "subscriberCount": "51",
   "hiddenSubscriberCount": false,
-  "videoCount": "39"
+  "videoCount": "43"
  },
  "videos_public": [
+  {
+   "id": "nN6QeOTJ0Zo",
+   "title": "What Happened to Brian Shaffer? No Camera Saw Him Leave",
+   "published": "2026-11-30T02:06:12Z",
+   "duration": "PT9M24S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Qy_Yd8AgIHA",
+   "title": "Flight 19: His Students Begged Him to Fly West",
+   "published": "2026-11-30T02:01:57Z",
+   "duration": "PT22S",
+   "views": 147,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "id": "UqKZDOkpLx0",
+   "title": "It Chased Their Car at 100 MPH (Part 1)",
+   "published": "2026-11-30T00:31:59Z",
+   "duration": "PT29S",
+   "views": 160,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "N5Vb9zpFQZ0",
+   "title": "What Happens If You Don't Sleep for 11 Days",
+   "published": "2026-11-29T23:01:48Z",
+   "duration": "PT29S",
+   "views": 1077,
+   "likes": 19,
+   "comments": 1
+  },
   {
    "id": "9Jwr3x4zOfc",
    "title": "What Really Happened to Flight 19? 27 Men, No Trace",
    "published": "2026-11-29T03:11:19Z",
    "duration": "PT8M34S",
-   "views": 3,
+   "views": 4,
    "likes": 1,
    "comments": 0
   },
@@ -22,7 +58,7 @@
    "title": "He Walked Into a Bar and Never Walked Out",
    "published": "2026-11-29T02:01:32Z",
    "duration": "PT26S",
-   "views": 690,
+   "views": 942,
    "likes": 12,
    "comments": 1
   },
@@ -31,8 +67,8 @@
    "title": "Why She Paid $500 for the Rock That Hit Her",
    "published": "2026-11-29T00:31:34Z",
    "duration": "PT23S",
-   "views": 1050,
-   "likes": 16,
+   "views": 1129,
+   "likes": 15,
    "comments": 1
   },
   {
@@ -40,8 +76,8 @@
    "title": "27 Men Vanished Off Florida in One Night",
    "published": "2026-11-28T23:01:17Z",
    "duration": "PT27S",
-   "views": 549,
-   "likes": 4,
+   "views": 882,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -58,7 +94,7 @@
    "title": "No One Can Read This 600-Year-Old Book",
    "published": "2026-11-27T09:37:38Z",
    "duration": "PT29S",
-   "views": 915,
+   "views": 938,
    "likes": 12,
    "comments": 0
   },
@@ -67,7 +103,7 @@
    "title": "The JFK Witness No One Ever Found",
    "published": "2026-11-27T09:36:48Z",
    "duration": "PT29S",
-   "views": 304,
+   "views": 332,
    "likes": 6,
    "comments": 0
   },
@@ -76,8 +112,8 @@
    "title": "Why She Built Stairs Into the Ceiling",
    "published": "2026-11-27T09:35:48Z",
    "duration": "PT31S",
-   "views": 1112,
-   "likes": 17,
+   "views": 1138,
+   "likes": 18,
    "comments": 0
   },
   {
@@ -85,7 +121,7 @@
    "title": "He Washed Dishes at Denny's. Now He Runs Nvidia",
    "published": "2026-11-27T09:35:07Z",
    "duration": "PT30S",
-   "views": 1010,
+   "views": 1013,
    "likes": 10,
    "comments": 0
   },
@@ -94,7 +130,7 @@
    "title": "Nvidia's CEO Quit, Then Came Back in 11 Days",
    "published": "2026-11-27T09:33:37Z",
    "duration": "PT30S",
-   "views": 8,
+   "views": 11,
    "likes": 0,
    "comments": 0
   },
@@ -103,7 +139,7 @@
    "title": "Macy's Let Its Giant Balloons Fly Away",
    "published": "2026-11-26T23:17:12Z",
    "duration": "PT27S",
-   "views": 1048,
+   "views": 1050,
    "likes": 16,
    "comments": 0
   },
@@ -121,7 +157,7 @@
    "title": "A Crying Kid Started the Turkey Pardon",
    "published": "2026-11-26T00:00:57Z",
    "duration": "PT25S",
-   "views": 919,
+   "views": 925,
    "likes": 15,
    "comments": 0
   },
@@ -139,7 +175,7 @@
    "title": "Nvidia Gained Almost $1 Trillion in One Day",
    "published": "2026-11-25T01:42:19Z",
    "duration": "PT28S",
-   "views": 1237,
+   "views": 1239,
    "likes": 15,
    "comments": 1
   },
@@ -148,7 +184,7 @@
    "title": "A Doctor Stole Einstein's Brain for 43 Years",
    "published": "2026-11-24T02:00:31Z",
    "duration": "PT29S",
-   "views": 1525,
+   "views": 1528,
    "likes": 24,
    "comments": 0
   },
@@ -157,7 +193,7 @@
    "title": "115 Colonists Vanished and Left One Word",
    "published": "2026-11-24T00:30:31Z",
    "duration": "PT27S",
-   "views": 1374,
+   "views": 1377,
    "likes": 24,
    "comments": 2
   },
@@ -166,7 +202,7 @@
    "title": "What Thanksgiving Dinner Really Does to You",
    "published": "2026-11-23T23:00:31Z",
    "duration": "PT28S",
-   "views": 3094,
+   "views": 3097,
    "likes": 45,
    "comments": 0
   },
@@ -184,7 +220,7 @@
    "title": "The Time Traveler Who Came Back for a 1975 Computer",
    "published": "2026-11-22T13:30:56Z",
    "duration": "PT1M1S",
-   "views": 25,
+   "views": 27,
    "likes": 0,
    "comments": 0
   },
@@ -193,7 +229,7 @@
    "title": "The TV Dinner Was Born From 260 Tons of Leftover Turkey",
    "published": "2026-11-22T13:30:51Z",
    "duration": "PT1M",
-   "views": 1481,
+   "views": 1489,
    "likes": 44,
    "comments": 0
   },
@@ -202,7 +238,7 @@
    "title": "Agatha Christie Vanished for 11 Days and Never Explained Why",
    "published": "2026-11-22T13:30:48Z",
    "duration": "PT1M",
-   "views": 1261,
+   "views": 1266,
    "likes": 31,
    "comments": 4
   },
@@ -211,7 +247,7 @@
    "title": "The Curse of King Tut Skipped the Man Who Opened the Tomb",
    "published": "2026-11-21T13:23:53Z",
    "duration": "PT1M",
-   "views": 1377,
+   "views": 1378,
    "likes": 32,
    "comments": 0
   },
@@ -220,7 +256,7 @@
    "title": "The Ghost Ship Found Sailing With No One On Board",
    "published": "2026-11-21T13:23:53Z",
    "duration": "PT1M",
-   "views": 1236,
+   "views": 1239,
    "likes": 30,
    "comments": 0
   },
@@ -229,7 +265,7 @@
    "title": "The First Pilots in History Were a Sheep, a Duck and a Rooster",
    "published": "2026-11-21T13:23:33Z",
    "duration": "PT59S",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 0
   },
@@ -238,7 +274,7 @@
    "title": "The Man Who Jumped Out of a Plane With $200,000",
    "published": "2026-11-20T19:28:55Z",
    "duration": "PT1M1S",
-   "views": 1285,
+   "views": 1286,
    "likes": 25,
    "comments": 0
   },
@@ -247,7 +283,7 @@
    "title": "The US Navy Ship That Vanished With 306 People \ud83d\udea2\u2753",
    "published": "2026-11-20T13:34:06Z",
    "duration": "PT57S",
-   "views": 103,
+   "views": 104,
    "likes": 2,
    "comments": 0
   },
@@ -256,7 +292,7 @@
    "title": "This Town Has Been On Fire Since 1962 \ud83d\udd25 #shorts",
    "published": "2026-11-20T13:31:56Z",
    "duration": "PT56S",
-   "views": 1236,
+   "views": 1237,
    "likes": 22,
    "comments": 0
   },
@@ -265,7 +301,7 @@
    "title": "1.5 Billion Game That Took 8 Years \ud83d\ude33",
    "published": "2026-11-19T14:38:27Z",
    "duration": "PT1M3S",
-   "views": 1229,
+   "views": 1230,
    "likes": 34,
    "comments": 2
   },
@@ -274,7 +310,7 @@
    "title": "The Ship That Watched Titanic Sink \ud83d\udea2",
    "published": "2026-11-19T14:37:14Z",
    "duration": "PT55S",
-   "views": 1332,
+   "views": 1335,
    "likes": 21,
    "comments": 2
   },
@@ -292,7 +328,7 @@
    "title": "Nestl\u00e9 ne bola \"Natives ke bas ka nahi\" | Amul",
    "published": "2026-11-18T12:36:38Z",
    "duration": "PT45S",
-   "views": 958,
+   "views": 959,
    "likes": 4,
    "comments": 0
   },
@@ -301,7 +337,7 @@
    "title": "Grammar galat, phir bhi India ka sabse hit ad? | Amul",
    "published": "2026-11-18T12:35:41Z",
    "duration": "PT57S",
-   "views": 283,
+   "views": 284,
    "likes": 2,
    "comments": 0
   },
@@ -310,7 +346,7 @@
    "title": "Same Day, 2 Versions \ud83d\ude36 Bas Baat Karne Ka Tareeka Badla #shorts",
    "published": "2026-11-18T12:31:06Z",
    "duration": "PT1M57S",
-   "views": 860,
+   "views": 861,
    "likes": 8,
    "comments": 2
   },
@@ -319,7 +355,7 @@
    "title": "What if everyone in India jumps at thesame time?",
    "published": "2026-11-17T13:59:17Z",
    "duration": "PT39S",
-   "views": 1569,
+   "views": 1570,
    "likes": 19,
    "comments": 0
   },
@@ -328,7 +364,7 @@
    "title": "What if you jump on the Sun's surface?",
    "published": "2026-11-17T13:57:56Z",
    "duration": "PT38S",
-   "views": 1254,
+   "views": 1255,
    "likes": 12,
    "comments": 0
   },
@@ -337,7 +373,7 @@
    "title": "What if you get stung by 100 bees? \ud83d\udc1d #indianfood #whatif #ytshorts",
    "published": "2026-11-17T13:56:18Z",
    "duration": "PT38S",
-   "views": 1486,
+   "views": 1488,
    "likes": 17,
    "comments": 0
   },
@@ -355,7 +391,7 @@
    "title": "when a crocodile attacks on you",
    "published": "2026-11-15T17:20:58Z",
    "duration": "PT35S",
-   "views": 1235,
+   "views": 1236,
    "likes": 11,
    "comments": 2
   },
@@ -430,11 +466,11 @@
   "rows": [
    [
     "1kfidDVWTVw",
-    3080,
-    1679,
-    579,
+    3089,
+    1687,
+    581,
     18,
-    66.99,
+    66.93,
     3,
     45,
     0,
@@ -442,33 +478,21 @@
    ],
    [
     "uta1Ader5SM",
-    1493,
-    855,
-    278,
+    1525,
+    872,
+    285,
     17,
-    61.11,
+    61.27,
     3,
     24,
     0,
     0
    ],
    [
-    "KE_ab8u98hA",
-    1481,
-    736,
-    551,
-    42,
-    71.25,
-    1,
-    44,
-    0,
-    0
-   ],
-   [
     "c5kuP38fqKU",
-    1370,
-    797,
-    211,
+    1374,
+    800,
+    212,
     13,
     51.73,
     3,
@@ -477,24 +501,12 @@
     1
    ],
    [
-    "fYeBXgHZAxc",
-    1258,
-    663,
-    464,
-    38,
-    64.42,
-    1,
-    31,
-    0,
-    2
-   ],
-   [
     "R-dVnvXFZhY",
-    1218,
-    610,
+    1222,
+    613,
     208,
     18,
-    66.32,
+    66.14,
     2,
     13,
     0,
@@ -502,131 +514,191 @@
    ],
    [
     "gL7PGV1eOUI",
-    1163,
-    632,
-    314,
-    28,
-    94.94,
+    1206,
+    663,
+    324,
+    27,
+    93.29,
     0,
-    29,
+    30,
     1,
     0
    ],
    [
-    "VRKBvkMlwn0",
-    1048,
-    547,
-    185,
+    "1bThWQbjIa4",
+    1092,
+    644,
+    220,
     18,
-    67.37,
+    60.25,
+    2,
+    17,
     0,
+    0
+   ],
+   [
+    "VRKBvkMlwn0",
+    1060,
+    554,
+    186,
+    18,
+    67.3,
+    0,
+    16,
+    0,
+    0
+   ],
+   [
+    "f8w64YmA2KA",
+    987,
+    492,
+    137,
     14,
+    48.89,
+    1,
+    9,
     0,
     0
    ],
    [
     "-wP4No1l0wc",
-    801,
-    307,
-    135,
-    23,
-    94.44,
+    927,
+    356,
+    153,
+    22,
+    91.63,
     0,
-    14,
+    15,
     0,
     0
    ],
    [
-    "VSx7Sw84KV4",
-    180,
+    "GtUzds9Ox-8",
+    712,
+    355,
     97,
-    79,
-    44,
-    74.86,
+    14,
+    50.5,
     0,
+    6,
+    0,
+    0
+   ],
+   [
+    "BJDfXIyBmNE",
+    265,
+    88,
+    27,
+    15,
+    54.50000000000001,
+    1,
     5,
     0,
     0
    ],
    [
-    "ijnKYbVsMAE",
-    89,
-    46,
-    22,
-    23,
-    42.05,
+    "fYeBXgHZAxc",
+    118,
+    48,
+    30,
+    34,
+    57.29,
     0,
-    3,
+    2,
+    0,
+    0
+   ],
+   [
+    "KE_ab8u98hA",
+    56,
+    23,
+    27,
+    70,
+    116.9,
+    0,
+    0,
     0,
     0
    ],
    [
     "ObUXq52xsds",
-    78,
-    46,
-    30,
-    33,
-    60.260000000000005,
+    18,
+    9,
+    4,
+    28,
+    51.790000000000006,
     0,
-    1,
-    0,
-    0
-   ],
-   [
-    "3pqEJ8mLsiA",
-    26,
-    16,
-    5,
-    20,
-    34.47,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "w_bAL64-n8M",
-    25,
-    12,
-    6,
-    29,
-    48.95,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "2oSlRLq-mcI",
-    24,
-    14,
-    11,
-    44,
-    73.56,
-    0,
-    0,
+    2,
     0,
     0
    ],
    [
     "OhbgCXc2wB4",
-    13,
+    15,
     9,
     1,
-    9,
-    24.45,
+    11,
+    29.68,
     0,
     0,
     0,
     0
    ],
    [
-    "vojRniKdSck",
+    "VSx7Sw84KV4",
+    10,
+    5,
+    2,
+    32,
+    53.6,
+    0,
+    -2,
+    0,
+    0
+   ],
+   [
+    "w_bAL64-n8M",
     9,
-    4,
+    5,
     1,
-    21,
-    37.85,
+    18,
+    29.51,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    "vojRniKdSck",
+    8,
+    3,
+    1,
+    28,
+    49.41,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "3pqEJ8mLsiA",
+    7,
+    3,
+    0,
+    5,
+    9.34,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    "SVXTnDzmIkk",
+    6,
+    1,
+    1,
+    74,
+    212.16,
     0,
     0,
     0,
@@ -634,59 +706,11 @@
    ],
    [
     "U5CqD3rldzc",
-    7,
-    3,
-    1,
-    29,
-    70.24,
+    6,
+    2,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    "olMc2awPccs",
-    7,
-    3,
-    1,
-    21,
-    55.60000000000001,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "q0j5FGQiFP8",
-    7,
-    3,
-    1,
-    18,
-    41.37,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "SVXTnDzmIkk",
-    5,
-    1,
-    0,
-    35,
-    100.75,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "Njl5w5xBTBA",
-    4,
-    1,
-    0,
-    3,
-    0.79,
+    23,
+    56.43,
     0,
     0,
     0,
@@ -694,23 +718,107 @@
    ],
    [
     "SecdUa-ai6Y",
+    5,
     4,
-    3,
     1,
-    30,
-    5.32,
+    23,
+    4.12,
     0,
     1,
     0,
     0
    ],
    [
-    "YUXmGQsO3ZA",
+    "ijnKYbVsMAE",
+    5,
+    2,
+    1,
+    39,
+    71.21,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "olMc2awPccs",
+    5,
+    2,
+    0,
+    11,
+    29.48,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "w8yOncZIrSw",
+    5,
+    2,
+    0,
+    6,
+    22.33,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "2oSlRLq-mcI",
     3,
+    2,
+    0,
+    6,
+    10.19,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Njl5w5xBTBA",
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    "q0j5FGQiFP8",
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "MortE31P1yc",
+    2,
+    2,
+    2,
+    60,
+    26.780000000000005,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "YUXmGQsO3ZA",
+    2,
     1,
     0,
-    22,
-    119.58,
+    15,
+    80.91,
     0,
     0,
     0,
@@ -718,59 +826,11 @@
    ],
    [
     "iHvBQoR0ue0",
-    3,
-    1,
-    1,
-    112,
-    20.72,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "1s4jc0FC0VM",
-    2,
-    1,
-    0,
-    40,
-    101.95,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "cxbLm6ND_E8",
-    2,
-    1,
-    0,
-    42,
-    102.54,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "dvjw3Sotilc",
-    2,
     2,
     0,
-    27,
-    5.39,
     0,
-    1,
     0,
-    0
-   ],
-   [
-    "uJEekyvaf-I",
-    2,
-    1,
     0,
-    9,
-    110.99,
     0,
     0,
     0,
@@ -789,9 +849,21 @@
     0
    ],
    [
-    "aVBDJT-Bqxw",
+    "aKttDFRpuCg",
+    1,
     1,
     0,
+    28,
+    4.93,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "cxbLm6ND_E8",
+    1,
+    1,
     0,
     0,
     0,
@@ -801,12 +873,12 @@
     0
    ],
    [
-    "jmQm80pvvx4",
+    "dvjw3Sotilc",
     1,
-    0,
-    0,
-    0,
-    0,
+    1,
+    8,
+    518,
+    102.85,
     0,
     0,
     0,
@@ -821,6 +893,18 @@
     5.13,
     0,
     1,
+    0,
+    0
+   ],
+   [
+    "jmQm80pvvx4",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
     0,
     0
    ]
@@ -842,11 +926,11 @@
   "rows": [
    [
     "1kfidDVWTVw",
-    3080,
-    1679,
-    579,
+    3089,
+    1687,
+    581,
     18,
-    66.99,
+    66.93,
     3,
     45,
     0,
@@ -866,11 +950,11 @@
    ],
    [
     "uta1Ader5SM",
-    1493,
-    855,
-    278,
+    1525,
+    872,
+    285,
     17,
-    61.11,
+    61.27,
     3,
     24,
     0,
@@ -878,11 +962,11 @@
    ],
    [
     "OhbgCXc2wB4",
-    1482,
-    795,
+    1486,
+    797,
     331,
     22,
-    58.87,
+    58.86,
     3,
     17,
     0,
@@ -914,9 +998,9 @@
    ],
    [
     "c5kuP38fqKU",
-    1370,
-    797,
-    211,
+    1374,
+    800,
+    212,
     13,
     51.73,
     3,
@@ -938,13 +1022,13 @@
    ],
    [
     "ObUXq52xsds",
-    1327,
-    654,
+    1328,
+    655,
     408,
     31,
-    57.29,
+    57.269999999999996,
     3,
-    20,
+    21,
     0,
     1
    ],
@@ -962,7 +1046,7 @@
    ],
    [
     "fYeBXgHZAxc",
-    1258,
+    1260,
     663,
     464,
     38,
@@ -1010,11 +1094,11 @@
    ],
    [
     "SVXTnDzmIkk",
-    1232,
-    671,
-    250,
+    1235,
+    672,
+    252,
     21,
-    61.39,
+    61.61,
     2,
     11,
     0,
@@ -1034,11 +1118,11 @@
    ],
    [
     "R-dVnvXFZhY",
-    1218,
-    610,
+    1222,
+    613,
     208,
     18,
-    66.32,
+    66.14,
     2,
     13,
     0,
@@ -1046,11 +1130,11 @@
    ],
    [
     "cxbLm6ND_E8",
-    1209,
-    662,
+    1210,
+    663,
     266,
     22,
-    55.93,
+    55.85,
     0,
     14,
     0,
@@ -1058,25 +1142,49 @@
    ],
    [
     "gL7PGV1eOUI",
-    1163,
-    632,
-    314,
-    28,
-    94.94,
+    1206,
+    663,
+    324,
+    27,
+    93.29,
     0,
-    29,
+    30,
     1,
     0
    ],
    [
-    "VRKBvkMlwn0",
-    1048,
-    547,
-    185,
+    "1bThWQbjIa4",
+    1092,
+    644,
+    220,
     18,
-    67.37,
+    60.25,
+    2,
+    17,
     0,
+    0
+   ],
+   [
+    "VRKBvkMlwn0",
+    1060,
+    554,
+    186,
+    18,
+    67.3,
+    0,
+    16,
+    0,
+    0
+   ],
+   [
+    "f8w64YmA2KA",
+    987,
+    492,
+    137,
     14,
+    48.89,
+    1,
+    9,
     0,
     0
    ],
@@ -1093,6 +1201,18 @@
     0
    ],
    [
+    "-wP4No1l0wc",
+    927,
+    356,
+    153,
+    22,
+    91.63,
+    0,
+    15,
+    0,
+    0
+   ],
+   [
     "lVCM2OBPApc",
     860,
     488,
@@ -1105,14 +1225,14 @@
     1
    ],
    [
-    "-wP4No1l0wc",
-    801,
-    307,
-    135,
-    23,
-    94.44,
-    0,
+    "GtUzds9Ox-8",
+    712,
+    355,
+    97,
     14,
+    50.5,
+    0,
+    6,
     0,
     0
    ],
@@ -1125,6 +1245,18 @@
     38.87,
     0,
     2,
+    0,
+    0
+   ],
+   [
+    "BJDfXIyBmNE",
+    265,
+    88,
+    27,
+    15,
+    54.50000000000001,
+    1,
+    5,
     0,
     0
    ],
@@ -1202,11 +1334,11 @@
    ],
    [
     "YUXmGQsO3ZA",
-    5,
-    2,
+    6,
+    3,
     0,
-    16,
-    84.27,
+    15,
+    83.15,
     0,
     0,
     0,
@@ -1214,11 +1346,47 @@
    ],
    [
     "SecdUa-ai6Y",
+    5,
     4,
-    3,
     1,
-    30,
-    5.32,
+    23,
+    4.12,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    "w8yOncZIrSw",
+    5,
+    2,
+    0,
+    6,
+    22.33,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "MortE31P1yc",
+    3,
+    3,
+    5,
+    108,
+    48.16,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "dvjw3Sotilc",
+    3,
+    3,
+    9,
+    190,
+    37.88,
     0,
     1,
     0,
@@ -1237,24 +1405,12 @@
     0
    ],
    [
-    "dvjw3Sotilc",
-    2,
-    2,
-    0,
-    27,
-    5.39,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
-    "MortE31P1yc",
+    "aKttDFRpuCg",
     1,
     1,
-    3,
-    205,
-    90.93,
+    0,
+    28,
+    4.93,
     0,
     0,
     0,
@@ -1270,12 +1426,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-11-01",
-    0,
-    0,
-    0
-   ],
    [
     "2026-11-02",
     0,
@@ -1416,7 +1566,7 @@
    ],
    [
     "2026-11-25",
-    1572,
+    1547,
     0,
     0
    ],
@@ -1425,6 +1575,12 @@
     1806,
     0,
     0
+   ],
+   [
+    "2026-11-27",
+    3333,
+    5,
+    1
    ]
   ]
  },
@@ -1436,35 +1592,27 @@
   "rows": [
    [
     "SHORTS",
-    12748
+    13160
    ],
    [
     "YT_SEARCH",
-    455
+    420
    ],
    [
     "YT_OTHER_PAGE",
-    92
+    87
    ],
    [
     "YT_CHANNEL",
-    58
+    50
    ],
    [
     "SUBSCRIBER",
-    15
+    24
    ],
    [
     "EXT_URL",
-    15
-   ],
-   [
-    "NO_LINK_OTHER",
-    1
-   ],
-   [
-    "RELATED_VIDEO",
-    1
+    13
    ],
    [
     "PLAYLIST",
@@ -1473,6 +1621,10 @@
    [
     "SOUND_PAGE",
     1
+   ],
+   [
+    "NO_LINK_OTHER",
+    0
    ]
   ]
  },
@@ -1484,43 +1636,43 @@
   "rows": [
    [
     "US",
-    9704
+    8681
    ],
    [
     "IN",
-    983
+    1049
    ],
    [
     "PH",
-    410
+    736
    ],
    [
     "CA",
-    253
+    306
    ],
    [
     "GB",
-    231
+    273
    ],
    [
     "AU",
-    124
+    205
    ],
    [
     "ID",
-    112
-   ],
-   [
-    "ZA",
-    55
+    168
    ],
    [
     "MY",
-    46
+    107
+   ],
+   [
+    "ZA",
+    94
    ],
    [
     "DE",
-    37
+    62
    ]
   ]
  },
@@ -1532,45 +1684,53 @@
   "rows": [
    [
     "US",
-    13359
+    14403
    ],
    [
     "IN",
-    9630
+    9847
    ],
    [
     "PH",
-    771
+    1187
    ],
    [
     "GB",
-    739
+    893
    ],
    [
     "CA",
-    486
+    583
    ],
    [
     "ZA",
-    459
+    529
    ],
    [
     "ID",
-    228
-   ],
-   [
-    "DE",
-    218
+    320
    ],
    [
     "AU",
-    212
+    314
    ],
    [
-    "PK",
-    165
+    "DE",
+    280
+   ],
+   [
+    "MY",
+    196
    ]
   ]
+ },
+ "long_traffic_nN6QeOTJ0Zo": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": []
  },
  "long_traffic_9Jwr3x4zOfc": {
   "cols": [
@@ -1586,7 +1746,18 @@
    "views",
    "estimatedMinutesWatched"
   ],
-  "rows": []
+  "rows": [
+   [
+    "YT_CHANNEL",
+    1,
+    0
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
  },
  "long_traffic_SecdUa-ai6Y": {
   "cols": [
@@ -1596,14 +1767,14 @@
   ],
   "rows": [
    [
+    "YT_CHANNEL",
+    3,
+    0
+   ],
+   [
     "SUBSCRIBER",
     2,
     1
-   ],
-   [
-    "YT_CHANNEL",
-    2,
-    0
    ],
    [
     "NO_LINK_OTHER",
@@ -1673,12 +1844,12 @@
   ],
   "rows": [
    [
-    "NO_LINK_OTHER",
-    1,
-    0
+    "YT_CHANNEL",
+    2,
+    9
    ],
    [
-    "YT_CHANNEL",
+    "NO_LINK_OTHER",
     1,
     0
    ]
@@ -1691,6 +1862,16 @@
    "estimatedMinutesWatched"
   ],
   "rows": [
+   [
+    "SUBSCRIBER",
+    1,
+    0
+   ],
+   [
+    "YT_CHANNEL",
+    1,
+    1
+   ],
    [
     "YT_SEARCH",
     1,
@@ -1708,47 +1889,47 @@
    [
     "age13-17",
     "female",
-    7.3
+    6.8
    ],
    [
     "age13-17",
     "male",
-    17.5
+    16.9
    ],
    [
     "age18-24",
     "female",
-    3
+    2.7
    ],
    [
     "age18-24",
     "male",
-    10.2
+    10.3
    ],
    [
     "age25-34",
     "female",
-    8.4
+    8.5
    ],
    [
     "age25-34",
     "male",
-    17.9
+    18.4
    ],
    [
     "age35-44",
     "female",
-    10.6
+    10.9
    ],
    [
     "age35-44",
     "male",
-    11.5
+    10.9
    ],
    [
     "age45-54",
     "female",
-    3.8
+    4.6
    ],
    [
     "age45-54",
@@ -1763,21 +1944,29 @@
    [
     "age55-64",
     "male",
-    1.3
+    1
    ],
    [
     "age65-",
     "female",
-    0.5
+    0.8
    ],
    [
     "age65-",
     "male",
-    0.4
+    0.7
    ]
   ]
  },
  "recent_comments": [
+  {
+   "thread_id": "UgwUEKCVEmk9DlQmXkN4AaABAg",
+   "video_id": "N5Vb9zpFQZ0",
+   "author": "@vanessarichard8903",
+   "text": "First comment i liked saved and subbed",
+   "published": "2026-11-29T23:24:21Z",
+   "replies": 0
+  },
   {
    "thread_id": "Ugx76iX0_VVoL-2gayN4AaABAg",
    "video_id": "Razs_4cSFqs",
