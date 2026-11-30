@@ -193,6 +193,174 @@
   }
  },
  {
+  "file": "2-mothman-p2.mp4",
+  "cover": "2-mothman-p2.cover.jpg",
+  "slot": "part 2",
+  "title": "It Chased Their Car at 100 MPH (Part 2)",
+  "title_options": [
+   "It Chased Their Car at 100 MPH (Part 2)",
+   "46 Died the Night It Was Seen (Part 2)",
+   "The Red Eyes Stopped After This (Part 2)",
+   "A Bridge Fell in Under a Minute (Part 2)",
+   "What Fell 13 Months After It Came (Part 2)"
+  ],
+  "cover_text": "THEN IT FELL",
+  "cover_text_words": 3,
+  "hook": "In 1967, a bridge full of Christmas shoppers fell into the Ohio River in under a minute. Yesterday: two couples said a red-eyed thing chased them here.",
+  "mid_hook": "For a year, people had reported that creature. Locals asked: was it a warning?",
+  "loop_line": "That tiny crack is why America started inspecting its bridges. (complete last sentence + 0.6 s breath; the final drone move lands on the exact cover framing of the still-standing bridge, so the replay drops straight into the collapse)",
+  "est_seconds": 25.9,
+  "drone_shots": 2,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "voice": "Kokoro af_heart x1.2",
+  "description": "Dec 15, 1967: the Silver Bridge between Point Pleasant, West Virginia and Ohio fell into the Ohio River at rush hour, full of Christmas shoppers. For a year before, people had reported a red-eyed winged creature there. Do you think it was a warning, or just a crack? #mystery #truestory #history #mothman #shorts",
+  "tags": [
+   "mothman",
+   "silver bridge collapse",
+   "point pleasant",
+   "mothman part 2",
+   "true story",
+   "mystery",
+   "history"
+  ],
+  "plan_why": "Mandatory Part 2 of 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0) + week test. CHANGE since morning: Part 1 is the slowest Short of the week (218 public views in 8.2 h vs 'He Walked Into a Bar' 430 in 6.6 h), so most Part 2 viewers will NOT have seen Part 1. Open on the hard, stand-alone fact (bridge falls) in the first 1.5 s, recap in ONE short line after it, then the crack payoff. Title stays (same stem, week test).",
+  "plan_change": "none: plan title and cover_text used as written; plan hook used as the first two lines (stand-alone fact first, then the one-line 'Yesterday:' recap; 'chased their car there' shortened to 'chased them here').",
+  "sources": [
+   "en.wikipedia.org/wiki/Silver_Bridge (Dec 15, 1967, rush hour, 46 deaths, 31 vehicles fell; defect 0.1 in / 2.5 mm deep in one eyebar)",
+   "wvpublic.org 'The Silver Bridge collapses, killing 46, December 15, 1967' (Christmas shoppers)",
+   "highways.dot.gov 'FHWA marks 50th anniversary of Silver Bridge collapse' + npr.org/2007/08/02/12449979 (led to the National Bridge Inspection Standards, 1971)",
+   "Smithsonian Magazine (2021) / History.com Mothman (sightings Nov 1966-Dec 1967; locals linked it to the collapse; told as what people said)"
+  ],
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 25.9 s.",
+   "Sign-off 'Follow for one strange true story every night' spoken right before the payoff with the FOLLOW FOR MORE button beat; last spoken line is a complete sentence + 0.6 s breath.",
+   "'slot' written: part 2.",
+   "Part 2: same title stem + '(Part 2)'; first 1.5 s = the strongest stand-alone fact (bridge full of Christmas shoppers falls into the Ohio River) with frame 1 already mid-collapse; then ONE 'Yesterday:' recap line (flashback grade + YESTERDAY stamp), then the payoff (the 0.1-inch crack + national inspections). Works without Part 1.",
+   "Title keeps the WIN pattern (ordinary couples + 100 MPH), 39 chars; cover text 3 words.",
+   "Trailer already queued, so only slots 1 and 2 built (3 Shorts total).",
+   "long_video_id: no long on this topic, none set.",
+   "Rule 13 (next Part 1 = named American + number): no Part 1 today; noted for tomorrow."
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook_0_1s": 9,
+     "frame1_cover": 0,
+     "visual_quality": 0,
+     "animation_smoothness": 0,
+     "pacing": 7,
+     "caption_readability": 0,
+     "voice_sound": 0,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "first draft 109 words (~33 s)",
+     "'after the fall' ambiguous"
+    ],
+    "fixed": [
+     "cut to 84 words / 25.9 s",
+     "'after the collapse'"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 5,
+     "visual_quality": 6,
+     "animation_smoothness": 7,
+     "pacing": 7,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "cover collapse too far and small, red circle on tiny cars at the edge",
+     "'in under a minute' shot keyed on 'in' = 'In 1967', so it never showed (no stopwatch)",
+     "creature on the tower top invisible (no face(camera), hidden behind a tower leg, camera among the chain links)",
+     "townsfolk out of frame",
+     "black trapezoid on the horizon in the drone (sky dome clipped by the far plane)",
+     "checklist over the inspector's head"
+    ],
+    "fixed": [
+     "closer low cover camera on the breaking span, circle tracks the falling section",
+     "keyed on 'under'",
+     "perch added to the facing list, camera orbit moved to the side of the tower, month card moved left",
+     "camera behind the townsfolk aimed between them and the tower",
+     "sky dome r 480 following the camera",
+     "checklist moved up"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft full speed",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 7,
+     "animation_smoothness": 7,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "motion_check DEAD 8.6-9.9 s (candles shot) and 20.6-21.9 s (eyebar macro)",
+     "drone shot started with the bridge already fallen, the fall itself was missed"
+    ],
+    "fixed": [
+     "crane + dolly on the candles shot; eyebar macro drifts/scales, magnifier sweeps, camera dolly behind",
+     "collapse now starts at the beginning of the drone shot"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "D final file",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "audio peak -0.0 dBFS (clipping risk)"
+    ],
+    "fixed": [
+     "alimiter on the final audio: peak -1.0 dBFS, -14.1 LUFS (video stream copied, not re-encoded)"
+    ],
+    "checks": "25.93 s, 1440x2560 h264 30 fps, ~16.8 MB, motion_check 0 DEAD, frame 1 readable at 180 px, last shot lands on the cover framing"
+   }
+  ],
+  "final_scores": {
+   "hook_0_1s": 8,
+   "frame1_cover": 8,
+   "visual_quality": 8,
+   "animation_smoothness": 8,
+   "pacing": 8,
+   "caption_readability": 8,
+   "voice_sound": 8,
+   "story_payoff_loop": 8,
+   "title_cover_hook_match": 8,
+   "factual_accuracy": 9
+  }
+ },
+ {
   "file": "3-shaffer-trailer.mp4",
   "cover": "3-shaffer-trailer.cover.jpg",
   "slot": "trailer",

@@ -1,0 +1,59 @@
+{
+ "voice": "af_heart",
+ "speed": 1.15,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "What Happens If You Never Cut Your Nails",
+ "hi": [
+  "28 feet.",
+  "spirals.",
+  "heavy,",
+  "puzzle.",
+  "record.",
+  "second",
+  "every",
+  "gone."
+ ],
+ "sources": [
+  "Guinness World Records, 'Lee Redmond: Longest fingernails on a pair of hands ever (female)' (Hall of Fame): Salt Lake City, Utah; nails grown since 1979; 8.65 m (28 ft 4.5 in) in total when measured in 2008",
+  "Guinness World Records news (Aug 2023), 'How woman with longest fingernails tragically broke them in car crash': she lost the nails in a car accident in Salt Lake City in February 2009",
+  "UPI (Feb 13, 2009) / NBC News (Feb 2009) 'Crash breaks woman's record-length fingernails': Redmond was thrown from the vehicle, injured, and the nails broke",
+  "Nail curling: very long nails do not grow straight; the plate curves and twists into corkscrews as it lengthens (visible in every Guinness photo of record nails)."
+ ],
+ "lines": [
+  {
+   "text": "One woman in Utah didn't cut her nails for thirty years, and they grew to twenty-eight feet.",
+   "caps": "One | woman | in Utah | didn't | cut | her nails | for 30~thirty | years, | and they | grew to | *28 feet.~twenty-eight"
+  },
+  {
+   "text": "After a few inches, nails stop growing straight. They twist into spirals.",
+   "caps": "After | a few | inches, | nails stop | growing | straight. | They twist | into *spirals."
+  },
+  {
+   "text": "They get heavy, so every little thing becomes a puzzle.",
+   "caps": "They get | *heavy, | so every | little | thing | becomes | a *puzzle."
+  },
+  {
+   "text": "Getting dressed, driving, even sleeping.",
+   "caps": "Getting | dressed, | driving, | even | sleeping."
+  },
+  {
+   "text": "In 2008, Guinness named them a world record.",
+   "caps": "In 2008,~two | Guinness | named | them | a world | *record."
+  },
+  {
+   "text": "But months later, one second took them all.",
+   "caps": "But | months | later, | one *second | took | them all."
+  },
+  {
+   "text": "Follow for tomorrow's what-if.",
+   "caps": "Follow | for | tomorrow's | what-if."
+  },
+  {
+   "text": "A car crash in Salt Lake City snapped every nail. She survived, but thirty years of nails were gone.",
+   "caps": "A car | crash | in Salt | Lake City | snapped | *every | nail. | She | survived, | but 30~thirty | years | of nails | were *gone."
+  }
+ ]
+}

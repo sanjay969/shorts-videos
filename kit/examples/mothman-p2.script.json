@@ -1,0 +1,58 @@
+{
+ "voice": "af_heart",
+ "speed": 1.2,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "It Chased Their Car at 100 MPH (Part 2)",
+ "hi": [
+  "minute.",
+  "red-eyed",
+  "46",
+  "warning?",
+  "stopped",
+  "crack",
+  "inspecting"
+ ],
+ "sources": [
+  "Wikipedia, 'Silver Bridge': eyebar-chain suspension bridge between Point Pleasant, WV and Gallipolis (Kanauga), OH; collapsed during rush-hour traffic on December 15, 1967, at 4:58 PM; 46 deaths; 31 of the 37 vehicles on the bridge fell with it; cause: a defect 0.1 in (2.5 mm) deep in a single eyebar link (stress corrosion + corrosion fatigue)",
+  "WV Public Broadcasting, 'The Silver Bridge collapses, killing 46, December 15, 1967': crowded with Christmas shoppers at rush hour; fell into the Ohio River",
+  "FHWA, 'FHWA marks 50th anniversary of Silver Bridge collapse' / NPR (Aug 2, 2007) 'Earlier disaster led to focus on bridge safety': the collapse led to the National Bridge Inspection Standards (1971), the first national bridge inspection rules",
+  "Smithsonian Magazine (2021) / History.com: Mothman sightings Nov 1966 - Dec 1967; locals linked the creature to the collapse; many reported the sightings ended after it. Presented as what people SAID, the crack as fact."
+ ],
+ "lines": [
+  {
+   "text": "In 1967, a bridge full of Christmas shoppers fell into the Ohio River in under a minute.",
+   "caps": "In 1967,~nineteen | a bridge | full of | Christmas | shoppers | fell | into the | Ohio | River | in under | a *minute."
+  },
+  {
+   "text": "Yesterday: two couples said a red-eyed thing chased them here.",
+   "caps": "Yesterday: | two | couples | said a | *red-eyed | thing | chased | them here."
+  },
+  {
+   "text": "Forty-six people died.",
+   "caps": "*46~forty-six | people | died."
+  },
+  {
+   "text": "For a year, people had reported that creature. Locals asked: was it a warning?",
+   "caps": "For a | year, | people | had reported | that | creature. | Locals | asked: | was it a | *warning?"
+  },
+  {
+   "text": "Many say the sightings stopped after the collapse.",
+   "caps": "Many | say the | sightings | *stopped | after the | collapse."
+  },
+  {
+   "text": "Follow for one strange true story every night.",
+   "caps": "Follow | for one | strange | true story | every | night."
+  },
+  {
+   "text": "The real cause? A crack one-tenth of an inch deep, in one steel link.",
+   "caps": "The real | cause? | A *crack | 1/10~one-tenth | of an | inch | deep, | in one | steel | link."
+  },
+  {
+   "text": "That tiny crack is why America started inspecting its bridges.",
+   "caps": "That | tiny | crack | is why | America | started | *inspecting | its bridges."
+  }
+ ]
+}
