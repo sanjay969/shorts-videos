@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30T03:41:02.959713Z",
+ "generated_utc": "2026-11-30T08:41:42.730416Z",
  "errors": [],
  "channel": {
-  "viewCount": "37198",
+  "viewCount": "37587",
   "subscriberCount": "51",
   "hiddenSubscriberCount": false,
   "videoCount": "43"
@@ -22,7 +22,7 @@
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 147,
+   "views": 326,
    "likes": 7,
    "comments": 0
   },
@@ -31,18 +31,18 @@
    "title": "It Chased Their Car at 100 MPH (Part 1)",
    "published": "2026-11-30T00:31:59Z",
    "duration": "PT29S",
-   "views": 160,
-   "likes": 4,
-   "comments": 0
+   "views": 218,
+   "likes": 5,
+   "comments": 1
   },
   {
    "id": "N5Vb9zpFQZ0",
    "title": "What Happens If You Don't Sleep for 11 Days",
    "published": "2026-11-29T23:01:48Z",
    "duration": "PT29S",
-   "views": 1077,
-   "likes": 19,
-   "comments": 1
+   "views": 1109,
+   "likes": 18,
+   "comments": 2
   },
   {
    "id": "9Jwr3x4zOfc",
@@ -58,7 +58,7 @@
    "title": "He Walked Into a Bar and Never Walked Out",
    "published": "2026-11-29T02:01:32Z",
    "duration": "PT26S",
-   "views": 942,
+   "views": 947,
    "likes": 12,
    "comments": 1
   },
@@ -67,7 +67,7 @@
    "title": "Why She Paid $500 for the Rock That Hit Her",
    "published": "2026-11-29T00:31:34Z",
    "duration": "PT23S",
-   "views": 1129,
+   "views": 1151,
    "likes": 15,
    "comments": 1
   },
@@ -94,7 +94,7 @@
    "title": "No One Can Read This 600-Year-Old Book",
    "published": "2026-11-27T09:37:38Z",
    "duration": "PT29S",
-   "views": 938,
+   "views": 939,
    "likes": 12,
    "comments": 0
   },
@@ -112,7 +112,7 @@
    "title": "Why She Built Stairs Into the Ceiling",
    "published": "2026-11-27T09:35:48Z",
    "duration": "PT31S",
-   "views": 1138,
+   "views": 1144,
    "likes": 18,
    "comments": 0
   },
@@ -121,7 +121,7 @@
    "title": "He Washed Dishes at Denny's. Now He Runs Nvidia",
    "published": "2026-11-27T09:35:07Z",
    "duration": "PT30S",
-   "views": 1013,
+   "views": 1015,
    "likes": 10,
    "comments": 0
   },
@@ -202,7 +202,7 @@
    "title": "What Thanksgiving Dinner Really Does to You",
    "published": "2026-11-23T23:00:31Z",
    "duration": "PT28S",
-   "views": 3097,
+   "views": 3098,
    "likes": 45,
    "comments": 0
   },
@@ -238,7 +238,7 @@
    "title": "Agatha Christie Vanished for 11 Days and Never Explained Why",
    "published": "2026-11-22T13:30:48Z",
    "duration": "PT1M",
-   "views": 1266,
+   "views": 1267,
    "likes": 31,
    "comments": 4
   },
@@ -310,7 +310,7 @@
    "title": "The Ship That Watched Titanic Sink \ud83d\udea2",
    "published": "2026-11-19T14:37:14Z",
    "duration": "PT55S",
-   "views": 1335,
+   "views": 1336,
    "likes": 21,
    "comments": 2
   },
@@ -373,7 +373,7 @@
    "title": "What if you get stung by 100 bees? \ud83d\udc1d #indianfood #whatif #ytshorts",
    "published": "2026-11-17T13:56:18Z",
    "duration": "PT38S",
-   "views": 1488,
+   "views": 1489,
    "likes": 17,
    "comments": 0
   },
@@ -382,7 +382,7 @@
    "title": "What If You Eat Only Maggi For 30 Days \ud83e\udd2f",
    "published": "2026-11-16T14:27:10Z",
    "duration": "PT42S",
-   "views": 1363,
+   "views": 1364,
    "likes": 14,
    "comments": 0
   },
@@ -391,7 +391,7 @@
    "title": "when a crocodile attacks on you",
    "published": "2026-11-15T17:20:58Z",
    "duration": "PT35S",
-   "views": 1236,
+   "views": 1237,
    "likes": 11,
    "comments": 2
   },
@@ -506,7 +506,7 @@
     613,
     208,
     18,
-    66.14,
+    66.22,
     2,
     13,
     0,
@@ -518,7 +518,7 @@
     663,
     324,
     27,
-    93.29,
+    93.31,
     0,
     30,
     1,
@@ -566,7 +566,7 @@
     356,
     153,
     22,
-    91.63,
+    91.68,
     0,
     15,
     0,
@@ -1122,7 +1122,7 @@
     613,
     208,
     18,
-    66.14,
+    66.22,
     2,
     13,
     0,
@@ -1146,7 +1146,7 @@
     663,
     324,
     27,
-    93.29,
+    93.31,
     0,
     30,
     1,
@@ -1206,7 +1206,7 @@
     356,
     153,
     22,
-    91.63,
+    91.68,
     0,
     15,
     0,
@@ -1592,11 +1592,11 @@
   "rows": [
    [
     "SHORTS",
-    13160
+    13134
    ],
    [
     "YT_SEARCH",
-    420
+    417
    ],
    [
     "YT_OTHER_PAGE",
@@ -1960,12 +1960,20 @@
  },
  "recent_comments": [
   {
+   "thread_id": "UgyMO5u2W_uqb8k6BLR4AaABAg",
+   "video_id": "UqKZDOkpLx0",
+   "author": "@RedactHour",
+   "text": "What do you think those two couples really saw that night? \ud83d\udc40",
+   "published": "2026-11-30T03:53:18Z",
+   "replies": 0
+  },
+  {
    "thread_id": "UgwUEKCVEmk9DlQmXkN4AaABAg",
    "video_id": "N5Vb9zpFQZ0",
    "author": "@vanessarichard8903",
    "text": "First comment i liked saved and subbed",
    "published": "2026-11-29T23:24:21Z",
-   "replies": 0
+   "replies": 1
   },
   {
    "thread_id": "Ugx76iX0_VVoL-2gayN4AaABAg",
