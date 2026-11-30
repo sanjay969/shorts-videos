@@ -118,7 +118,7 @@ export function buildShots(E) {
     } });
     cue(st, 'whoosh', { gain: 0.5 }); for (let i = 0; i < 8; i++) cue(st + 0.1 + i * 0.15, 'slide', { dur: 0.15, gain: 0.25 }); cue(W('reported', 3), 'slam', { gain: 0.7 }); }
   // 8 · "Locals asked: was it a warning?" townsfolk on the riverbank look up at the tower; ? marks
-  { const st = W('locals', 3) - 0.1, ww = W('warning', 3);
+  { const st = W('was', 3) - 0.1, ww = W('warning', 3);
     add({ id: 'B08', at: st, note: 'low angle behind three bundled-up townsfolk on the riverbank, looking up at the silver tower where two red eyes glow; worried, pointing; ? marks; Dutch tilt', draw(lt, d, t, blit) {
       const k = eio(clamp(lt / d)); BR.update(t); BR.collapse(0); only(...locals); BR.perch.eyes(1);
       locals[0].at(-26, 1.5, 300); locals[1].at(-24.4, 1.5, 300.6); locals[2].at(-22.8, 1.5, 300.1);
@@ -182,15 +182,15 @@ export function buildShots(E) {
     } });
     cue(st, 'whoosh', { gain: 0.5 }); [0.5, 0.85, 1.2].forEach((o) => cue(st + o, 'ding', { gain: 0.35 })); }
   // 14 · "inspecting its bridges." DRONE pull-back over the intact bridge, ending on the cover framing (loop)
-  { const st = W('inspecting', 7) - 0.12;
-    add({ id: 'B14', at: st, note: 'DRONE: fast rising pull-back from the inspector over the whole intact silver bridge at dusk, sweeping down to the exact cover framing (the replay continues into the collapse); stamp INSPECTED', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); BR.update(t); BR.collapse(0); only(insp); BR.perch.eyes(0);
+  { const st = W('but', 7) - 0.12, wm = W('mothman', 7);
+    add({ id: 'B14', at: st, note: 'DRONE: fast rising pull-back from the inspector over the whole intact silver bridge at dusk, sweeping down to the exact cover framing; at "Mothman" two red eyes glow on the tower top and in the sky (the replay continues into the collapse)', draw(lt, d, t, blit) {
+      const k = eio(clamp(lt / d)); BR.update(t); BR.collapse(0); only(insp); BR.perch.eyes(clamp((t - wm + 0.35) / 0.5));
       insp.set({ mood: 'proud', armR: [150, -10], holdR: FLASHLIGHT, armL: [80, -60], holdL: P2.clip, blink: blink(t) });
       const from = V3(lerp(-18, COVER.from.x, k), lerp(30, COVER.from.y, k) + Math.sin(k * Math.PI) * 30, lerp(170, COVER.from.z, k)), at = V3(lerp(-3.8, COVER.at.x, k), lerp(18, COVER.at.y, k), lerp(196, COVER.at.z, k));
       shootB([insp], from, at, { ...LKb, fov: 52 }, lerp(0.1, -0.03, k));
-      blit(); zoomBlur(GL(), Math.sin(k * Math.PI) * 0.5, { cy: 900 }); topShade(0.5 + k * 0.1); if (lt < d * 0.55) stamp(['INSPECTED'], (lt - 0.1) / 0.25, { y: 360, size: 96, col: '#2E8A4A' });
+      blit(); zoomBlur(GL(), Math.sin(k * Math.PI) * 0.5, { cy: 900 }); topShade(0.5 + k * 0.1); eyesECU(clamp((t - wm + 0.2) / 0.4) * 0.55, t, { y: 560 });
     } });
-    cue(st, 'stamp', { gain: 0.6 }); cue(st + 0.1, 'whoosh', { dur: 1.4, gain: 0.8 }); cue(T.dur - 0.9, 'riser', { dur: 0.9, gain: 0.5 }); }
+    cue(wm - 0.2, 'heartbeat', { gain: 0.6 }); cue(st + 0.1, 'whoosh', { dur: 1.4, gain: 0.8 }); cue(T.dur - 0.9, 'riser', { dur: 0.9, gain: 0.5 }); }
 
   return { shots: S, cues: CUES };
 }

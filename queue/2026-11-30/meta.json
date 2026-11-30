@@ -207,9 +207,9 @@
   "cover_text": "THEN IT FELL",
   "cover_text_words": 3,
   "hook": "In 1967, a bridge full of Christmas shoppers fell into the Ohio River in under a minute. Yesterday: two couples said a red-eyed thing chased them here.",
-  "mid_hook": "For a year, people had reported that creature. Locals asked: was it a warning?",
-  "loop_line": "That tiny crack is why America started inspecting its bridges. (complete last sentence + 0.6 s breath; the final drone move lands on the exact cover framing of the still-standing bridge, so the replay drops straight into the collapse)",
-  "est_seconds": 25.9,
+  "mid_hook": "For a year, people reported that creature. Was it a warning?",
+  "loop_line": "That crack changed how America inspects bridges. But in Point Pleasant, many still link it to Mothman. (complete last sentence + 0.6 s breath; answers the 'was it a warning?' question and returns to the red eyes on the cover framing, so the replay drops into the collapse)",
+  "est_seconds": 27.0,
   "drone_shots": 2,
   "fps": 30,
   "motion_blur": "MBLUR=2",
@@ -225,7 +225,7 @@
    "history"
   ],
   "plan_why": "Mandatory Part 2 of 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0) + week test. CHANGE since morning: Part 1 is the slowest Short of the week (218 public views in 8.2 h vs 'He Walked Into a Bar' 430 in 6.6 h), so most Part 2 viewers will NOT have seen Part 1. Open on the hard, stand-alone fact (bridge falls) in the first 1.5 s, recap in ONE short line after it, then the crack payoff. Title stays (same stem, week test).",
-  "plan_change": "none: plan title and cover_text used as written; plan hook used as the first two lines (stand-alone fact first, then the one-line 'Yesterday:' recap; 'chased their car there' shortened to 'chased them here').",
+  "plan_change": "none for title/hook/cover_text. Ending changed after Sanjay's review (30 Nov: 'adhuri baat' on the Mothman P2 end): the mid-hook question 'was it a warning?' is now answered in the last line (cause = crack, but locals still link it to Mothman).",
   "sources": [
    "en.wikipedia.org/wiki/Silver_Bridge (Dec 15, 1967, rush hour, 46 deaths, 31 vehicles fell; defect 0.1 in / 2.5 mm deep in one eyebar)",
    "wvpublic.org 'The Silver Bridge collapses, killing 46, December 15, 1967' (Christmas shoppers)",
@@ -345,6 +345,28 @@
      "alimiter on the final audio: peak -1.0 dBFS, -14.1 LUFS (video stream copied, not re-encoded)"
     ],
     "checks": "25.93 s, 1440x2560 h264 30 fps, ~16.8 MB, motion_check 0 DEAD, frame 1 readable at 180 px, last shot lands on the cover framing"
+   },
+   {
+    "pass": 4,
+    "stage": "owner feedback + re-render",
+    "scores": {
+     "hook_0_1s": 8,
+     "frame1_cover": 8,
+     "visual_quality": 8,
+     "animation_smoothness": 8,
+     "pacing": 8,
+     "caption_readability": 8,
+     "voice_sound": 8,
+     "story_payoff_loop": 9,
+     "title_cover_hook_match": 8,
+     "factual_accuracy": 9
+    },
+    "problems_found": [
+     "Sanjay: ending felt unfinished - the 'was it a warning?' question was never answered; video ended on inspections, not on the creature"
+    ],
+    "fixed": [
+     "last line rewritten to close the loop on Mothman, red eyes return on the final cover framing; line 3 trimmed to keep 27.0 s; re-rendered MBLUR=2, limiter peak -0.4 dBFS, -13.9 LUFS, 0 DEAD"
+    ]
    }
   ],
   "final_scores": {
@@ -355,7 +377,7 @@
    "pacing": 8,
    "caption_readability": 8,
    "voice_sound": 8,
-   "story_payoff_loop": 8,
+   "story_payoff_loop": 9,
    "title_cover_hook_match": 8,
    "factual_accuracy": 9
   }
