@@ -1,0 +1,1 @@
+Brian Shaffer long (16:9, 9.4 min) + trailer, 30 Nov 2026. Landscape setup as in long-flight19/README.md; main.js here draws chapter cards from script.chapters. shots.js uses a template table (line -> 1-3 shot templates, auto-split so no shot > 4 s). Known issue: many 1-2 s DEAD stretches (see review-lessons 18).

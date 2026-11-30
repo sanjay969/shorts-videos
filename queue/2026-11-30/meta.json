@@ -1,0 +1,72 @@
+[
+ {
+  "file": "3-shaffer-trailer.mp4",
+  "cover": "3-shaffer-trailer.cover.jpg",
+  "slot": "trailer",
+  "related_long_title": "What Happened to Brian Shaffer? No Camera Saw Him Leave",
+  "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
+  "title_options": [
+   "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
+   "Cameras Saw Him Go Up. Never Come Down",
+   "Brian Shaffer: 20 Years, Not One Clue"
+  ],
+  "cover_text": "NEVER CAME DOWN",
+  "cover_text_words": 3,
+  "hook": "Cameras filmed Brian Shaffer riding up to this bar, and he never came back down.",
+  "voice": "Kokoro af_heart x1.1",
+  "est_seconds": 28.0,
+  "description": "April 1, 2006: cameras filmed Ohio State med student Brian Shaffer riding an escalator up to a Columbus bar at 1:15 AM. Not one camera ever saw him leave. Would you have noticed him walk out? Full documentary on the channel: What Happened to Brian Shaffer? #mystery #unsolved #missing #shorts",
+  "tags": [
+   "brian shaffer",
+   "what happened to brian shaffer",
+   "unsolved mystery",
+   "missing person",
+   "columbus ohio",
+   "cold case",
+   "true story"
+  ],
+  "self_review": [
+   {
+    "pass": 1,
+    "scores": {
+     "hook": 8,
+     "visual": 7,
+     "smoothness": 6,
+     "pacing": 8,
+     "sound": 8,
+     "captions": 8,
+     "facts": 9
+    },
+    "problems_found": [
+     "'FOLLOW FOR MORE' beat but no 'full story' end card",
+     "motion_check: DEAD 0-1.4 s (cover push too slow) and 24.9-27.9 s (end loop shot)",
+     "28.8 s (rule 20-28 s)"
+    ],
+    "fixed": [
+     "end card 'FULL STORY ON THE CHANNEL' on the last shot",
+     "faster eased dolly + roll in the first 1.1 s, orbit drift on the end shot; re-rendered those 2 segments and spliced (motion_check: 0 DEAD)",
+     "trimmed 2 lines -> 28.0 s"
+    ]
+   },
+   {
+    "pass": 2,
+    "scores": {
+     "hook": 8,
+     "visual": 7,
+     "smoothness": 8,
+     "pacing": 8,
+     "sound": 8,
+     "captions": 8,
+     "facts": 9
+    },
+    "problems_found": [
+     "visuals are close to the topic Short Razs_4cSFqs (same set and many framings)"
+    ],
+    "fixed": [
+     "new script, new hook text and end card; lesson 20 logged for next time"
+    ]
+   }
+  ],
+  "note": "Trailer Short for long/2026-11-30 (the Shorts -> long bridge). 9 PM ET slot. Sanjay: set Related video = the long once both are live. The daily build should add slots 1 and 2 only (max 3 Shorts)."
+ }
+]

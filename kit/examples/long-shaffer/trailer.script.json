@@ -1,0 +1,66 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
+ "hi": [
+  "cameras",
+  "never",
+  "escalator",
+  "minutes",
+  "strangest",
+  "miami",
+  "channel",
+  "leaving",
+  "found",
+  "follow"
+ ],
+ "lines": [
+  {
+   "text": "Cameras filmed Brian Shaffer riding up to this bar, and he never came back down."
+  },
+  {
+   "text": "Columbus, Ohio, two thousand six.",
+   "caps": "Columbus, Ohio,~columbus | 2006.~two"
+  },
+  {
+   "text": "Brian, a twenty-seven-year-old med student.",
+   "caps": "Brian,~brian | a 27-year-old~a | med student.~med"
+  },
+  {
+   "text": "At one fifteen, he rode the escalator up.",
+   "caps": "At 1:15 AM,~at | he rode~he | the escalator up.~the"
+  },
+  {
+   "text": "Forty minutes later, he said goodbye to two women.",
+   "caps": "40 minutes later,~forty | he said goodbye~he | to two women.~to"
+  },
+  {
+   "text": "And here's the strangest part."
+  },
+  {
+   "text": "Two days later, he missed his flight to Miami."
+  },
+  {
+   "text": "He never showed up."
+  },
+  {
+   "text": "The full story is on the channel."
+  },
+  {
+   "text": "Not one camera ever caught him leaving."
+  },
+  {
+   "text": "Brian has never been found. Follow for one strange true story every night.",
+   "caps": "Brian has~brian | never been found.~never | Follow for one~follow | strange true story~strange | every night.~every"
+  }
+ ],
+ "sources": [
+  "Wikipedia, Disappearance of Brian Shaffer",
+  "Columbus Dispatch (2026) via AOL, 20 years after he vanished",
+  "WSYX ABC6 (Mar 27, 2026)"
+ ]
+}
