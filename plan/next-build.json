@@ -1,8 +1,8 @@
 {
-  "written_ist": "2026-11-30 09:35",
-  "run": "morning",
+  "written_ist": "2026-11-30 14:20",
+  "run": "afternoon",
   "for_et_date": "2026-11-30",
-  "note": "queue/2026-11-30/ already holds slot 3 (3-shaffer-trailer.mp4, made by the long job, now with long_video_id nN6QeOTJ0Zo). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder. The 2:07 PM IST run may refresh this file; its version is final.",
+  "note": "queue/2026-11-30/ already holds slot 3 (3-shaffer-trailer.mp4, made by the long job, now with long_video_id nN6QeOTJ0Zo). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder. This is the 2:07 PM IST version = FINAL for ET 30 Nov.",
   "shorts": [
     {
       "file_slot": 1,
@@ -11,16 +11,16 @@
       "title": "What Happens If You Never Cut Your Nails",
       "hook": "One woman in Utah didn't cut her nails for 30 years, and they grew to 28 feet.",
       "cover_text": "30 YEARS UNCUT",
-      "why": "Doubling down on last night's WIN: 'What Happens If You Don't Sleep for 11 Days' = 1,077 public views in 4.7 h (29 Nov 6:01 PM ET), already above the ~980 median, 19 likes, and a viewer comment 'liked saved and subbed'. Same format: one ordinary American + extreme body result + a number."
+      "why": "Doubling down on last night's WIN: 'What Happens If You Don't Sleep for 11 Days' = 1,077 public views in 4.7 h (29 Nov 6:01 PM ET), already above the ~980 median, 19 likes, and a viewer comment 'liked saved and subbed'. Same format: one ordinary American + extreme body result + a number. Afternoon check (08:41 UTC 30 Nov): sleep Short 1,109 views in 9.7 h, best of the night; fact check OK (Guinness: Lee Redmond, nails uncut since 1979, 28 ft in 2008, broken in a Feb 2009 car crash)."
     },
     {
       "file_slot": 2,
       "slot": "part 2",
       "topic": "Mothman Part 2 = the Silver Bridge collapse, Point Pleasant WV to Gallipolis OH: Dec 15, 1967, rush hour (~5 PM), Christmas shoppers on the bridge, it fell into the Ohio River in under a minute, 46 people died, 31 vehicles. Cause found by investigators: a tiny crack (about 0.1 inch) in one eyebar link, not a monster. Locals linked the collapse to the 13 months of red-eyed creature sightings, and many say the sightings stopped after. Payoff: the crack led to the first national bridge inspection rules. Present the Mothman link as what people said, the crack as fact.",
       "title": "It Chased Their Car at 100 MPH (Part 2)",
-      "hook": "Yesterday: two couples said a red-eyed thing chased their car at 100 miles an hour. Thirteen months later, the bridge into town fell.",
+      "hook": "In 1967, a bridge full of Christmas shoppers fell into the Ohio River in under a minute. Yesterday: two couples said a red-eyed thing chased their car there.",
       "cover_text": "THEN IT FELL",
-      "why": "Mandatory: yesterday's slot 2 was Part 1 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0). This week's ONE test (GROWTH_PLAN) = Part 2 views >= 60% of Part 1 and subs/1K >= 2.0. Part 1 was slow (160 public views in 3.2 h), so the 2-s 'Yesterday:' recap must work for new viewers too and the Short must stand alone."
+      "why": "Mandatory Part 2 of 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0) + week test. CHANGE since morning: Part 1 is the slowest Short of the week (218 public views in 8.2 h vs 'He Walked Into a Bar' 430 in 6.6 h), so most Part 2 viewers will NOT have seen Part 1. Open on the hard, stand-alone fact (bridge falls) in the first 1.5 s, recap in ONE short line after it, then the crack payoff. Title stays (same stem, week test)."
     },
     {
       "file_slot": 3,
@@ -29,7 +29,7 @@
       "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
       "hook": "(as built)",
       "cover_text": "NEVER CAME DOWN",
-      "why": "Bridge to the Shaffer long (0 views so far). Do not rebuild. meta.json now carries long_video_id so the upload links the right long."
+      "why": "Bridge to the Shaffer long (0 views so far). Do not rebuild. meta.json now carries long_video_id so the upload links the right long. Flight 19 trailer pace for reference: 326 public views in 6.7 h."
     }
   ],
   "long": {
@@ -46,6 +46,8 @@
     "Title = concrete number or $ + one ordinary person, under 50 chars. Cover text max 3 words (trailers too).",
     "When the long job has already queued a trailer Short, build only the missing slots (max 3 Shorts per ET date).",
     "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry; the uploader now links that long instead of the newest one.",
-    "Long job: run kit/tall-tale/tools/finish.sh as fixed on 30 Nov (same pix_fmt + frame count on both x265 passes, audio limiter); push the long before 8:00 PM ET (Shaffer long went up 9:05 PM ET, 4 min after the 9 PM Short)."
+    "Long job: run kit/tall-tale/tools/finish.sh as fixed on 30 Nov (same pix_fmt + frame count on both x265 passes, audio limiter); push the long before 8:00 PM ET (Shaffer long went up 9:05 PM ET, 4 min after the 9 PM Short).",
+    "Part 2 (from 30 Nov pm): first 1.5 s = the strongest stand-alone fact of Part 2 (a viewer who never saw Part 1 must be hooked), then a one-line 'Yesterday:' recap. Evidence: Mothman Part 1 = 218 views in 8.2 h, so Part 2 traffic is mostly new viewers.",
+    "Next Part 1 must be about ONE real named American + a number in the title (no creature/legend Part 1). Evidence: creature Part 1 'It Chased Their Car' 218 in 8.2 h vs person Shorts 430-1,050 at the same age."
   ]
 }
