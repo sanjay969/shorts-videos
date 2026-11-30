@@ -10,10 +10,14 @@ if [ "$kind" = short ]; then
 else
   dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$in")
   kbps=$(python3 -c "print(int(92*8*1024/float('$dur') - 160))")
+  # Both passes must see the SAME frames in the SAME pixel format, or x265 pass 2 stops with
+  # "Incomplete CU-tree stats file" and drops the tail (seen 29 + 30 Nov). Fix 30 Nov: same -pix_fmt,
+  # fixed frame count and cfr on both passes; limiter keeps the AAC true peak under -1 dBFS.
+  nf=$(python3 -c "print(int(round(float('$dur')*30)))")
   tmp=$(mktemp -d)
-  ffmpeg -v error -y -i "$in" -vf "fps=30" -c:v libx265 -preset fast -b:v ${kbps}k -x265-params pass=1:stats=$tmp/x265.log:log-level=error -an -f null /dev/null
-  ffmpeg -v error -y -i "$in" -vf "fps=30" -c:v libx265 -preset fast -b:v ${kbps}k -x265-params pass=2:stats=$tmp/x265.log:log-level=error \
-    -tag:v hvc1 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart "$out"
+  ffmpeg -v error -y -i "$in" -vf "fps=30" -fps_mode cfr -frames:v $nf -pix_fmt yuv420p -c:v libx265 -preset fast -b:v ${kbps}k -x265-params pass=1:stats=$tmp/x265.log:log-level=error -an -f null /dev/null
+  ffmpeg -v error -y -i "$in" -vf "fps=30" -fps_mode cfr -frames:v $nf -pix_fmt yuv420p -c:v libx265 -preset fast -b:v ${kbps}k -x265-params pass=2:stats=$tmp/x265.log:log-level=error \
+    -tag:v hvc1 -af "alimiter=limit=0.85:level=false" -c:a aac -b:a 160k -ar 48000 -movflags +faststart "$out"
   rm -rf "$tmp"
 fi
 ls -lh "$out" | awk '{print $5, $9}'

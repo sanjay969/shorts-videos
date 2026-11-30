@@ -151,7 +151,8 @@ def latest_long_url():
 def short_description(m):
     d = m.get('description', '').rstrip()
     if '#shorts' not in d.lower(): d += ' #shorts'
-    lu = latest_long_url()
+    # A trailer / topic Short links to ITS own long (meta "long_video_id"), else to the newest long.
+    lu = f"https://www.youtube.com/watch?v={m['long_video_id']}" if m.get('long_video_id') else latest_long_url()
     if lu: d += f'\n\n🎬 Full-length mystery: {lu}\n🔔 New true stories every day at 6, 7:30 & 9 PM ET.'
     return d
 

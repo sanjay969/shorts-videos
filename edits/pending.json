@@ -1,1 +1,8 @@
-[]
+[
+  {"op": "reply_comment", "comment_id": "UgwUEKCVEmk9DlQmXkN4AaABAg", "text": "That made our night, thank you! How many days do you think you could stay awake?"},
+  {"op": "playlist_add", "playlist_title": "What Happens If You…", "video_ids": ["N5Vb9zpFQZ0"]},
+  {"op": "playlist_add", "playlist_title": "Unsolved American Mysteries", "video_ids": ["nN6QeOTJ0Zo", "UqKZDOkpLx0", "Qy_Yd8AgIHA"]},
+  {"op": "prepend_description", "video_id": "Razs_4cSFqs", "text": "▶ Full story: What Happened to Brian Shaffer? https://youtu.be/nN6QeOTJ0Zo"},
+  {"op": "prepend_description", "video_id": "Qy_Yd8AgIHA", "text": "▶ Full story: What Really Happened to Flight 19? https://youtu.be/9Jwr3x4zOfc"},
+  {"op": "comment", "video_id": "UqKZDOkpLx0", "text": "What do you think those two couples really saw that night? 👀"}
+]

@@ -1,51 +1,51 @@
 {
-  "written_ist": "2026-11-29 14:20",
-  "run": "afternoon",
-  "for_et_date": "2026-11-29",
-  "note": "FINAL for ET 29 Nov. queue/2026-11-29/ already holds slot 3 (3-flight19-trailer.mp4, made by the long job). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder.",
+  "written_ist": "2026-11-30 09:35",
+  "run": "morning",
+  "for_et_date": "2026-11-30",
+  "note": "queue/2026-11-30/ already holds slot 3 (3-shaffer-trailer.mp4, made by the long job, now with long_video_id nN6QeOTJ0Zo). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder. The 2:07 PM IST run may refresh this file; its version is final.",
   "shorts": [
     {
       "file_slot": 1,
       "slot": "series",
-      "topic": "What happens to your body and brain if you stay awake for 11 days (Randy Gardner, San Diego high-school student, Dec 1963-Jan 1964, 264 hours; day 2 focus problems, day 4 hallucinations, day 11 slurred speech, then slept 14 hours and recovered)",
-      "title": "What Happens If You Don't Sleep for 11 Days",
-      "hook": "A 17-year-old stayed awake for 11 days straight, and by day four his brain started lying to him.",
-      "cover_text": "11 DAYS AWAKE",
-      "why": "Afternoon check: body what-if is still the best sub converter (Thanksgiving what-if 3,092 views, 3 subs, 20-26 Nov). Number in title (11 days) matches the WIN pattern. Series episode under the fixed 'What Happens If You…' title start. Re-verify facts (Wikipedia 'Randy Gardner sleep deprivation experiment', NPR 28 Jan 2024)."
+      "topic": "What happens to your nails (and hands) if you never cut them: Lee Redmond of Salt Lake City, Utah stopped cutting her nails in 1979; by 2008 they measured about 28 ft in total (Guinness record, longest fingernails on a female); she had to change how she dressed, drove and slept; she lost them all in a car accident in 2009. Keep it about what happens to the body (nails curl, get heavy, hands lose grip) + the one person. Re-verify numbers (Guinness World Records page, news 2009).",
+      "title": "What Happens If You Never Cut Your Nails",
+      "hook": "One woman in Utah didn't cut her nails for 30 years, and they grew to 28 feet.",
+      "cover_text": "30 YEARS UNCUT",
+      "why": "Doubling down on last night's WIN: 'What Happens If You Don't Sleep for 11 Days' = 1,077 public views in 4.7 h (29 Nov 6:01 PM ET), already above the ~980 median, 19 likes, and a viewer comment 'liked saved and subbed'. Same format: one ordinary American + extreme body result + a number."
     },
     {
       "file_slot": 2,
-      "slot": "part 1",
-      "topic": "Mothman, Point Pleasant, West Virginia: Nov 15, 1966 two couples report a 6-7 ft winged creature with glowing red eyes near the old TNT area; ~100 sightings over the next 13 months (present as reported sightings, not fact). Cliffhanger: 'Then, on Dec 15, 1967, at rush hour...' (Part 2 tomorrow = the Silver Bridge collapse, 46 dead, and why people linked the two)",
-      "title": "It Chased Their Car at 100 MPH (Part 1)",
-      "hook": "Two young couples floored it to 100 miles an hour, and the thing with red eyes kept up.",
-      "cover_text": "IT KEPT UP",
-      "why": "Changed title this afternoon: last night's only WIN was ordinary people + a concrete number ('Why She Paid $500 for the Rock That Hit Her' 1,050 public views in 8 h) while titles without a person/number lagged ('27 Men Vanished Off Florida in One Night' 347 in 9.6 h). Mothman = strange true US story told as REPORTED sightings (Nov 15 1966, Scarberry/Mallette couples near the TNT area, Point Pleasant WV; ~100 mph per History.com). Part 1 cliffhanger: 'Then, on Dec 15, 1967, at rush hour...'. End with 'Part 2 tomorrow. Follow so you don't miss it.' Part 2 = tomorrow's slot 2: 'It Chased Their Car at 100 MPH (Part 2)' = Silver Bridge collapse, 46 dead."
+      "slot": "part 2",
+      "topic": "Mothman Part 2 = the Silver Bridge collapse, Point Pleasant WV to Gallipolis OH: Dec 15, 1967, rush hour (~5 PM), Christmas shoppers on the bridge, it fell into the Ohio River in under a minute, 46 people died, 31 vehicles. Cause found by investigators: a tiny crack (about 0.1 inch) in one eyebar link, not a monster. Locals linked the collapse to the 13 months of red-eyed creature sightings, and many say the sightings stopped after. Payoff: the crack led to the first national bridge inspection rules. Present the Mothman link as what people said, the crack as fact.",
+      "title": "It Chased Their Car at 100 MPH (Part 2)",
+      "hook": "Yesterday: two couples said a red-eyed thing chased their car at 100 miles an hour. Thirteen months later, the bridge into town fell.",
+      "cover_text": "THEN IT FELL",
+      "why": "Mandatory: yesterday's slot 2 was Part 1 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0). This week's ONE test (GROWTH_PLAN) = Part 2 views >= 60% of Part 1 and subs/1K >= 2.0. Part 1 was slow (160 public views in 3.2 h), so the 2-s 'Yesterday:' recap must work for new viewers too and the Short must stand alone."
     },
     {
       "file_slot": 3,
       "slot": "trailer",
-      "topic": "(already built by the long job) trailer for What Really Happened to Flight 19? 27 Men, No Trace",
-      "title": "Flight 19: His Students Begged Him to Fly West",
-      "hook": "Five Navy bombers got lost off Florida, and the students knew the way home.",
-      "cover_text": "5 BOMBERS GOT LOST",
-      "why": "Bridge to the long 9Jwr3x4zOfc (0 views so far). Do not rebuild; keep the file as is."
+      "topic": "(already built by the long job) trailer for What Happened to Brian Shaffer? No Camera Saw Him Leave (nN6QeOTJ0Zo)",
+      "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
+      "hook": "(as built)",
+      "cover_text": "NEVER CAME DOWN",
+      "why": "Bridge to the Shaffer long (0 views so far). Do not rebuild. meta.json now carries long_video_id so the upload links the right long."
     }
   ],
   "long": {
-    "topic": "Brian Shaffer, Ohio State med student who vanished from the Ugly Tuna Saloona, Columbus, April 1, 2006: rode the escalator up at 1:15 AM on camera, no camera saw him leave, bar had one public exit; theories (construction-zone exit, planned disappearance, foul play), his father and girlfriend, the Unsolved Mysteries revival spotlight (Nov 2026)",
-    "search_phrase": "what happened to brian shaffer",
-    "title": "What Happened to Brian Shaffer? The Bar With No Exit",
-    "why": "Kept after the afternoon check: its topic Short Razs_4cSFqs recovered to 430 public views in 6.6 h (beat the Flight 19 Short, 347 in 9.6 h) and 'what happened to brian shaffer' is a real search phrase with fresh demand (Unsolved Mysteries revival, WOSU 16 Nov 2026). Short is the ready-made Related-video bridge."
+    "topic": "Paula Jean Welden, 18, Bennington College (Vermont) sophomore, walked out to hike the Long Trail on Sunday Dec 1, 1946 and was never found; last seen by several hikers near the trail; huge search, $5,000 reward, the case led to the creation of the Vermont State Police; part of the 'Bennington Triangle' (4 other people vanished nearby 1945-1950: Middie Rivers, James Tedford, Paul Jepson, Frieda Langer). Theories: lost in the woods, ran away, foul play. Lesser-known than the big-channel cases.",
+    "search_phrase": "what happened to paula welden",
+    "title": "What Happened to Paula Welden? The Bennington Triangle",
+    "why": "Exact 80th anniversary: she vanished Dec 1, 1946, and the next long uploads the evening of ET 1 Dec. 'paula welden' and 'bennington triangle' are real search phrases, it is a US case and not one of the famous big-channel cases. Longs so far get ~0 Search/Shorts views (Flight 19 4, D.B. Cooper 3 public views), so a dated, searchable hook is the best shot. Re-verify all facts (Vermont State Police history, Bennington Banner archive)."
   },
   "fix_rules": [
-    "Every Short must end with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). Evidence: 25-26 Nov = 0 subs on 3,378 views even though the holiday Shorts held 94% avg view.",
-    "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry. 28 Nov meta had none, so the analysis cannot join slot to results.",
-    "Part 1 title ends with '(Part 1)', last 2 s is a real unresolved cliffhanger, no payoff loop; Part 2 uses the same title stem + '(Part 2)' and opens with a 2-s 'Yesterday:' recap.",
-    "Title = concrete number or $ amount + a personal 'why' twist about one ordinary person (WIN: 'Why She Paid $500 for the Rock That Hit Her' 742 views in 3 h vs 'He Walked Into a Bar...' 52 in 1.6 h, '27 Men Vanished...' 111 in 4.6 h).",
-    "Cover text max 3 words (meteorite 'FROM SPACE?' won; 'WHERE DID THEY GO?' was slowest).",
+    "HARD CAP 28.0 s for every Short (29 Nov: both new Shorts were 29 s; Mothman Part 1 29 s = 160 views in 3.2 h). Cut words, not the sign-off.",
+    "Every Short ends with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10).",
+    "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry.",
+    "Part 2: same title stem + '(Part 2)', opens with a 2-s 'Yesterday:' recap that a new viewer understands, then pays off; it must work as a stand-alone Short.",
+    "Title = concrete number or $ + one ordinary person, under 50 chars. Cover text max 3 words (trailers too).",
     "When the long job has already queued a trailer Short, build only the missing slots (max 3 Shorts per ET date).",
-    "Cover text max 3 words applies to trailer Shorts too (long job made '5 BOMBERS GOT LOST' = 4 words on 29 Nov). Long job: check cover_text word count before pushing.",
-    "Part 1 title must still carry a number or $ and ordinary people (e.g. 'It Chased Their Car at 100 MPH (Part 1)'), not a vague creature/place title."
+    "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry; the uploader now links that long instead of the newest one.",
+    "Long job: run kit/tall-tale/tools/finish.sh as fixed on 30 Nov (same pix_fmt + frame count on both x265 passes, audio limiter); push the long before 8:00 PM ET (Shaffer long went up 9:05 PM ET, 4 min after the 9 PM Short)."
   ]
 }
