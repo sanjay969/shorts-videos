@@ -1,0 +1,239 @@
+{
+ "file": "brian-shaffer-what-happened.mp4",
+ "thumbnail": "thumbnail.jpg",
+ "title": "What Happened to Brian Shaffer? No Camera Saw Him Leave",
+ "title_options": [
+  "What Happened to Brian Shaffer? The Bar With No Exit",
+  "What Happened to Brian Shaffer? No Camera Saw Him Leave",
+  "What Happened to Brian Shaffer? 20 Years, No Answer",
+  "Brian Shaffer: The Mystery Nobody Solved",
+  "The Truth About the Brian Shaffer Disappearance",
+  "Why Did No Camera See Brian Shaffer Leave the Bar?",
+  "What Really Happened to Brian Shaffer in 2006?",
+  "Brian Shaffer Rode Up an Escalator and Vanished"
+ ],
+ "title_choice_why": "search phrase 'what happened to brian shaffer' as the first 5 words, question form, one concrete detail (no camera saw him leave), 55 chars, does not give the answer away. Option 1 (plan's 'The Bar With No Exit') was dropped because the bar did have a service door; the video says so, so 'no exit' would overpromise.",
+ "search_phrase": "what happened to brian shaffer",
+ "thumbnail_text": "NEVER CAME DOWN",
+ "thumbnail_variants": {
+  "thumb-a.jpg": "CHOSEN: CCTV view, Brian on the escalator right of centre in a red circle + yellow '?', 'NEVER CAME DOWN' in the left 560 px (adds the escalator twist the title doesn't say; readable at 320x180)",
+  "thumb-b.jpg": "balcony CCTV at 1:55 AM with the two women, 'LAST SEEN 1:55 AM' (busy, small figures at 320x180)",
+  "thumb-c.jpg": "MISSING poster over the night city, '20 YEARS. NOTHING.' (text overlaps the poster)"
+ },
+ "description": "What happened to Brian Shaffer? On April 1, 2006, security cameras filmed the 27-year-old Ohio State medical student riding an escalator up to a bar in Columbus, Ohio, and not one camera ever saw him leave.\nThree days before a trip to Miami with his girlfriend, he walked out of the frame and was never seen again.\nHere is the night minute by minute, the search, the phone that rang months later, and every theory the evidence actually supports.\n\nCHAPTERS\n0:00 He Never Came Back Down\n0:44 Who Was Brian Shaffer?\n1:33 The Last Night\n2:10 The Escalator\n3:28 Missing\n4:03 The Search\n5:02 The Phone That Rang\n5:44 The Friend Who Was There\n6:50 The Theories\n8:15 What Really Happened to Brian Shaffer?\n\nSOURCES\n- Wikipedia, \"Disappearance of Brian Shaffer\" (citing Columbus Monthly 2009 and 2014, The Lantern, The Columbus Dispatch)\n- The Charley Project, \"Brian Randall Shaffer\"\n- The Columbus Dispatch (2026, syndicated on AOL): \"20 years after he vanished, here's what to know about Brian Shaffer\"\n- WSYX ABC6 (March 27, 2026): \"Ohio State med student Brian Shaffer vanished after night out, never seen again\"\nSources disagree on some details (the exact last-sighting time, the date of the phone ping). Theories are presented as theories. No one has been charged in this case, and police have never named a suspect.\nIf you have information, contact the Columbus Division of Police.\n\nAll visuals are original cartoon illustrations made in code; people are generic characters, not likenesses, and places, cameras and documents are illustrative reconstructions, not real footage. Narration uses an AI voice.\n\n#BrianShaffer #UnsolvedMysteries #MissingPerson #ColdCase #TrueCrime",
+ "tags": [
+  "what happened to brian shaffer",
+  "brian shaffer",
+  "brian shaffer disappearance",
+  "brian shaffer ugly tuna saloona",
+  "ohio state med student missing",
+  "columbus ohio cold case",
+  "missing person",
+  "unsolved mysteries",
+  "cold case",
+  "true crime documentary",
+  "2006 disappearance"
+ ],
+ "hook": "Cameras filmed Brian Shaffer riding an escalator up to this bar, and not one camera ever saw him leave. It was one fifteen in the morning, April first, two thousand six, in Columbus, Ohio. Forty minutes later, a camera caught him one last time, outside the door, saying goodbye to two women. Then he walked out of the frame. At two, the bar closed, and the crowd poured out. Brian never did. He was a twenty-seven-year-old medical student, three days away from a trip to Miami with his girlfriend. Twenty years later, nobody knows where he went. So what happened to Brian Shaffer? How does a six-foot-two man disappear from a building full of security cameras? Stay with me, because we'll go through that night minute by minute, and every theory the evidence actually supports.",
+ "hook_check": {
+  "first_line_at_s": 0.1,
+  "first_line": "Cameras filmed Brian Shaffer riding an escalator up to this bar, and not one camera ever saw him leave.",
+  "big_question_at_s": 32.1,
+  "answer_promise_at_s": 38.4,
+  "subscribe_first_at_s": 294.8,
+  "drone_shot_in_first_30s": "~4.1 s drone dive onto the bar door",
+  "visual_change_max_s": 4.0,
+  "language": "English only",
+  "no_intro_no_fade": true,
+  "verdict": "PASS with note: opens at 0.0 s on the CCTV escalator shot with the most shocking fact (cameras filmed him going up, none saw him leave); first 30 s show the last CCTV moment, closing time, 'NEVER CAME DOWN', the Miami trip and '20 YEARS'; the spoken big question lands at ~32 s and the promise at ~38 s (2-8 s later than ideal; 'nobody knows where he went' at ~28 s carries it). First subscribe at ~4:55."
+ },
+ "duration_s": 563.41,
+ "voice": "Kokoro af_heart x1.07",
+ "topic": "Brian Shaffer, Ohio State med student, vanished from the Ugly Tuna Saloona (South Campus Gateway, Columbus OH), April 1, 2006. Expands the Short 'He Walked Into a Bar and Never Walked Out' (Razs_4cSFqs).",
+ "plan_why": "Kept after the afternoon check: its topic Short Razs_4cSFqs recovered to 430 public views in 6.6 h (beat the Flight 19 Short, 347 in 9.6 h) and 'what happened to brian shaffer' is a real search phrase with fresh demand (Unsolved Mysteries revival, WOSU 16 Nov 2026). Short is the ready-made Related-video bridge.",
+ "fix_rules_applied": [
+  "plan/next-build.json 'long': topic, search phrase and title idea used (title idea = option 1; final title keeps the search phrase first)",
+  "fix_rules: trailer cover text max 3 words ('NEVER CAME DOWN'), checked before pushing",
+  "fix_rules + RUNBOOK AUTO-FIX 2: trailer meta has \"slot\": \"trailer\"",
+  "RUNBOOK AUTO-FIX 1: trailer Short ends with the spoken sign-off 'Follow for one strange true story every night' + end card 'FULL STORY ON THE CHANNEL'",
+  "RUNBOOK AUTO-FIX 10: trailer's last spoken line is a complete sentence with 0.6 s outro; last shot returns to the cover framing (CCTV escalator)",
+  "RUNBOOK AUTO-FIX 7: trailer 28.0 s (20-28 s)",
+  "RUNBOOK AUTO-FIX 6: trailer goes into queue/2026-11-30/ as slot 3 only; daily build fills slots 1-2",
+  "RUNBOOK ONE VOICE: Kokoro af_heart (long x1.07, trailer x1.1)",
+  "RUNBOOK SMOOTHNESS: 30 fps, eased camera moves on every shot, finish.sh long (HEVC 2-pass), master x264 CRF 14",
+  "RUNBOOK hard rules: no AI images, generic toons only (no likeness), brightness bloom 0.12/threshold 1.08/aperture <=0.0002, respectful (no one accused: 'never charged, no suspect named' stated)",
+  "review-lessons 7: thumbnail words in the left 560 px, subject right of centre, checked at 320x180",
+  "review-lessons 3/12: interview toons moved in front of the table (no floating heads)",
+  "insights: long expands a Short with an audience (Razs_4cSFqs) -> Related video step for Sanjay"
+ ],
+ "drone_shots": [
+  "0:04 dive onto the bar door",
+  "0:06 orbit over the Columbus night block",
+  "0:32 dive onto the complex (big question)",
+  "1:38 dive onto South Campus Gateway",
+  "2:10 dive to the door (The Escalator, 2nd half of line)",
+  "2:56 dive down to the street",
+  "3:18 dive onto the complex",
+  "5:17 orbit over the city",
+  "6:50 dive (The Theories)",
+  "8:15 dive (What Really Happened)",
+  "8:36 orbit over the city",
+  "9:06 orbit over the city (last third of line)",
+  "9:20 final dive to the door + subscribe"
+ ],
+ "chapters": [
+  [
+   "He Never Came Back Down",
+   0
+  ],
+  [
+   "Who Was Brian Shaffer?",
+   44.7
+  ],
+  [
+   "The Last Night",
+   93.1
+  ],
+  [
+   "The Escalator",
+   130.2
+  ],
+  [
+   "Missing",
+   208.4
+  ],
+  [
+   "The Search",
+   243.8
+  ],
+  [
+   "The Phone That Rang",
+   302.9
+  ],
+  [
+   "The Friend Who Was There",
+   344.0
+  ],
+  [
+   "The Theories",
+   410.9
+  ],
+  [
+   "What Really Happened to Brian Shaffer?",
+   495.4
+  ]
+ ],
+ "related_short": {
+  "title": "He Walked Into a Bar and Never Walked Out",
+  "video_id": "Razs_4cSFqs"
+ },
+ "trailer": {
+  "queue": "queue/2026-11-30/3-shaffer-trailer.mp4",
+  "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave"
+ },
+ "sources": [
+  "Wikipedia, Disappearance of Brian Shaffer (citing Columbus Monthly 2009/2014, The Lantern, Columbus Dispatch)",
+  "The Charley Project, Brian Randall Shaffer",
+  "Columbus Dispatch via AOL, '20 years after he vanished, here's what to know about Brian Shaffer' (2026)",
+  "WSYX ABC6, 'Ohio State med student Brian Shaffer vanished after night out, never seen again' (Mar 27, 2026)"
+ ],
+ "file_info": {
+  "codec": "HEVC (x265 2-pass) + AAC 160k",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "size_mb": 94.5,
+  "loudness": "-14.5 LUFS integrated, true peak -1.6 dBFS",
+  "master": "x264 CRF 14, 1920x1080 30 fps (render res 0.5, MBLUR 1)"
+ },
+ "self_review": [
+  {
+   "pass": "A-script",
+   "scores": {
+    "First-30-s hook": 7,
+    "Open loops": 8,
+    "Pacing": 8,
+    "Structure": 8,
+    "Payoff": 8,
+    "Factual accuracy": 8,
+    "Title/thumbnail/hook match": 7
+   },
+   "problems_found": [
+    "plan title 'The Bar With No Exit' overpromises (sources say a service door existed)",
+    "'Unsolved Mysteries revival' hook could not be verified in the sources read",
+    "mother's cause of death differs (myelodysplasia vs cancer)",
+    "Clint Florence section could read as an accusation",
+    "'Sarah's' bar / 'man in the footage' details not in any source",
+    "first line opened on the escalator instead of the shocking 'no camera saw him leave'"
+   ],
+   "fixed": [
+    "title -> 'No Camera Saw Him Leave'; the service door is explained in the video",
+    "revival claim left out; 2026 20th-anniversary coverage used instead",
+    "'died after a battle with cancer' (3 of 4 sources)",
+    "added 'never charged, police never named a suspect, declining a polygraph is legal and lawyers often advise it'",
+    "unsourced details dropped; source conflicts (ping date, last-seen time) stated on screen/aloud",
+    "hook = 'Cameras filmed Brian Shaffer riding an escalator up to this bar, and not one camera ever saw him leave.'"
+   ]
+  },
+  {
+   "pass": 1,
+   "scores": {
+    "First-30-s hook": 6,
+    "Thumbnail + title": 7,
+    "Visual quality": 6,
+    "Animation smoothness": 6,
+    "Pacing / retention": 7,
+    "Narration + sound": 8,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 7,
+    "Factual accuracy": 9,
+    "Search-friendliness": 9
+   },
+   "problems_found": [
+    "hook frame: CCTV wide made Brian a few pixels tall",
+    "Ohio map card vanished on the auto-split half of the line; Pickerington/Hilliard zooms finished in 0.5 s",
+    "high 'city' drones were a noisy top-down grid of lit blocks",
+    "interview room: tall toons behind the table read as floating heads, polygraph screen dominated",
+    "river search: wading toons tiny",
+    "timeline labels too small to read",
+    "thumbnail A text over a tiny subject"
+   ],
+   "fixed": [
+    "CCTV camera moved to ~4 m, fov 34",
+    "card overlays kept on splits; maps zoom with shot progress",
+    "city drone replaced by a low orbit around the complex",
+    "toons stand in front of the table, camera lowered",
+    "river camera moved in, fov 34",
+    "timeline fonts 50/29 px",
+    "thumbnail re-cropped: Brian right of centre in a red circle, words in the left 560 px"
+   ]
+  },
+  {
+   "pass": 2,
+   "scores": {
+    "First-30-s hook": 8,
+    "Thumbnail + title": 9,
+    "Visual quality": 7,
+    "Animation smoothness": 6,
+    "Pacing / retention": 7,
+    "Narration + sound": 8,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 8,
+    "Factual accuracy": 9,
+    "Search-friendliness": 9
+   },
+   "problems_found": [
+    "motion_check on the master: 39 DEAD stretches of 1.1-2.6 s (flat 2D cards, interview room, dark river, ends of eased moves)",
+    "mix at -15.2 LUFS",
+    "x265 pass 2 dropped the last 22 frames (end silence) and AAC true peak +1.9 dBFS",
+    "spoken big question lands at ~32 s (target <30 s)",
+    "Pickerington map zoom is mostly flat beige"
+   ],
+   "fixed": [
+    "mix normalised to -14 LUFS (-14.5 after limiter), true peak -1.6 dBFS (audio re-muxed with a limiter)",
+    "last spoken line ends at 9:22, file ends 9:23.4, so the final sentence is complete",
+    "NOT fixed (no time for a 2.5-h re-render before the US-evening upload): DEAD stretches and the 32-s question; logged as review-lessons 18 + fixes-log for the next long"
+   ]
+  }
+ ],
+ "self_review_summary": "2 full passes (A script + B/C/D x2). Every shot <= 4 s, no black/broken frames on the master QA sheet. Remaining under 8: Visual quality 7, Animation smoothness 6 (DEAD stretches), Pacing 7."
+}

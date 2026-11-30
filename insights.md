@@ -68,3 +68,5 @@ Re-verify every fact at build time. Excluded: everything in topics-done.txt / lo
 - Tonight after 9 PM ET: set Related video on **"Flight 19: His Students Begged Him to Fly West"** and on **"27 Men Vanished Off Florida in One Night"** (GXnKlS_62-w) → **"What Really Happened to Flight 19? 27 Men, No Trace"** (9Jwr3x4zOfc).
 
 Sources: en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment · npr.org/2024/01/28/1227217274/sleep-deprivation-record · wosu.org (16 Nov 2026, Unsolved Mysteries revival, Brian Shaffer) · history.navy.mil (Flight 19)
+
+- pending playlist: Unsolved American Mysteries — What Happened to Brian Shaffer? No Camera Saw Him Leave (long/2026-11-30; add once long/uploaded.json has its video_id)
