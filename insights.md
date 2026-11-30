@@ -69,4 +69,4 @@ Re-verify every fact at build time. Excluded: everything in topics-done.txt / lo
 
 Sources: en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment · npr.org/2024/01/28/1227217274/sleep-deprivation-record · wosu.org (16 Nov 2026, Unsolved Mysteries revival, Brian Shaffer) · history.navy.mil (Flight 19)
 
-- pending playlist: Unsolved American Mysteries — What Happened to Brian Shaffer? No Camera Saw Him Leave (long/2026-11-30; add once long/uploaded.json has its video_id)
+- pending playlist: Unsolved American Mysteries — What Happened to Brian Shaffer? No Camera Saw Him Leave (long/2026-11-30, video_id nN6QeOTJ0Zo, live 9:05 PM ET 29 Nov)
