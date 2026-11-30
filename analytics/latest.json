@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T08:41:42.730416Z",
+ "generated_utc": "2026-11-30T11:44:09.745588Z",
  "errors": [],
  "channel": {
   "viewCount": "37587",
@@ -22,16 +22,16 @@
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 326,
-   "likes": 7,
-   "comments": 0
+   "views": 391,
+   "likes": 6,
+   "comments": 1
   },
   {
    "id": "UqKZDOkpLx0",
    "title": "It Chased Their Car at 100 MPH (Part 1)",
    "published": "2026-11-30T00:31:59Z",
    "duration": "PT29S",
-   "views": 218,
+   "views": 245,
    "likes": 5,
    "comments": 1
   },
@@ -40,7 +40,7 @@
    "title": "What Happens If You Don't Sleep for 11 Days",
    "published": "2026-11-29T23:01:48Z",
    "duration": "PT29S",
-   "views": 1109,
+   "views": 1114,
    "likes": 18,
    "comments": 2
   },
@@ -58,7 +58,7 @@
    "title": "He Walked Into a Bar and Never Walked Out",
    "published": "2026-11-29T02:01:32Z",
    "duration": "PT26S",
-   "views": 947,
+   "views": 953,
    "likes": 12,
    "comments": 1
   },
@@ -67,8 +67,8 @@
    "title": "Why She Paid $500 for the Rock That Hit Her",
    "published": "2026-11-29T00:31:34Z",
    "duration": "PT23S",
-   "views": 1151,
-   "likes": 15,
+   "views": 1153,
+   "likes": 14,
    "comments": 1
   },
   {
@@ -76,7 +76,7 @@
    "title": "27 Men Vanished Off Florida in One Night",
    "published": "2026-11-28T23:01:17Z",
    "duration": "PT27S",
-   "views": 882,
+   "views": 890,
    "likes": 5,
    "comments": 0
   },
@@ -103,7 +103,7 @@
    "title": "The JFK Witness No One Ever Found",
    "published": "2026-11-27T09:36:48Z",
    "duration": "PT29S",
-   "views": 332,
+   "views": 333,
    "likes": 6,
    "comments": 0
   },
@@ -112,7 +112,7 @@
    "title": "Why She Built Stairs Into the Ceiling",
    "published": "2026-11-27T09:35:48Z",
    "duration": "PT31S",
-   "views": 1144,
+   "views": 1145,
    "likes": 18,
    "comments": 0
   },
@@ -157,7 +157,7 @@
    "title": "A Crying Kid Started the Turkey Pardon",
    "published": "2026-11-26T00:00:57Z",
    "duration": "PT25S",
-   "views": 925,
+   "views": 926,
    "likes": 15,
    "comments": 0
   },
@@ -1959,6 +1959,14 @@
   ]
  },
  "recent_comments": [
+  {
+   "thread_id": "Ugz5lW0SNwpltTt_Okx4AaABAg",
+   "video_id": "Qy_Yd8AgIHA",
+   "author": "@RedactHour",
+   "text": "The full story, with the last radio calls, is on our channel: What Really Happened to Flight 19? Do you think they should have turned west?",
+   "published": "2026-11-30T08:44:53Z",
+   "replies": 0
+  },
   {
    "thread_id": "UgyMO5u2W_uqb8k6BLR4AaABAg",
    "video_id": "UqKZDOkpLx0",
