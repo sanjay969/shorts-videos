@@ -1,53 +1,52 @@
 {
-  "written_ist": "2026-11-30 14:20",
-  "run": "afternoon",
-  "for_et_date": "2026-11-30",
-  "note": "queue/2026-11-30/ already holds slot 3 (3-shaffer-trailer.mp4, made by the long job, now with long_video_id nN6QeOTJ0Zo). Build ONLY file_slot 1 and 2 and keep the trailer. Max 3 Shorts in the folder. This is the 2:07 PM IST version = FINAL for ET 30 Nov.",
+  "written_ist": "2026-12-01 09:25",
+  "run": "morning",
+  "for_et_date": "2026-12-01",
+  "note": "queue/2026-12-01/ does not exist yet: build all 3 slots. No trailer today (next long job runs 3:52 AM IST Wed 2 Dec = ET 1 Dec evening; its trailer goes into queue/2026-12-02/). The 2:07 PM IST run may refresh this file; that version is final.",
   "shorts": [
     {
       "file_slot": 1,
       "slot": "series",
-      "topic": "What happens to your nails (and hands) if you never cut them: Lee Redmond of Salt Lake City, Utah stopped cutting her nails in 1979; by 2008 they measured about 28 ft in total (Guinness record, longest fingernails on a female); she had to change how she dressed, drove and slept; she lost them all in a car accident in 2009. Keep it about what happens to the body (nails curl, get heavy, hands lose grip) + the one person. Re-verify numbers (Guinness World Records page, news 2009).",
-      "title": "What Happens If You Never Cut Your Nails",
-      "hook": "One woman in Utah didn't cut her nails for 30 years, and they grew to 28 feet.",
-      "cover_text": "30 YEARS UNCUT",
-      "why": "Doubling down on last night's WIN: 'What Happens If You Don't Sleep for 11 Days' = 1,077 public views in 4.7 h (29 Nov 6:01 PM ET), already above the ~980 median, 19 likes, and a viewer comment 'liked saved and subbed'. Same format: one ordinary American + extreme body result + a number. Afternoon check (08:41 UTC 30 Nov): sleep Short 1,109 views in 9.7 h, best of the night; fact check OK (Guinness: Lee Redmond, nails uncut since 1979, 28 ft in 2008, broken in a Feb 2009 car crash)."
+      "topic": "What happens if you hiccup for 68 years: Charles Osborne, a farmer from Anthon, Iowa, started hiccuping in 1922 while lifting a hog and did not stop until about 1990 (Guinness: longest attack of hiccups, ~68 years, an estimated ~430 million hiccups; early on ~40 a minute, later ~20). He still married twice and had 8 children; doctors could not cure it; the hiccups stopped on their own about a year before he died (1991). Keep it about what happens to the body (diaphragm spasm, eating/talking around it) + the one person. Answer the 'why' in the story (nerve damage from the fall is the leading explanation). Re-verify all numbers (guinnessworldrecords.com, smithsonianmag.com).",
+      "title": "What Happens If You Hiccup for 68 Years",
+      "hook": "In 1922, an Iowa farmer lifted a hog, started hiccuping, and didn't stop for 68 years.",
+      "cover_text": "68 YEARS STRAIGHT",
+      "why": "Body what-if is the channel's most reliable format: nails what-if = 1,058 public views in 4.6 h (30 Nov 6:01 PM ET), sleep what-if 1,127 (29 Nov), both one ordinary American + extreme body result + a number. Same pattern, new body part."
     },
     {
       "file_slot": 2,
-      "slot": "part 2",
-      "topic": "Mothman Part 2 = the Silver Bridge collapse, Point Pleasant WV to Gallipolis OH: Dec 15, 1967, rush hour (~5 PM), Christmas shoppers on the bridge, it fell into the Ohio River in under a minute, 46 people died, 31 vehicles. Cause found by investigators: a tiny crack (about 0.1 inch) in one eyebar link, not a monster. Locals linked the collapse to the 13 months of red-eyed creature sightings, and many say the sightings stopped after. Payoff: the crack led to the first national bridge inspection rules. Present the Mothman link as what people said, the crack as fact.",
-      "title": "It Chased Their Car at 100 MPH (Part 2)",
-      "hook": "In 1967, a bridge full of Christmas shoppers fell into the Ohio River in under a minute. Yesterday: two couples said a red-eyed thing chased their car there.",
-      "cover_text": "THEN IT FELL",
-      "why": "Mandatory Part 2 of 'It Chased Their Car at 100 MPH (Part 1)' (UqKZDOkpLx0) + week test. CHANGE since morning: Part 1 is the slowest Short of the week (218 public views in 8.2 h vs 'He Walked Into a Bar' 430 in 6.6 h), so most Part 2 viewers will NOT have seen Part 1. Open on the hard, stand-alone fact (bridge falls) in the first 1.5 s, recap in ONE short line after it, then the crack payoff. Title stays (same stem, week test)."
+      "slot": "true story",
+      "topic": "Roy Sullivan, Shenandoah National Park ranger (Virginia), was struck by lightning 7 times between 1942 and 1977 and survived every one (Guinness record): lost a toenail, eyebrows burned off, hair set on fire twice, etc. Answer story: why him? He worked outdoors in one of the most storm-prone ridges for decades; odds of being hit once in a lifetime are about 1 in 15,000. End on a complete line about him (he survived all 7). Re-verify each strike and year (Guinness, NPS / Shenandoah, NOAA lightning odds).",
+      "title": "Lightning Hit This Ranger 7 Times",
+      "hook": "Lightning hit one park ranger in Virginia seven times, and he walked away from every single one.",
+      "cover_text": "HIT 7 TIMES",
+      "why": "New retention rule 9: Shorts with an answer hold 61-93% avg view (22-28 Nov) vs 47-54% for 'no one knows' mysteries. One real named American + a number (rules 4 + 13), the pattern behind the meteorite $500 WIN (1,158 public views)."
     },
     {
       "file_slot": 3,
-      "slot": "trailer",
-      "topic": "(already built by the long job) trailer for What Happened to Brian Shaffer? No Camera Saw Him Leave (nN6QeOTJ0Zo)",
-      "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
-      "hook": "(as built)",
-      "cover_text": "NEVER CAME DOWN",
-      "why": "Bridge to the Shaffer long (0 views so far). Do not rebuild. meta.json now carries long_video_id so the upload links the right long. Flight 19 trailer pace for reference: 326 public views in 6.7 h."
+      "slot": "part 1",
+      "topic": "Secret Mall Apartment, Part 1: in 2003 artist Michael Townsend and friends found an empty ~750 sq ft space inside the parking garage structure of Providence Place mall (Providence, Rhode Island), hauled in a couch, TV, PlayStation 2, china cabinet, waffle iron and built a cinder-block wall with a locked door, and used it secretly for about 4 years. Part 1 ends on the cliffhanger: one day in 2007 there was a knock on the door. Part 2 (2 Dec) = mall security caught him, he was banned and charged with trespassing, and the story became the 2024 documentary 'Secret Mall Apartment'. Say 'he and his friends' honestly; they stayed there on and off, not every night. Re-verify (Boston Globe 2025, 99% Invisible ep 621, Ocean State Media).",
+      "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
+      "hook": "For four years, a man had a secret apartment hidden inside a shopping mall, and nobody noticed.",
+      "cover_text": "SECRET MALL HOME",
+      "why": "Week test result: two-parter WINS when Part 2 stands alone (Mothman Part 2 = 697 public views in 3.1 h vs Part 1 160 at the same age; Part 1 then rose 245 -> 336). Rule 13: next Part 1 = one real named American + a number, not a creature. Part 2 has a clear answer (caught + banned), so it fits rule 9."
     }
   ],
   "long": {
     "topic": "Paula Jean Welden, 18, Bennington College (Vermont) sophomore, walked out to hike the Long Trail on Sunday Dec 1, 1946 and was never found; last seen by several hikers near the trail; huge search, $5,000 reward, the case led to the creation of the Vermont State Police; part of the 'Bennington Triangle' (4 other people vanished nearby 1945-1950: Middie Rivers, James Tedford, Paul Jepson, Frieda Langer). Theories: lost in the woods, ran away, foul play. Lesser-known than the big-channel cases.",
     "search_phrase": "what happened to paula welden",
     "title": "What Happened to Paula Welden? The Bennington Triangle",
-    "why": "Exact 80th anniversary: she vanished Dec 1, 1946, and the next long uploads the evening of ET 1 Dec. 'paula welden' and 'bennington triangle' are real search phrases, it is a US case and not one of the famous big-channel cases. Longs so far get ~0 Search/Shorts views (Flight 19 4, D.B. Cooper 3 public views), so a dated, searchable hook is the best shot. Re-verify all facts (Vermont State Police history, Bennington Banner archive)."
+    "why": "Exact 80th anniversary (Dec 1, 1946) and the long job runs Wed 2 Dec 3:52 AM IST = ET 1 Dec evening upload. Real US search phrases ('paula welden', 'bennington triangle'), not a big-channel case. Longs still get ~0 Search/Shorts traffic (Shaffer 1 view, Flight 19 4, D.B. Cooper 3 public; traffic rows to 28 Nov only channel page/subscriber), so a dated, searchable hook is the best shot. Its trailer goes in queue/2026-12-02 as slot 3 with long_video_id once the long is live."
   },
   "fix_rules": [
-    "HARD CAP 28.0 s for every Short (29 Nov: both new Shorts were 29 s; Mothman Part 1 29 s = 160 views in 3.2 h). Cut words, not the sign-off.",
-    "Every Short ends with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10).",
+    "HARD CAP 28.0 s for every Short, target 22-27 s. Cut words, not the sign-off.",
+    "Every Short ends with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10), and every question the script asks is answered by the end (owner rule 14; Part 1 cliffhanger excepted).",
     "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry.",
-    "Part 2: same title stem + '(Part 2)', opens with a 2-s 'Yesterday:' recap that a new viewer understands, then pays off; it must work as a stand-alone Short.",
-    "Title = concrete number or $ + one ordinary person, under 50 chars. Cover text max 3 words (trailers too).",
-    "When the long job has already queued a trailer Short, build only the missing slots (max 3 Shorts per ET date).",
-    "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry; the uploader now links that long instead of the newest one.",
-    "Long job: run kit/tall-tale/tools/finish.sh as fixed on 30 Nov (same pix_fmt + frame count on both x265 passes, audio limiter); push the long before 8:00 PM ET (Shaffer long went up 9:05 PM ET, 4 min after the 9 PM Short).",
-    "Part 2 (from 30 Nov pm): first 1.5 s = the strongest stand-alone fact of Part 2 (a viewer who never saw Part 1 must be hooked), then a one-line 'Yesterday:' recap. Evidence: Mothman Part 1 = 218 views in 8.2 h, so Part 2 traffic is mostly new viewers.",
-    "Next Part 1 must be about ONE real named American + a number in the title (no creature/legend Part 1). Evidence: creature Part 1 'It Chased Their Car' 218 in 8.2 h vs person Shorts 430-1,050 at the same age."
+    "Title = concrete number or $ + one real named person, under 50 chars (the Part 1 title incl. ' (Part 1)' is allowed up to 52). Cover text max 3 words (trailers too).",
+    "NEW 1 Dec (RUNBOOK rule 9): slots 1 and 2 must be stories WITH an answer the Short pays off. No 'vanished / no one knows' mystery as a daily Short; those go to longs, trailers and Part 1 cliffhangers. Evidence 22-28 Nov avg view %: answer stories 61-93% vs no-answer mysteries 47-54%.",
+    "Part 1 (slot 3 today): last 2 s = clear cliffhanger + 'Part 2 tomorrow. Follow so you don't miss it.' Write a \"part2_plan\" field into its meta.json (the answer Part 2 will give) so tomorrow's build continues it.",
+    "Part 2 rule CONFIRMED: first 1.5 s = strongest stand-alone fact, then a one-line 'Yesterday:' recap, then the payoff (Mothman Part 2 = 697 views in 3.1 h, 4x Part 1).",
+    "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry.",
+    "Long job: use kit/tall-tale/tools/finish.sh as fixed 30 Nov; push the long before 8:00 PM ET (start the final render within ~60 min of run start). Trailer Short for Paula Welden goes into queue/2026-12-02/ as 3-<slug>.mp4 with slot 'trailer'."
   ]
 }

@@ -1,1 +1,8 @@
-[]
+[
+  {"op": "playlist_add", "playlist_title": "What Happens If You…", "video_ids": ["lfyNQvCDPT0"]},
+  {"op": "playlist_add", "playlist_title": "Unsolved American Mysteries", "video_ids": ["fyklEAea7ik", "4nYUfSMwpm0"]},
+  {"op": "prepend_description", "video_id": "UqKZDOkpLx0", "text": "▶ Part 2 (what happened next): https://youtu.be/fyklEAea7ik"},
+  {"op": "prepend_description", "video_id": "fyklEAea7ik", "text": "▶ Part 1: https://youtu.be/UqKZDOkpLx0"},
+  {"op": "comment", "video_id": "fyklEAea7ik", "text": "Coincidence, or were the sightings connected to the bridge? What do you think? 👀"},
+  {"op": "comment", "video_id": "lfyNQvCDPT0", "text": "Could you live with nails like that for even one week? 💅"}
+]
