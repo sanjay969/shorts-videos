@@ -206,7 +206,7 @@
   "hook": "Lightning hit one Virginia park ranger seven times, and he survived every one.",
   "mid_hook": "So why him? (13.5 s, 49%)",
   "loop_line": "The seventh hit him fishing in 1977, and Roy walked away again. (complete sentence + 0.6 s; last shot strolls back into the summit cover framing with the 2D bolt)",
-  "est_seconds": 27.7,
+  "est_seconds": 27.9,
   "drone_shots": 2,
   "fps": 30,
   "motion_blur": "MBLUR=2",
@@ -257,8 +257,8 @@
    "weather.gov/safety/lightning-odds (NOAA: lifetime odds ~1 in 15,300)"
   ],
   "fix_rules_applied": [
-   "HARD CAP 28.0 s: 27.7 s (target 22-27).",
-   "Sign-off: 'Follow for one strange true story every night' + FOLLOW button beat right before the payoff.",
+   "HARD CAP 28.0 s: 27.93 s.",
+   "Sign-off: 'Subscribe for one strange true story every night' (owner 1 Dec 2026: say Subscribe, never Follow) + SUBSCRIBE button beat right before the payoff.",
    "'slot' written: true story.",
    "Title = concrete number + one real named person/one ordinary American, under 50 chars (Part 1 up to 52); cover text 3 words.",
    "RUNBOOK rule 9: slots 1-2 are answer stories; this one pays off its why in the script.",
@@ -366,7 +366,8 @@
    "title_cover_hook_match": 9,
    "facts": 9,
    "motion_graphics": 8
-  }
+  },
+  "owner_change": "1 Dec 2026, Sanjay: 'Follow ke liye subscribe ke bola karo' -> sign-off re-voiced to Subscribe, button reads SUBSCRIBE/SUBSCRIBED, re-rendered (MBLUR=2), 27.93 s, 0 dead, -14.9 LUFS."
  },
  {
   "file": "3-secret-mall-apartment-p1.mp4",
