@@ -271,6 +271,11 @@ function drawHat(g, L, hx, hy, r) {
     g.beginPath(); g.roundRect(hx - r * 0.66, top - 46, r * 1.32, 76, [16, 16, 4, 4]); g.fill(); g.stroke();
     band(top + 8, r * 0.66, L.band || '#3C6FB6');
     g.strokeStyle = shadeOf(c, 0.82); g.lineWidth = 3; for (let x = -r * 0.6; x < r * 0.6; x += 16) { g.beginPath(); g.moveTo(hx + x, top - 40); g.lineTo(hx + x + 6, top - 6); g.stroke(); }
+  } else if (L.hat === 'ranger') {                               // flat-brim campaign hat with a pinched (Montana) crown
+    g.fillStyle = c; g.beginPath(); g.ellipse(hx, top + 30, r * 1.42, 24, 0, 0, 7); g.fill(); g.stroke();
+    g.beginPath(); g.moveTo(hx - r * 0.66, top + 26); g.lineTo(hx - r * 0.5, top - 40); g.lineTo(hx - r * 0.18, top - 70); g.lineTo(hx, top - 52); g.lineTo(hx + r * 0.18, top - 70); g.lineTo(hx + r * 0.5, top - 40); g.lineTo(hx + r * 0.66, top + 26); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = shadeOf(c, 0.7); g.lineWidth = 5; g.beginPath(); g.moveTo(hx, top - 48); g.lineTo(hx, top + 4); g.stroke(); g.strokeStyle = INK;
+    band(top + 10, r * 0.64, L.band || '#4A3A2A');
   } else if (L.hat === 'beanie') {
     g.beginPath(); g.ellipse(hx, top + 50, r * 0.95, 96, 0, Math.PI, 0); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = shadeOf(c, 0.8); g.beginPath(); g.roundRect(hx - r * 0.98, top + 30, r * 1.96, 40, 18); g.fill(); g.stroke();

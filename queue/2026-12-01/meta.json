@@ -1,0 +1,93 @@
+[
+ {
+  "file": "1-hiccups-68-years.mp4",
+  "cover": "1-hiccups-68-years.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If You Hiccup for 68 Years",
+  "title_options": [
+   "What Happens If You Hiccup for 68 Years",
+   "What Happens If You Never Stop Hiccuping",
+   "What Happens If Your Hiccups Last 68 Years",
+   "What Happens If You Hiccup 430 Million Times",
+   "What Happens If a Hog Gives You Hiccups for Life"
+  ],
+  "title_pick_reason": "Plan title kept: series stem + one concrete number, 39 chars; the others either drop the number or give away the hog cause.",
+  "cover_text": "68 YEARS STRAIGHT",
+  "cover_text_words": 3,
+  "hook": "An Iowa farmer hiccuped for sixty-eight years straight, and it all started with a hog.",
+  "mid_hook": "So why didn't it stop? (11.1 s, 41%)",
+  "loop_line": "Then one morning in 1990, they just stopped, sixty-eight years after that hog. (complete sentence + 0.6 s; last shot pushes back into the exact barnyard cover framing beside the hog)",
+  "est_seconds": 26.7,
+  "drone_shots": 1,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "render": "res 1, aa 1, shadow 2048; finish.sh short 1440x2560",
+  "voice": "Kokoro af_heart x1.2",
+  "description": "Charles Osborne, a farmer from Iowa, started hiccuping in 1922 after a fall with a hog and didn't stop until 1990. Could you sleep, eat or talk through 68 years of hiccups? #whatif #science #truestory #hiccups #shorts",
+  "tags": [
+   "what happens if you hiccup for 68 years",
+   "longest hiccups",
+   "charles osborne",
+   "hiccups",
+   "what if",
+   "science",
+   "true story"
+  ],
+  "plan_why": "Body what-if is the channel's most reliable format: nails what-if = 1,058 public views in 4.6 h (30 Nov 6:01 PM ET), sleep what-if 1,127 (29 Nov), both one ordinary American + extreme body result + a number. Same pattern, new body part. Update 08:40 UTC 1 Dec: nails 1,177 public views at 9.6 h (flattening at ~1.1-1.2K like sleep 1,134), still top of last night.",
+  "plan_change": "Hook reworded from the plan's 'In 1922, an Iowa farmer lifted a hog, started hiccuping, and didn't stop for 68 years.' to put the shocking number in the first second (retention rule) and to match the sources: Smithsonian/Wikipedia say he fell while hanging/handling a ~350-lb hog (Guinness: weighing it) and the accident was on a farm near Union, Nebraska, so the script says 'it all started with a hog' and 'That 1922 fall' instead of 'lifted'. Title and cover_text unchanged.",
+  "motion_graphics": [
+   {
+    "t": 0.0,
+    "type": "frame-1 kinetic title 68 YEARS / STRAIGHT + HIC! burst + red circle",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 2.7,
+    "type": "year counter 1922 -> 1990",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 5.0,
+    "type": "x-ray diaphragm + throat flap diagram (proof beat)",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 7.4,
+    "type": "counter 0 -> 40 hiccups/minute",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9.2,
+    "type": "counter 0 -> 430,000,000",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 13.1,
+    "type": "collage B-roll: torn note DOCTORS' BEST GUESS, farmer sticker, brain cut-out, red circle on brainstem",
+    "engine": "kit-dom (halftone-dossier technique, on-brand navy)"
+   },
+   {
+    "t": 15.8,
+    "type": "broken HICCUPS ON/OFF switch",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232 (June 13 1922 fall with a ~350-lb hog; 20-40 a minute; ~430 million; married twice, 8 children; brainstem / burst-vessel explanation; hometown Anthon, Iowa)",
+   "guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups (1922 to February 1990, 68 years)",
+   "en.wikipedia.org/wiki/Charles_Osborne_(farmer) (hiccups 1922-1990; died May 1, 1991)"
+  ],
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 26.7 s (target 22-27).",
+   "Sign-off: series Short speaks 'Follow for tomorrow's what-if' (build-prompt series wording) with the FOLLOW FOR MORE button beat right before the payoff.",
+   "'slot' written: series.",
+   "Title = concrete number + one real named person/one ordinary American, under 50 chars (Part 1 up to 52); cover text 3 words.",
+   "RUNBOOK rule 9: slots 1-2 are answer stories; this one pays off its why in the script.",
+   "Last spoken line is a complete sentence + 0.6 s breath (rule 10); every question asked is answered (rule 14).",
+   "long_video_id: no live long on this topic, so none set (rule 11).",
+   "Long-job rules (finish.sh long, 8 PM push, Welden trailer): not applicable to this build; finish.sh short mode used.",
+   "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final.",
+   "Two-parter / Part 2 stand-alone rule: no Part 2 owed today (Mothman two-parter finished 30 Nov); new Part 1 is slot 3 with part2_plan."
+  ]
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "voice": "af_heart",
+ "speed": 1.2,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "Lightning Hit This Ranger 7 Times",
+ "sources": [
+  "Wikipedia, 'Roy Sullivan': Shenandoah National Park ranger (Virginia) from 1936; recognized by Guinness World Records for the most recorded lightning strikes; strikes 1942 (fire lookout tower, hole in shoe), 1969 (in his truck, eyebrows burned, hair set on fire), 1970 (front yard, via transformer), 1972 (ranger station, hair on fire), 1973 (on patrol), 1976 (ankle, hair on fire), 1977 (fishing, hair on fire); survived all seven",
+  "Mental Floss, 'Meet the Man Who Was Struck by Lightning 7 Times': seven strikes 1942-1977, park truck in 1969, Guinness title",
+  "NOAA / National Weather Service lightning safety: odds of being struck in a lifetime (80 years) about 1 in 15,300"
+ ],
+ "lines": [
+  {
+   "text": "Lightning hit one Virginia park ranger seven times, and he survived every one.",
+   "caps": "Lightning | hit | one | Virginia | park | ranger | *7 times,~seven | and he | survived | every *one."
+  },
+  {
+   "text": "In 1942, it blew a hole in his shoe.",
+   "caps": "In 1942,~nineteen-forty-two | it blew | a hole | in his | *shoe."
+  },
+  {
+   "text": "In 1969, it burned his eyebrows off inside his truck.",
+   "caps": "In 1969,~nineteen-sixty-nine | it burned | his *eyebrows | off | inside | his *truck."
+  },
+  {
+   "text": "Then in his yard, and three more times on duty.",
+   "caps": "Then | in his | *yard, | and three | more times | on *duty."
+  },
+  {
+   "text": "So why him?",
+   "caps": "So | *why | him?"
+  },
+  {
+   "text": "Your lifetime odds are about one in fifteen thousand.",
+   "caps": "Your | lifetime | odds | are about | *1 in 15,000.~one in fifteen thousand"
+  },
+  {
+   "text": "But Roy spent forty years on Shenandoah's ridges, right where storms hit.",
+   "caps": "But Roy | spent | *40 years~forty | on | Shenandoah's | ridges, | right | where | *storms | hit."
+  },
+  {
+   "text": "Follow for one strange true story every night.",
+   "caps": "Follow | for one | strange | true | story | every | *night."
+  },
+  {
+   "text": "The seventh hit him fishing in 1977, and Roy walked away again.",
+   "caps": "The | *seventh | hit him | fishing | in 1977,~nineteen-seventy-seven | and Roy | walked | away | *again."
+  }
+ ]
+}

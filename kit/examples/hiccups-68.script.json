@@ -1,0 +1,53 @@
+{
+ "voice": "af_heart",
+ "speed": 1.2,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "tension",
+ "title": "What Happens If You Hiccup for 68 Years",
+ "sources": [
+  "Smithsonian Magazine, 'The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight': June 13, 1922 accident with a ~350-lb hog he was hanging for butchering; fell; 20-40 hiccups a minute; ~430 million hiccups; married twice, eight children; doctor's view that the fall destroyed a small brainstem area that inhibits the hiccup response (Osborne: a pin-sized burst blood vessel); hometown Anthon, Iowa",
+  "Guinness World Records, 'Longest attack of hiccups': Charles Osborne (USA), 1922 to February 1990, 68 years",
+  "Wikipedia, 'Charles Osborne (farmer)': hiccups 1922-1990, died May 1, 1991, Sioux City, Iowa",
+  "Hiccup mechanism: involuntary diaphragm spasm followed by sudden closure of the vocal cords (glottis), which makes the 'hic' sound"
+ ],
+ "lines": [
+  {
+   "text": "An Iowa farmer hiccuped for sixty-eight years straight, and it all started with a hog.",
+   "caps": "An Iowa | farmer | hiccuped | for *68 years~sixty-eight | straight, | and it | all | started | with a *hog."
+  },
+  {
+   "text": "Each hiccup is your diaphragm jerking and your throat slamming shut.",
+   "caps": "Each | hiccup | is your | *diaphragm | jerking | and your | throat | slamming | *shut."
+  },
+  {
+   "text": "His did it up to forty times a minute.",
+   "caps": "His did | it up to | *40~forty | times a | minute."
+  },
+  {
+   "text": "About four hundred thirty million hiccups.",
+   "caps": "About | *430~four hundred thirty | *million | hiccups."
+  },
+  {
+   "text": "So why didn't it stop?",
+   "caps": "So *why | didn't | it stop?"
+  },
+  {
+   "text": "That 1922 fall likely burst a tiny vessel in his brain, killing his hiccup off switch.",
+   "caps": "That 1922~nineteen-twenty-two | fall | likely | burst | a tiny | vessel | in his | *brain, | killing | his hiccup | *off switch."
+  },
+  {
+   "text": "Still, he married twice and raised eight kids.",
+   "caps": "Still, | he married | *twice | and raised | *8~eight | kids."
+  },
+  {
+   "text": "Follow for tomorrow's what-if.",
+   "caps": "Follow | for | tomorrow's | *what-if."
+  },
+  {
+   "text": "Then one morning in 1990, they just stopped, sixty-eight years after that hog.",
+   "caps": "Then | one | morning | in 1990,~nineteen-ninety | they just | *stopped, | 68~sixty-eight | years | after | that *hog."
+  }
+ ]
+}
