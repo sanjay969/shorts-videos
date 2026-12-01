@@ -166,7 +166,7 @@ export function followBtn(k, t, y = 380) {
   if (k <= 0) return; const a = eob(clamp(k)); ctx.save(); ctx.translate(540, y); ctx.scale(a, a); const pressed = k > 1.6 && k < 2.0; if (pressed) ctx.scale(0.93, 0.93);
   ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.roundRect(-330, -76, 670, 160, 80); ctx.fill();
   ctx.fillStyle = k > 1.8 ? '#3A3A46' : '#E3262E'; ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-340, -86, 670, 160, 80); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = '#FFFFFF'; ctx.font = '900 70px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(k > 1.8 ? 'FOLLOWING ✓' : 'FOLLOW FOR MORE', -5, 0);
+  ctx.fillStyle = '#FFFFFF'; ctx.font = '900 70px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(k > 1.8 ? 'SUBSCRIBED ✓' : 'SUBSCRIBE', -5, 0);
   const hx = lerp(300, 160, clamp((k - 0.8) / 0.8)), hy = lerp(240, 60, clamp((k - 0.8) / 0.8)); ctx.translate(hx, hy); ctx.rotate(-0.5); ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = INK; ctx.lineWidth = 7;
   ctx.beginPath(); ctx.roundRect(-34, -10, 68, 90, 22); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.roundRect(-14, -80, 28, 90, 14); ctx.fill(); ctx.stroke(); ctx.restore();
 }

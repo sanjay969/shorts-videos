@@ -40,11 +40,11 @@
   },
   "fix_rules": [
     "HARD CAP 28.0 s for every Short, target 22-27 s. Cut words, not the sign-off.",
-    "Every Short ends with the spoken sign-off 'Follow for one strange true story every night' plus the end card (a Part 1 ends with 'Part 2 tomorrow. Follow so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10), and every question the script asks is answered by the end (owner rule 14; Part 1 cliffhanger excepted).",
+    "Every Short ends with the spoken sign-off 'Subscribe for one strange true story every night' (owner 1 Dec: say Subscribe, never Follow) plus the end card (a Part 1 ends with 'Part 2 tomorrow. Subscribe so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10), and every question the script asks is answered by the end (owner rule 14; Part 1 cliffhanger excepted).",
     "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry.",
     "Title = concrete number or $ + one real named person, under 50 chars (the Part 1 title incl. ' (Part 1)' is allowed up to 52). Cover text max 3 words (trailers too).",
     "NEW 1 Dec (RUNBOOK rule 9): slots 1 and 2 must be stories WITH an answer the Short pays off. No 'vanished / no one knows' mystery as a daily Short; those go to longs, trailers and Part 1 cliffhangers. Evidence 22-28 Nov avg view %: answer stories 61-93% vs no-answer mysteries 47-54%.",
-    "Part 1 (slot 3 today): last 2 s = clear cliffhanger + 'Part 2 tomorrow. Follow so you don't miss it.' Write a \"part2_plan\" field into its meta.json (the answer Part 2 will give) so tomorrow's build continues it.",
+    "Part 1 (slot 3 today): last 2 s = clear cliffhanger + 'Part 2 tomorrow. Subscribe so you don't miss it.' Write a \"part2_plan\" field into its meta.json (the answer Part 2 will give) so tomorrow's build continues it.",
     "Part 2 rule CONFIRMED: first 1.5 s = strongest stand-alone fact, then a one-line 'Yesterday:' recap, then the payoff (Mothman Part 2 = 697 views in 3.1 h, 4x Part 1).",
     "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry.",
     "Long job: use kit/tall-tale/tools/finish.sh as fixed 30 Nov; push the long before 8:00 PM ET (start the final render within ~60 min of run start). Trailer Short for Paula Welden goes into queue/2026-12-02/ as 3-<slug>.mp4 with slot 'trailer'.",

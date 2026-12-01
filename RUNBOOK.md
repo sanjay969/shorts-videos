@@ -23,7 +23,7 @@ Data so far (insights.md): US viewers watch longer (38 s vs 28 s), US-rooted sto
 2. **First 1 second decides everything:** the strangest fact with a number, spoken and on screen, and frame 1 already in motion. No intro, no title card.
 3. **Retention:** 20-30 s, a visual change every 1-2 s, captions on every word. The last spoken sentence is always COMPLETE (owner, 29 Nov 2026); the replay loop is done with the picture (last shot returns to the cover framing), never by cutting the sentence.
 4. **Comment bait:** the description and the last on-screen beat ask one simple either/or question ("Would you have brought him back?"). Comments push Shorts in the feed.
-5. **Subscriber conversion:** one 2-second subscribe beat at ~70%, phrased as a promise ("Follow for a new unsolved case every night"), never at the start.
+5. **Subscriber conversion:** one 2-second subscribe beat at ~70%, phrased as a promise ("Subscribe for one strange true story every night"; owner 1 Dec 2026: always say "Subscribe", never "Follow"), never at the start.
 6. **Series identity:** keep the same character style, caption style and music bed, so a viewer recognises the channel in 1 frame.
 7. **Shorts → long funnel:** pick long-video topics that expand the best-performing Short, and reference that Short's story. The uploader links the newest long video in every Short's description.
 8. **Titles:** under 50 characters, [specific person/thing] + [number] + [unexplained twist], no emoji, no clickbait that the video doesn't pay off.
@@ -181,7 +181,7 @@ Root causes found on 28 Nov: Shorts were rendered at 24 fps and the share copy w
 
 ## AUTO-FIX RULES (written by the daily analysis job; max 15, newest data wins)
 Build and long jobs: read `plan/next-build.json` first and follow its `shorts`, `long` and `fix_rules`. These rules are standing until the analysis job replaces them.
-1. (29 Nov) Every Short ends with the spoken sign-off "Follow for one strange true story every night" + end card. A Part 1 ends with "Part 2 tomorrow. Follow so you don't miss it." instead. Evidence: 25-26 Nov 0 subs on 3,378 views despite 94% avg view.
+1. (29 Nov, wording changed 1 Dec by OWNER DECISION, Sanjay: "Follow ke liye subscribe ke bola karo") Every Short ends with the spoken sign-off "Subscribe for one strange true story every night" (series Shorts: "Subscribe for tomorrow's what-if") + end card with a SUBSCRIBE button (kit followBtn now reads SUBSCRIBE / SUBSCRIBED). A Part 1 ends with "Part 2 tomorrow. Subscribe so you don't miss it." instead. Never say "Follow" in any Short, trailer or long video. Evidence: 25-26 Nov 0 subs on 3,378 views despite 94% avg view.
 2. (29 Nov) Every meta.json entry has a "slot" field: series / true story / part 1 / part 2 / trailer.
 3. (29 Nov, updated 30 Nov pm, CONFIRMED 1 Dec) Part 1: title ends "(Part 1)", last 2 s = unresolved cliffhanger. Part 2 (next day, slot 2): same title stem + "(Part 2)"; first 1.5 s = its strongest STAND-ALONE fact, then a one-line "Yesterday:" recap, then payoff. Evidence: Mothman Part 1 = 218 public views in 8.2 h, so most Part 2 viewers never saw Part 1. Result 1 Dec: Mothman Part 2 (stand-alone opener) = 697 public views in 3.1 h vs Part 1 160 at 3.2 h, and Part 1 rose 245 -> 336 overnight (Part 2 sends viewers back). Keep two-parters.
 4. (29 Nov) Title = concrete number or $ amount + a personal "why" twist about one ordinary person, under 50 chars.
