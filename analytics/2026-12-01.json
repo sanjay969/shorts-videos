@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01T08:39:54.286793Z",
+ "generated_utc": "2026-12-01T19:27:27.446655Z",
  "errors": [],
  "channel": {
-  "viewCount": "39564",
+  "viewCount": "42760",
   "subscriberCount": "57",
   "hiddenSubscriberCount": false,
   "videoCount": "46"
@@ -13,16 +13,16 @@
    "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
    "published": "2026-12-01T02:01:58Z",
    "duration": "PT29S",
-   "views": 715,
+   "views": 895,
    "likes": 11,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "fyklEAea7ik",
    "title": "It Chased Their Car at 100 MPH (Part 2)",
    "published": "2026-12-01T00:32:05Z",
    "duration": "PT28S",
-   "views": 948,
+   "views": 975,
    "likes": 19,
    "comments": 1
   },
@@ -31,7 +31,7 @@
    "title": "What Happens If You Never Cut Your Nails",
    "published": "2026-11-30T23:01:55Z",
    "duration": "PT27S",
-   "views": 1177,
+   "views": 1188,
    "likes": 16,
    "comments": 1
   },
@@ -42,15 +42,15 @@
    "duration": "PT9M24S",
    "views": 3,
    "likes": 0,
-   "comments": 1
+   "comments": 2
   },
   {
    "id": "Qy_Yd8AgIHA",
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 451,
-   "likes": 6,
+   "views": 512,
+   "likes": 7,
    "comments": 1
   },
   {
@@ -58,8 +58,8 @@
    "title": "It Chased Their Car at 100 MPH (Part 1)",
    "published": "2026-11-30T00:31:59Z",
    "duration": "PT29S",
-   "views": 352,
-   "likes": 6,
+   "views": 382,
+   "likes": 7,
    "comments": 1
   },
   {
@@ -67,7 +67,7 @@
    "title": "What Happens If You Don't Sleep for 11 Days",
    "published": "2026-11-29T23:01:48Z",
    "duration": "PT29S",
-   "views": 1134,
+   "views": 1137,
    "likes": 18,
    "comments": 2
   },
@@ -94,7 +94,7 @@
    "title": "Why She Paid $500 for the Rock That Hit Her",
    "published": "2026-11-29T00:31:34Z",
    "duration": "PT23S",
-   "views": 1165,
+   "views": 1167,
    "likes": 14,
    "comments": 1
   },
@@ -103,7 +103,7 @@
    "title": "27 Men Vanished Off Florida in One Night",
    "published": "2026-11-28T23:01:17Z",
    "duration": "PT27S",
-   "views": 915,
+   "views": 917,
    "likes": 5,
    "comments": 0
   },
@@ -409,7 +409,7 @@
    "title": "What If You Eat Only Maggi For 30 Days \ud83e\udd2f",
    "published": "2026-11-16T14:27:10Z",
    "duration": "PT42S",
-   "views": 1363,
+   "views": 1364,
    "likes": 14,
    "comments": 0
   },
@@ -2086,12 +2086,20 @@
  },
  "recent_comments": [
   {
+   "thread_id": "Ugz-Kg9VIWckxkx5BF94AaABAg",
+   "video_id": "4nYUfSMwpm0",
+   "author": "@RedactHour",
+   "text": "The full story, with every camera angle and the 20-year search, is on our channel: What Happened to Brian Shaffer? Where do you think he went?",
+   "published": "2026-12-01T08:42:33Z",
+   "replies": 0
+  },
+  {
    "thread_id": "UgyYr4ErqRw6cA49-Md4AaABAg",
    "video_id": "nN6QeOTJ0Zo",
    "author": "@jajaaaa18",
    "text": "Hi\ud83d\ude0a\ud83d\ude0a\ud83d\ude0a",
    "published": "2026-12-01T06:41:58Z",
-   "replies": 0
+   "replies": 1
   },
   {
    "thread_id": "UgyNTKtiddYethKw6vh4AaABAg",
