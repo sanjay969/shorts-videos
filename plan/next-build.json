@@ -1,8 +1,8 @@
 {
-  "written_ist": "2026-12-01 09:25",
-  "run": "morning",
+  "written_ist": "2026-12-01 14:20",
+  "run": "afternoon",
   "for_et_date": "2026-12-01",
-  "note": "queue/2026-12-01/ does not exist yet: build all 3 slots. No trailer today (next long job runs 3:52 AM IST Wed 2 Dec = ET 1 Dec evening; its trailer goes into queue/2026-12-02/). The 2:07 PM IST run may refresh this file; that version is final.",
+  "note": "FINAL for ET 1 Dec (2:07 PM IST run). Topics unchanged from morning: data since then supports them. queue/2026-12-01/ does not exist yet: build all 3 slots. No trailer today; Paula Welden long job (3:52 AM IST Wed 2 Dec) puts its trailer in queue/2026-12-02/ slot 3.",
   "shorts": [
     {
       "file_slot": 1,
@@ -11,7 +11,7 @@
       "title": "What Happens If You Hiccup for 68 Years",
       "hook": "In 1922, an Iowa farmer lifted a hog, started hiccuping, and didn't stop for 68 years.",
       "cover_text": "68 YEARS STRAIGHT",
-      "why": "Body what-if is the channel's most reliable format: nails what-if = 1,058 public views in 4.6 h (30 Nov 6:01 PM ET), sleep what-if 1,127 (29 Nov), both one ordinary American + extreme body result + a number. Same pattern, new body part."
+      "why": "Body what-if is the channel's most reliable format: nails what-if = 1,058 public views in 4.6 h (30 Nov 6:01 PM ET), sleep what-if 1,127 (29 Nov), both one ordinary American + extreme body result + a number. Same pattern, new body part. Update 08:40 UTC 1 Dec: nails 1,177 public views at 9.6 h (flattening at ~1.1-1.2K like sleep 1,134), still top of last night."
     },
     {
       "file_slot": 2,
@@ -20,7 +20,7 @@
       "title": "Lightning Hit This Ranger 7 Times",
       "hook": "Lightning hit one park ranger in Virginia seven times, and he walked away from every single one.",
       "cover_text": "HIT 7 TIMES",
-      "why": "New retention rule 9: Shorts with an answer hold 61-93% avg view (22-28 Nov) vs 47-54% for 'no one knows' mysteries. One real named American + a number (rules 4 + 13), the pattern behind the meteorite $500 WIN (1,158 public views)."
+      "why": "New retention rule 9: Shorts with an answer hold 61-93% avg view (22-28 Nov) vs 47-54% for 'no one knows' mysteries. One real named American + a number (rules 4 + 13), the pattern behind the meteorite $500 WIN (1,158 public views). Update: Mothman Part 2 (answer: bridge collapse) 948 public views at 8.1 h vs Part 1 352 at 32 h."
     },
     {
       "file_slot": 3,
@@ -36,7 +36,7 @@
     "topic": "Paula Jean Welden, 18, Bennington College (Vermont) sophomore, walked out to hike the Long Trail on Sunday Dec 1, 1946 and was never found; last seen by several hikers near the trail; huge search, $5,000 reward, the case led to the creation of the Vermont State Police; part of the 'Bennington Triangle' (4 other people vanished nearby 1945-1950: Middie Rivers, James Tedford, Paul Jepson, Frieda Langer). Theories: lost in the woods, ran away, foul play. Lesser-known than the big-channel cases.",
     "search_phrase": "what happened to paula welden",
     "title": "What Happened to Paula Welden? The Bennington Triangle",
-    "why": "Exact 80th anniversary (Dec 1, 1946) and the long job runs Wed 2 Dec 3:52 AM IST = ET 1 Dec evening upload. Real US search phrases ('paula welden', 'bennington triangle'), not a big-channel case. Longs still get ~0 Search/Shorts traffic (Shaffer 1 view, Flight 19 4, D.B. Cooper 3 public; traffic rows to 28 Nov only channel page/subscriber), so a dated, searchable hook is the best shot. Its trailer goes in queue/2026-12-02 as slot 3 with long_video_id once the long is live."
+    "why": "Exact 80th anniversary (Dec 1, 1946) and the long job runs Wed 2 Dec 3:52 AM IST = ET 1 Dec evening upload. Real US search phrases ('paula welden', 'bennington triangle'), not a big-channel case. Longs still get ~0 Search/Shorts traffic (Shaffer 1 view, Flight 19 4, D.B. Cooper 3 public; traffic rows to 28 Nov only channel page/subscriber), so a dated, searchable hook is the best shot. Its trailer goes in queue/2026-12-02 as slot 3 with long_video_id once the long is live. Update 08:40 UTC 1 Dec: Shaffer trailer reached 715 public views at 6.6 h (best trailer yet, Flight 19 trailer 451 at 30 h) but the Shaffer long is still at 3 views, so the trailer title style is copied (fix_rules) and the long needs a pinned comment linking it on the trailer."
   },
   "fix_rules": [
     "HARD CAP 28.0 s for every Short, target 22-27 s. Cut words, not the sign-off.",
@@ -47,6 +47,7 @@
     "Part 1 (slot 3 today): last 2 s = clear cliffhanger + 'Part 2 tomorrow. Follow so you don't miss it.' Write a \"part2_plan\" field into its meta.json (the answer Part 2 will give) so tomorrow's build continues it.",
     "Part 2 rule CONFIRMED: first 1.5 s = strongest stand-alone fact, then a one-line 'Yesterday:' recap, then the payoff (Mothman Part 2 = 697 views in 3.1 h, 4x Part 1).",
     "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry.",
-    "Long job: use kit/tall-tale/tools/finish.sh as fixed 30 Nov; push the long before 8:00 PM ET (start the final render within ~60 min of run start). Trailer Short for Paula Welden goes into queue/2026-12-02/ as 3-<slug>.mp4 with slot 'trailer'."
+    "Long job: use kit/tall-tale/tools/finish.sh as fixed 30 Nov; push the long before 8:00 PM ET (start the final render within ~60 min of run start). Trailer Short for Paula Welden goes into queue/2026-12-02/ as 3-<slug>.mp4 with slot 'trailer'.",
+    "NEW 1 Dec pm (trailer title, RUNBOOK rule 5): trailer Short title = exact clock time or place detail + the open fact, e.g. 'He Rode Up at 1:15 AM. No Camera Saw Him Leave' (715 public views in 6.6 h, best trailer) vs 'Flight 19: His Students Begged Him to Fly West' (451 in 30 h). Paula Welden trailer: use her real departure time / last-seen detail (re-verify, e.g. ~2:45 PM, Dec 1 1946, Long Trail), under 50 chars, cover max 3 words, long_video_id set once the long is live."
   ]
 }

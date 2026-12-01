@@ -1,4 +1,15 @@
-# Insights — 2026-12-01 (Tue), 9:07 AM IST run (morning; the 2:07 PM run finalises the ET 1 Dec build)
+# Insights — 2026-12-01 (Tue), 2:07 PM IST run (afternoon — FINAL for the ET 1 Dec build)
+
+**What changed since the 9:07 AM run** (stats re-run 08:39 UTC 1 Dec, no errors; Analytics still ends **28 Nov**, so 7d = 22–28 Nov, 28d = 3–28 Nov — same as morning; last night's Shorts judged on public views):
+- **57 subs** (+2 since morning, +6 vs 08:41 UTC 30 Nov). 39,564 total views.
+- Last night (ET 30 Nov), public views at 08:39 UTC 1 Dec: nails what-if **1,177 at 9.6 h** (WIN, flattening ~1.2K like sleep 1,134) · Mothman Part 2 **948 at 8.1 h** (WIN; Part 1 now 352) · Shaffer trailer **715 at 6.6 h** (best trailer ever — Flight 19 trailer 451 at 30 h). Trailer verdict changed: **WIN pace**.
+- But the Shaffer long is still **3 views**: trailer views do not turn into long views. Fix this run: channel comment on the trailer naming the long + manual Related-video step below.
+- New rule (RUNBOOK rule 5 + fix_rules): **trailer title = exact clock time / place detail + the open fact** ("He Rode Up at 1:15 AM. No Camera Saw Him Leave"). Applies to the Paula Welden trailer (queue/2026-12-02 slot 3).
+- Build plan unchanged (hiccups 68 yrs / Roy Sullivan lightning 7x / Secret Mall Apartment Part 1; long Paula Welden). US share, traffic, rules below unchanged (no new Analytics day yet).
+- Actions last 24 h: all green (upload ×4, stats ×2, edit ×2). No edit errors.
+
+---
+## Morning run — 2026-12-01 (Tue), 9:07 AM IST (morning; the 2:07 PM run finalises the ET 1 Dec build)
 
 **GROWTH_PLAN.md is the master plan** (read it). Build jobs: follow **plan/next-build.json** + RUNBOOK.md "AUTO-FIX RULES".
 Daily Short mix: 6:00 PM ET = "What Happens If You…" series · 7:30 PM = strange true US story / Part 2 of yesterday's two-parter · 9:00 PM = Part 1 cliffhanger or a long video's trailer Short. (ET 1 Dec: slot 2 = true story, slot 3 = Part 1 "Secret Mall Apartment"; no trailer today.)
