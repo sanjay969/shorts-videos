@@ -88,7 +88,104 @@
    "Long-job rules (finish.sh long, 8 PM push, Welden trailer): not applicable to this build; finish.sh short mode used.",
    "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final.",
    "Two-parter / Part 2 stand-alone rule: no Part 2 owed today (Mothman two-parter finished 30 Nov); new Part 1 is slot 3 with part2_plan."
-  ]
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook": 6,
+     "cover": null,
+     "visual": null,
+     "smoothness": null,
+     "pacing": 6,
+     "captions": null,
+     "voice_sound": null,
+     "payoff_loop": 7,
+     "title_cover_hook_match": 8,
+     "facts": 7,
+     "motion_graphics": null
+    },
+    "problems_found": [
+     "first draft ran 30.3 s (cap 28)",
+     "shocking number (68 years) came at 4.5 s, after 'In 1922...'",
+     "plan wording 'lifted a hog' not what sources say (fell while hanging/handling a ~350-lb hog; accident near Union, Nebraska)"
+    ],
+    "fixed": [
+     "cut to 26.7 s at x1.2",
+     "line 1 now opens 'An Iowa farmer hiccuped for sixty-eight years straight'",
+     "'That 1922 fall likely burst a tiny vessel...' with hedge 'likely'"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet + C draft",
+    "scores": {
+     "hook": 8,
+     "cover": 8,
+     "visual": 7,
+     "smoothness": 7,
+     "pacing": 8,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 7
+    },
+    "problems_found": [
+     "frame 0 had no HIC! burst",
+     "farmer sliced by the hog-pen fence in the flashback and cut at the frame edge in the hog shot",
+     "flashback fall happened after the shot ended",
+     "brain collage and switch beats nearly static ~2 s",
+     "drone ended too far from the family"
+    ],
+    "fixed": [
+     "HIC! burst pinned on frame 0",
+     "people moved in front of the fence, camera re-aimed",
+     "fall timed to shot start + thud/shake",
+     "parallax push, TINY VESSEL chip, switch shake",
+     "drone end lowered/closer"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft + D final",
+    "scores": {
+     "hook": 8,
+     "cover": 9,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 9,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "collage push pushed the brain off the right edge (fixed before final)"
+    ],
+    "fixed": [
+     "drift reduced",
+     "final: 26.73 s, 1440x2560 30 fps, MBLUR=2, motion_check 0 dead, -13.9 LUFS / -1.0 dBTP, cover readable at 180 px"
+    ]
+   }
+  ],
+  "final_scores": {
+   "hook": 8,
+   "cover": 9,
+   "visual": 8,
+   "smoothness": 8,
+   "pacing": 9,
+   "captions": 8,
+   "voice_sound": 8,
+   "payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "facts": 9,
+   "motion_graphics": 8
+  }
  },
  {
   "file": "2-lightning-ranger-7.mp4",
@@ -168,6 +265,286 @@
    "long_video_id: no live long on this topic, so none set (rule 11).",
    "Long-job rules (finish.sh long, 8 PM push, Welden trailer): not applicable to this build; finish.sh short mode used.",
    "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final."
-  ]
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook": 8,
+     "cover": null,
+     "visual": null,
+     "smoothness": null,
+     "pacing": 6,
+     "captions": null,
+     "voice_sound": null,
+     "payoff_loop": 7,
+     "title_cover_hook_match": 9,
+     "facts": 8,
+     "motion_graphics": null
+    },
+    "problems_found": [
+     "first draft 36.9 s",
+     "plan's 'eyebrows burned, hair on fire twice' list too long for the cap",
+     "no mid-hook"
+    ],
+    "fixed": [
+     "cut to 27.7 s",
+     "strikes grouped (tower/shoe, truck/eyebrows, yard, three more on duty, fishing)",
+     "'So why him?' at 49% answered by odds + 40 years on the ridges"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook": 7,
+     "cover": 6,
+     "visual": 6,
+     "smoothness": 7,
+     "pacing": 8,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 7
+    },
+    "problems_found": [
+     "cover washed out white by the flash",
+     "shoe shot rendered inside the lookout cabin (only floor planks visible)",
+     "camera inside a pine on the truck orbit",
+     "yard shot clipped through the porch roof, then ranger behind the railing",
+     "3D bolt read as a pale smear",
+     "truck windshield shot 2.9 s"
+    ],
+    "fixed": [
+     "flash scaled down, 2D jagged bolt beside the ranger",
+     "shoe beat moved to the foot of the tower",
+     "pine moved",
+     "yard re-staged in front of the house",
+     "added side-orbit truck shot R06b"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft + D final",
+    "scores": {
+     "hook": 8,
+     "cover": 8,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 9,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 9,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "odds grid static 1.2 s (motion_check DEAD 14.4-15.6)",
+     "storm-ridge bolts not visible"
+    ],
+    "fixed": [
+     "slow zoom on the grid from the first frame + blinking YOU? chip",
+     "2D bolts left/right on the storm beat",
+     "final: 27.69 s, 1440x2560 30 fps, MBLUR=2, 0 dead, -14.9 LUFS / -1.0 dBTP, cover readable at 180 px"
+    ]
+   }
+  ],
+  "final_scores": {
+   "hook": 8,
+   "cover": 8,
+   "visual": 8,
+   "smoothness": 8,
+   "pacing": 9,
+   "captions": 8,
+   "voice_sound": 8,
+   "payoff_loop": 9,
+   "title_cover_hook_match": 9,
+   "facts": 9,
+   "motion_graphics": 8
+  }
+ },
+ {
+  "file": "3-secret-mall-apartment-p1.mp4",
+  "cover": "3-secret-mall-apartment-p1.cover.jpg",
+  "slot": "part 1",
+  "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
+  "title_options": [
+   "He Hid an Apartment in a Mall for 4 Years (Part 1)",
+   "His Secret Mall Apartment Lasted 4 Years (Part 1)",
+   "750 Square Feet Hidden Inside a Mall (Part 1)",
+   "He Moved Into a Mall Garage for 4 Years (Part 1)",
+   "Nobody Noticed His Mall Apartment (Part 1)"
+  ],
+  "title_pick_reason": "Plan title kept: clearest promise (hid + mall + 4 years), 50 chars within the 52 Part 1 limit.",
+  "cover_text": "SECRET MALL HOME",
+  "cover_text_words": 3,
+  "hook": "For four years, a man had a secret apartment inside a Rhode Island mall.",
+  "mid_hook": "Nobody noticed for years. (19.5 s) + the 2007 walkie-talkie turn (20.9 s)",
+  "loop_line": "Part 2 tomorrow. Follow so you don't miss it. (Part 1 cliffhanger: last picture returns to the cover framing with the circled door and two shadows of feet under it)",
+  "est_seconds": 27.6,
+  "drone_shots": 1,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "render": "res 1, aa 1, shadow 2048; finish.sh short 1440x2560",
+  "voice": "Kokoro af_heart x1.2",
+  "description": "In 2003, artist Michael Townsend and his friends found an empty space inside a Rhode Island mall's parking garage and quietly moved in. Part 2 tomorrow: who was outside that door? #truestory #mystery #history #mallapartment #shorts",
+  "tags": [
+   "secret mall apartment",
+   "michael townsend",
+   "providence place mall",
+   "hidden apartment",
+   "true story",
+   "rhode island",
+   "part 1"
+  ],
+  "plan_why": "Week test result: two-parter WINS when Part 2 stands alone (Mothman Part 2 = 697 public views in 3.1 h vs Part 1 160 at the same age; Part 1 then rose 245 -> 336). Rule 13: next Part 1 = one real named American + a number, not a creature. Part 2 has a clear answer (caught + banned), so it fits rule 9.",
+  "plan_change": "Hook shortened to fit 28 s and 'nobody noticed' moved to its own mid-beat; script says 'he and his friends' and lists only sourced items (couch, TV, PlayStation, china cabinet). The plan's waffle iron, PlayStation 2 and locked door are not in the sources checked (99% Invisible ep. 621, Brown Daily Herald 2007, NPR 2007), and no source mentions a knock: the cliffhanger is the sourced detail that he heard a walkie-talkie outside (99PI). Title and cover_text unchanged.",
+  "part2_plan": "Part 2 (ET 2 Dec, slot 2), title 'He Hid an Apartment in a Mall for 4 Years (Part 2)'. First 1.5 s stand-alone fact: 'Mall security walked into a furnished apartment hidden inside their own parking garage.' Then one line 'Yesterday: an artist and his friends secretly moved into a dead space in a Rhode Island mall.' Payoff (sourced): in Oct 2007 security found the room (99PI: he heard a walkie-talkie while showing it to a visiting artist), Michael Townsend was charged with misdemeanor trespassing, got six months' probation and was banned from Providence Place (Brown Daily Herald, Oct 2007; NPR Oct 4 2007: 'the free lease is up'); the story later became the documentary 'Secret Mall Apartment'. End on a complete line back to the apartment (e.g. 'Four years, 750 square feet, and the mall never charged him a dime of rent.' \u2014 check wording vs sources).",
+  "motion_graphics": [
+   {
+    "t": 0.0,
+    "type": "frame-1 kinetic title SECRET / MALL HOME + red circle on the hidden door",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 8.6,
+    "type": "blueprint floor plan draws itself + counter 0 -> 750 SQ FT (proof beat)",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 14.1,
+    "type": "collage B-roll: torn MOVE-IN LIST, item stickers (couch, TV, console, china cabinet), artist sticker, red circle",
+    "engine": "kit-dom (halftone-dossier technique, on-brand navy)"
+   },
+   {
+    "t": 19.5,
+    "type": "year counter 2004 -> 2007 NOBODY NOTICED",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 22.0,
+    "type": "walkie-talkie KSSHH static burst",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "99percentinvisible.org/episode/621-secret-mall-apartment (Townsend and friends; hidden space in the mall's parking-garage structure; cinderblock wall; couch, loveseat, TV, PlayStation, China hutch carried in in broad daylight; mall power via extension cords; on and off for ~4 years; walkie-talkie in 2007)",
+   "browndailyherald.com/2007/10/16/artists-hideaway-in-providence-mall-exposed (started Oct 2003; 750 sq ft; eight artists; door installed; trespassing, probation, banned)",
+   "npr.org/2007/10/04/14980850/artist-evicted-from-r-i-mall-parking-garage (behind a utility door in the garage since 2003)"
+  ],
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 27.6 s (target 22-27).",
+   "Part 1 ending: last 2 s = cliffhanger (shadows of feet under the door) + spoken 'Part 2 tomorrow. Follow so you don't miss it.' + PART 2 TOMORROW card; part2_plan written.",
+   "'slot' written: part 1.",
+   "Title = concrete number + one real named person/one ordinary American, under 50 chars (Part 1 up to 52); cover text 3 words.",
+   "RUNBOOK rule 9: Part 1 is the only no-answer slot; it ends on the cliffhanger and part2_plan holds the answer.",
+   "Last spoken line is a complete sentence + 0.6 s breath (rule 10); every question asked is answered (rule 14) \u2014 Part 1 cliffhanger excepted.",
+   "long_video_id: no live long on this topic, so none set (rule 11).",
+   "Long-job rules (finish.sh long, 8 PM push, Welden trailer): not applicable to this build; finish.sh short mode used.",
+   "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final."
+  ],
+  "self_review": [
+   {
+    "pass": 0,
+    "stage": "A script",
+    "scores": {
+     "hook": 8,
+     "cover": null,
+     "visual": null,
+     "smoothness": null,
+     "pacing": 6,
+     "captions": null,
+     "voice_sound": null,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 6,
+     "motion_graphics": null
+    },
+    "problems_found": [
+     "first draft 35.8 s",
+     "plan items not in sources (waffle iron, PlayStation 2, lock, knock)"
+    ],
+    "fixed": [
+     "cut to 27.6 s",
+     "only sourced items; cliffhanger = the walkie-talkie he heard outside the door (99PI)"
+    ]
+   },
+   {
+    "pass": 1,
+    "stage": "B QA sheet",
+    "scores": {
+     "hook": 7,
+     "cover": 5,
+     "visual": 6,
+     "smoothness": 6,
+     "pacing": 8,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 7
+    },
+    "problems_found": [
+     "cover: the man was out of frame",
+     "garage door shot filled by a car roof",
+     "couch-carry movers at frame edges and a crowd extra's giant head",
+     "timelapse men hidden behind the couch",
+     "cliffhanger crack under the caption"
+    ],
+    "fixed": [
+     "cover re-framed (door moved, fov 60)",
+     "car moved",
+     "movers re-staged, extras hidden",
+     "couch hidden during the build",
+     "door crack raised above captions"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "C draft + D final",
+    "scores": {
+     "hook": 8,
+     "cover": 7,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 8,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "static cover 1.5 s and door shot 1.2 s (DEAD)",
+     "man off frame in the walkie shot after the re-stage",
+     "artist sticker showed only couch"
+    ],
+    "fixed": [
+     "cover cut-in at 'had a' (controller toss orbit)",
+     "garage shot gets walk + bigger push",
+     "walkie shot + sticker re-aimed",
+     "final: 27.57 s, 1440x2560 30 fps, MBLUR=2, 0 dead, -13.6 LUFS / -1.0 dBTP; cover subject a bit small at 180 px (7/10, best left after 2 passes)"
+    ]
+   }
+  ],
+  "final_scores": {
+   "hook": 8,
+   "cover": 7,
+   "visual": 8,
+   "smoothness": 8,
+   "pacing": 8,
+   "captions": 8,
+   "voice_sound": 8,
+   "payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "facts": 9,
+   "motion_graphics": 8
+  }
  }
 ]
