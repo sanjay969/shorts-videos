@@ -89,5 +89,85 @@
    "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final.",
    "Two-parter / Part 2 stand-alone rule: no Part 2 owed today (Mothman two-parter finished 30 Nov); new Part 1 is slot 3 with part2_plan."
   ]
+ },
+ {
+  "file": "2-lightning-ranger-7.mp4",
+  "cover": "2-lightning-ranger-7.cover.jpg",
+  "slot": "true story",
+  "title": "Lightning Hit This Ranger 7 Times",
+  "title_options": [
+   "Lightning Hit This Ranger 7 Times",
+   "He Survived 7 Lightning Strikes. Here's Why",
+   "Why Lightning Kept Hitting This One Ranger",
+   "The Virginia Ranger Lightning Hit 7 Times",
+   "7 Strikes in 35 Years, and He Kept Working"
+  ],
+  "title_pick_reason": "Plan title kept: shortest (33 chars), one concrete number + one person, curiosity about 'how' without giving the answer.",
+  "cover_text": "HIT 7 TIMES",
+  "cover_text_words": 3,
+  "hook": "Lightning hit one Virginia park ranger seven times, and he survived every one.",
+  "mid_hook": "So why him? (13.5 s, 49%)",
+  "loop_line": "The seventh hit him fishing in 1977, and Roy walked away again. (complete sentence + 0.6 s; last shot strolls back into the summit cover framing with the 2D bolt)",
+  "est_seconds": 27.7,
+  "drone_shots": 2,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "render": "res 1, aa 1, shadow 2048; finish.sh short 1440x2560",
+  "voice": "Kokoro af_heart x1.2",
+  "description": "Shenandoah park ranger Roy Sullivan was struck by lightning seven times between 1942 and 1977 and survived them all. Would you have kept that job after strike number two? #truestory #history #lightning #shorts",
+  "tags": [
+   "struck by lightning 7 times",
+   "roy sullivan",
+   "park ranger",
+   "shenandoah national park",
+   "lightning",
+   "true story",
+   "history"
+  ],
+  "plan_why": "New retention rule 9: Shorts with an answer hold 61-93% avg view (22-28 Nov) vs 47-54% for 'no one knows' mysteries. One real named American + a number (rules 4 + 13), the pattern behind the meteorite $500 WIN (1,158 public views). Update: Mothman Part 2 (answer: bridge collapse) 948 public views at 8.1 h vs Part 1 352 at 32 h.",
+  "plan_change": "Hook trimmed from 'Lightning hit one park ranger in Virginia seven times, and he walked away from every single one.' to fit the 28 s cap ('walked away' moved to the last line so the ending pays it off). Title and cover_text unchanged.",
+  "motion_graphics": [
+   {
+    "t": 0.0,
+    "type": "frame-1 kinetic title HIT / 7 TIMES + 2D bolt",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.0,
+    "type": "7-bolt strike tally SURVIVED 7/7",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 12.2,
+    "type": "collage B-roll: torn STRIKE LOG with typed years, ranger sticker, 3 bolts + SURVIVED stamps",
+    "engine": "kit-dom (halftone-dossier technique, on-brand navy)"
+   },
+   {
+    "t": 14.2,
+    "type": "odds crowd grid 1 IN 15,000 with zoom (proof beat, NOAA)",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 16.9,
+    "type": "year counter 1936 -> 1977 ON DUTY",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "en.wikipedia.org/wiki/Roy_Sullivan (Shenandoah NP ranger from 1936; strikes 1942 tower/shoe, 1969 truck/eyebrows, 1970 yard, 1972 ranger station, 1973 patrol, 1976 trail, 1977 fishing; Guinness record)",
+   "mentalfloss.com/science/weather/meet-man-struck-lightning-7-times (seven strikes 1942-1977, truck in 1969, Guinness)",
+   "weather.gov/safety/lightning-odds (NOAA: lifetime odds ~1 in 15,300)"
+  ],
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 27.7 s (target 22-27).",
+   "Sign-off: 'Follow for one strange true story every night' + FOLLOW button beat right before the payoff.",
+   "'slot' written: true story.",
+   "Title = concrete number + one real named person/one ordinary American, under 50 chars (Part 1 up to 52); cover text 3 words.",
+   "RUNBOOK rule 9: slots 1-2 are answer stories; this one pays off its why in the script.",
+   "Last spoken line is a complete sentence + 0.6 s breath (rule 10); every question asked is answered (rule 14).",
+   "long_video_id: no live long on this topic, so none set (rule 11).",
+   "Long-job rules (finish.sh long, 8 PM push, Welden trailer): not applicable to this build; finish.sh short mode used.",
+   "Lessons applied from review-lessons.md: event in first 0.5 s of every shot, blink offset on cover, overlays above y 1150, Wd keyed on unique words, motion_check on draft AND final."
+  ]
  }
 ]
