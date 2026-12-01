@@ -1,0 +1,91 @@
+[
+ {
+  "file": "3-welden-trailer.mp4",
+  "cover": "3-welden-trailer.cover.jpg",
+  "slot": "trailer",
+  "related_long_title": "The Bennington Triangle: What Happened to Paula Welden?",
+  "title": "4 PM: She Asked How Far the Trail Went",
+  "title_options": [
+   "4 PM: She Asked How Far the Trail Went",
+   "She Asked How Far the Trail Went. 4 PM, 1946",
+   "At 4 PM She Walked Up This Trail. Gone.",
+   "Red Parka, 4 PM, Long Trail. Never Seen Again"
+  ],
+  "cover_text": "RED PARKA. GONE.",
+  "cover_text_words": 3,
+  "hook": "At four PM, a girl in a red parka asked hikers how far this trail went.",
+  "voice": "Kokoro af_heart x1.1",
+  "est_seconds": 22.13,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "description": "December 1, 1946, about 4 PM: Bennington College student Paula Welden asked hikers on Vermont's Long Trail how far it went. \"All the way to Canada.\" That night it snowed, and she was never seen again. Full documentary on the channel: The Bennington Triangle: What Happened to Paula Welden? #mystery #unsolved #vermont #shorts",
+  "tags": [
+   "paula welden",
+   "bennington triangle",
+   "what happened to paula welden",
+   "long trail",
+   "vermont mystery",
+   "unsolved mystery",
+   "missing person 1946"
+  ],
+  "variety": {
+   "cold_open": "cover = low front angle on the red-parka figure + kinetic 'RED PARKA. GONE.' + 4:00 PM desk-calendar tag",
+   "sets": "the long's Vermont trail/ridge sets with new vertical framings (hikers 2-shot, low-angle stop, snow-trail push, drone rise)",
+   "palette": "golden hour -> snowy blue night",
+   "music": "folk elegy (fingerpicked D minor)",
+   "captions": "kit Shorts captions",
+   "end": "push-in back to the cover framing (loop) + FULL STORY ON THE CHANNEL + SUBSCRIBE"
+  },
+  "self_review": [
+   {
+    "pass": 1,
+    "scores": {
+     "hook": 8,
+     "cover": 8,
+     "visual": 7,
+     "smoothness": 6,
+     "pacing": 8,
+     "sound": 8,
+     "payoff": 8
+    },
+    "problems_found": [
+     "hikers 2-shot blocked by a hemlock, hiker cut at frame edge",
+     "end card 17.9-22.0 s DEAD (motion_check 4.1 s static)",
+     "cover figure small"
+    ],
+    "fixed": [
+     "hikers moved to a clear trail stretch, camera on the open side",
+     "end shot rebuilt: push-in from 5.6 m to the cover framing + wave + snow fading, re-rendered the tail only and spliced (664 frames)",
+     "cover camera 3.5 m instead of 4.4 m"
+    ]
+   },
+   {
+    "pass": 2,
+    "scores": {
+     "hook": 8,
+     "cover": 8,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 8,
+     "sound": 8,
+     "payoff": 8
+    },
+    "problems_found": [
+     "motion_check: 0 DEAD s (avg motion 8.4)",
+     "-13.9 LUFS"
+    ],
+    "fixed": []
+   }
+  ],
+  "fix_rules_applied": [
+   "trailer title = exact clock time + the open fact (RUNBOOK rule 5, 1 Dec pm)",
+   "cover text 3 words",
+   "sign-off 'Subscribe for one strange true story every night' + end card (rule 1, never 'Follow')",
+   "last line complete + 0.6 s outro (rule 10); question answered ('the best answer is still the mountain', rule 14)",
+   "22.1 s (hard cap 28.0, rule 7)",
+   "slot 'trailer' (rule 2); long_video_id to be added once the long is live (rule 11)"
+  ],
+  "note": "Trailer Short for long/2026-12-02 (Paula Welden). 9 PM ET slot. Daily build fills slots 1 and 2 only (max 3). Sanjay: set Related video = the long once both are live. Analysis job: add \"long_video_id\" once the long has a video_id.",
+  "long_video_id": null
+ }
+]

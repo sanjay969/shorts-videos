@@ -1,0 +1,23 @@
+{
+ "shorts": [],
+ "long": [
+  {
+   "date": "2026-12-02",
+   "title": "The Bennington Triangle: What Happened to Paula Welden?",
+   "variety": {
+    "cold_open": "one-line shocking fact, then a 'you' scenario ('Picture yourself standing right here... You might even warn her. Someone did.')",
+    "structure": "investigation-style, clue by clue (6 clues), then a theory-by-theory verdict with an explicit pick",
+    "chapters": "8 chapters; manila evidence tags swinging in on a string, red CLUE n stamp, typewriter title",
+    "palette_grade": "warm amber golden hour -> blue dusk -> snowy night (time-of-day arc across the film), amber film wash + soft vignette",
+    "sets": "Vermont mountain forest + Long Trail (blazes, stone wall, log shelter, cabin), Route 9 country road + farmhouse + 1940s pickup, white clapboard college campus, gravel pit, 1946 sheriff's office, dorm room, Fall River diner, purple mountain-ridge drone shots",
+    "music": "new fingerpicked D-minor folk elegy (Dm-Bb-C-A, 72 BPM) + cello drone + wind (mix.py 'folk')",
+    "lower_thirds_maps_dates": "cream typewriter name tags with amber rule; hand-inked cream Vermont map (dashed Long Trail, Route 9, red triangle); 1946 desk-calendar date cards",
+    "captions": "Caladea serif, cream on dark-brown plate with amber underline; keywords amber",
+    "transitions": "eased cuts with constant drift (no whip-pans); drone zoom-blur dives; evidence-board cutaways",
+    "thumbnail": "snowy night trail, small red-parka figure right in a hand-drawn red ring, 3-line 'LAST SEEN 4 PM' left (white/red); blue-white + red palette",
+    "length": "9:03",
+    "narration": "af_heart x1.05, calmer and more intimate (Shaffer x1.07 was brisker)"
+   }
+  }
+ ]
+}
