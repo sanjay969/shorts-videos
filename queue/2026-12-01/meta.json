@@ -17,7 +17,7 @@
   "hook": "An Iowa farmer hiccuped for sixty-eight years straight, and it all started with a hog.",
   "mid_hook": "So why didn't it stop? (11.1 s, 41%)",
   "loop_line": "Then one morning in 1990, they just stopped, sixty-eight years after that hog. (complete sentence + 0.6 s; last shot pushes back into the exact barnyard cover framing beside the hog)",
-  "est_seconds": 26.7,
+  "est_seconds": 27.0,
   "drone_shots": 1,
   "fps": 30,
   "motion_blur": "MBLUR=2",
@@ -78,8 +78,8 @@
    "en.wikipedia.org/wiki/Charles_Osborne_(farmer) (hiccups 1922-1990; died May 1, 1991)"
   ],
   "fix_rules_applied": [
-   "HARD CAP 28.0 s: 26.7 s (target 22-27).",
-   "Sign-off: series Short speaks 'Follow for tomorrow's what-if' (build-prompt series wording) with the FOLLOW FOR MORE button beat right before the payoff.",
+   "HARD CAP 28.0 s: 27.0 s (target 22-27).",
+   "Sign-off: series Short speaks 'Subscribe for tomorrow's what-if' (owner 1 Dec 2026: say Subscribe, never Follow) with the SUBSCRIBE button beat right before the payoff.",
    "'slot' written: series.",
    "Title = concrete number + one real named person/one ordinary American, under 50 chars (Part 1 up to 52); cover text 3 words.",
    "RUNBOOK rule 9: slots 1-2 are answer stories; this one pays off its why in the script.",
@@ -185,7 +185,8 @@
    "title_cover_hook_match": 9,
    "facts": 9,
    "motion_graphics": 8
-  }
+  },
+  "owner_change": "1 Dec 2026, Sanjay: 'Follow ke liye subscribe ke bola karo' -> sign-off re-voiced to Subscribe, button reads SUBSCRIBE/SUBSCRIBED, re-rendered (MBLUR=2), 27.03 s, 0 dead, -13.9 LUFS."
  },
  {
   "file": "2-lightning-ranger-7.mp4",
