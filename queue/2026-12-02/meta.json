@@ -206,6 +206,220 @@
   }
  },
  {
+  "file": "2-secret-mall-apartment-p2.mp4",
+  "cover": "2-secret-mall-apartment-p2.cover.jpg",
+  "slot": "part 2",
+  "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
+  "title_options": [
+   "He Hid an Apartment in a Mall for 4 Years (Part 2)",
+   "His Secret Mall Apartment Got Found (Part 2)",
+   "4 Years Rent-Free in a Mall Garage (Part 2)",
+   "The Free Lease Is Up: The Mall Apartment (Part 2)",
+   "Mall Security Opened His Door in 2007 (Part 2)"
+  ],
+  "title_pick_reason": "Plan title kept: same stem as the Part 1 that is already pulling views (rule 3 two-parter recognition), number + place, 50 chars. 'He ...' opener is allowed today (the rule bans it on 3 Dec); the day's 3 titles still use 3 formulas.",
+  "cover_text": "CAUGHT",
+  "cover_text_words": 1,
+  "hook": "Police put it in five words: the free lease is up.",
+  "mid_hook": "That walkie-talkie outside his door in 2007? Security. (9.3 s, 34%)",
+  "loop_line": "Four years in a mall, and his only rent was probation. (complete verdict sentence + 0.6 s; last shot returns to the cover framing: the door swinging open with the guard's flashlight)",
+  "est_seconds": 27.33,
+  "drone_shots": 0,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "render": "res 1, aa 1, shadow 2048; finish.sh short 1440x2560",
+  "voice": "Kokoro af_heart x1.2",
+  "plan_why": "Rule 3 CONFIRMED: Part 2 with a stand-alone opener beat Part 1 4x (Mothman Part 2 985 public vs Part 1 385). Mall Part 1 = 721 public views in 1.6 h (2 Dec 02:01 UTC upload) \u2014 fastest Part 1 ever (Mothman P1 160 at 3.2 h), so the audience is waiting for the payoff. Afternoon update: Part 1 reached 959 public views at 6.6 h (08:39 UTC 2 Dec), 11 likes, 4 comments incl. 'Ai slop' -> Part 2 must look hand-made and sourced.",
+  "plan_change": "Hook changed from the plan's '\"Sir, is this your apartment?\" Mall security had just found a living room inside their own parking garage.' to 'Police put it in five words: the free lease is up.' + 'Mall security had found a living room inside their own garage.': no source records what the guard actually said, so putting invented words in a real guard's mouth would be a fake quote (and the 'Ai slop' comment asks for credibility). The NPR line 'Police say the free lease is up' is real and sourced, so the dialogue/quote hook type stays. Title and cover_text unchanged.",
+  "take": "It was never about rent. It was an art project.",
+  "source_tag": "Quote card: 'Police, as reported by NPR - Oct 4, 2007'; payoff tag: 'Source: NPR, Oct 2007; Brown Daily Herald'",
+  "description": "October 2007, Providence, Rhode Island: mall security opened a utility door in their own parking garage and found Michael Townsend's furnished hideout. Misdemeanor trespassing, six months' probation, banned from the mall. Our verdict: the cheapest four years of rent in New England history. #truestory #mystery #history #mallapartment #shorts",
+  "tags": [
+   "secret mall apartment",
+   "michael townsend",
+   "providence place mall",
+   "hidden apartment",
+   "true story",
+   "rhode island",
+   "part 2"
+  ],
+  "motion_graphics": [
+   {
+    "t": 0.0,
+    "type": "frame-1 one-word kinetic cover CAUGHT (left-aligned) over the door + flashlight",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 1.4,
+    "type": "proof beat: typewriter quote card 'THE FREE LEASE IS UP.' + attribution NPR Oct 4, 2007",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 5.9,
+    "type": "VHS rewind overlay '<< YESTERDAY'",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 7.4,
+    "type": "collage B-roll: polaroid stickers of the hideout + torn note 2003 -> 2007",
+    "engine": "kit-dom (halftone-dossier technique, warm ground)"
+   },
+   {
+    "t": 13.9,
+    "type": "collage: torn charge note + CHARGED stamp",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 15.9,
+    "type": "calendar pages tearing x6 + 6 MONTHS PROBATION",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 20.2,
+    "type": "the room framed as a gallery piece + label AN ART PROJECT",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 23.9,
+    "type": "counter 0 -> 48 MONTHS, then $0 RENT + source tag",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "NPR Morning Edition (Oct 4, 2007), 'Artist Evicted From R.I. Mall Parking Garage': Michael Townsend had lived in the Providence Place Mall garage since 2003; 'Police say the free lease is up'",
+   "Brown Daily Herald (Oct 16, 2007), 'Artist's hideaway in Providence mall exposed': began Oct 2003; 750 sq ft; Townsend and other artists; misdemeanor trespassing, six months' probation, barred from the mall",
+   "Boing Boing (Oct 2, 2007): Townsend, 36, and seven other artists built the apartment in a 750 sq ft space in the parking garage about four years earlier, documenting life at the mall; surprised by mall security",
+   "99% Invisible ep. 621 'Secret Mall Apartment' (2025): the project as an art piece about the mall; discovered in 2007 after he heard a walkie-talkie; documentary 'Secret Mall Apartment' (Jeremy Workman, 2024)"
+  ],
+  "variety": {
+   "hook_type": "dialogue/quote cold open (sourced police line)",
+   "structure": "rewind: the discovery first, '<< Yesterday' flashback, then consequences and the twist",
+   "opening_shot": "inside the hidden room on the swinging door + guard with flashlight (object/door first)",
+   "palette": "warm lamp-lit amber/brown living room cut by a cold white flashlight beam",
+   "music": "new 'pluck' bed: light suspense pizzicato, drops out on 'charged'",
+   "captions": "white Inter Black on a dark rounded plate, AMBER keyword highlight, centre y 1330, slide-up animation",
+   "transitions": "VHS rewind, door-bang POV, smear pull-back, collage slap-downs, frame-in-frame gallery",
+   "length_s": 27.33,
+   "cover_layout": "one word CAUGHT, left-aligned upper-left, no circle",
+   "delivery": "af_heart x1.2, steady storyteller read with short punchy beats (slower than Short 1's x1.25)",
+   "set": "hideout + garage + atrium reused from Part 1 for continuity, new angles (door POV, over-room beam sweep, BANNED walk-out)"
+  },
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 27.33 s.",
+   "Sign-off spoken: 'Subscribe for one strange true story every night.' right before the payoff + SUBSCRIBE button (never 'Follow'); last line complete + 0.6 s ('Four years in a mall, and his only rent was probation.').",
+   "Part 2 rule 3: first 1.5 s = strongest stand-alone line (police's 'the free lease is up' + the cover of security in the doorway), then one-line 'Yesterday:' recap (with VHS rewind), then payoff; title stem + '(Part 2)'.",
+   "slot 'part 2' + variety written here and appended to variety-log.json shorts.",
+   "Hook rotation (rule 15): dialogue/quote cold open (a real sourced quote), not the '<Person> did <extreme>, and <twist>.' shape.",
+   "Cover: ONE word 'CAUGHT', left-aligned upper-left, no red circle, opens on the door + flashlight (warm living-room palette).",
+   "Original take line (script.json 'take'): 'It was never about rent. It was an art project.' + closing verdict line 'his only rent was probation'.",
+   "Answer story: the Part 1 cliffhanger (who was outside the door?) is answered: security; consequences stated.",
+   "Credibility: on-screen quote attribution 'Police, as reported by NPR - Oct 4, 2007' and source tag 'Source: NPR, Oct 2007; Brown Daily Herald' for ~3 s at the payoff (source_tag); real date/place details (2007, Providence, R.I., mall garage) in the narrator's own words.",
+   "Music drops out on 'charged' (script.json music_mute 13.93-16.06 s), then returns.",
+   "Description ending rotated: ends on a verdict line (Short 1 ends on an extra fact; yesterday's ended on questions).",
+   "long_video_id: no live long on this topic, none set (rule 11)."
+  ],
+  "self_review": [
+   {
+    "pass": 1,
+    "stage": "A script",
+    "scores": {
+     "hook": 7,
+     "pacing": 6,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "facts": 6,
+     "freshness": 8
+    },
+    "problems_found": [
+     "first draft 29.9 s (cap 28)",
+     "plan hook put an invented line in a real guard's mouth (no source records it)",
+     "Part 2 recap line too long, 'misdemeanor' + 'parking' padding"
+    ],
+    "fixed": [
+     "trimmed to 27.33 s at x1.2",
+     "hook = sourced NPR line 'the free lease is up', keeps the quote hook type",
+     "twist line shortened to 'It was never about rent. It was an art project.'"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "B QA sheet + C draft",
+    "scores": {
+     "hook": 8,
+     "frame1_cover": 6,
+     "visual": 6,
+     "smoothness": 7,
+     "pacing": 8,
+     "captions": 9,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "facts": 9,
+     "freshness": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "cover = close-up of a plain door, mostly brown, no subject",
+     "over-shoulder shot rendered from behind the back wall (wall texture filled the frame)",
+     "guard hidden behind the doorway glow plane",
+     "KSSHH burst on top of the artist's head",
+     "guard face filled the frame in the door POV",
+     "motion_check: DEAD 0-1.1 s (cover), 24.1-25.5 s (counter card), 26.1-27.2 s (loop)",
+     "draft counter would have shown an invented $ rent figure"
+    ],
+    "fixed": [
+     "cover rebuilt: artist on the couch in shock + guard with flashlight in the open doorway, CAUGHT left; 0.7 m push + startle",
+     "camera moved inside the room, 2D flashlight beam sweeps the furniture",
+     "guard moved in front of the glow plane",
+     "static burst + walkie fixed to the right side",
+     "guard stops at z -5.05",
+     "counter now 0 -> 48 MONTHS (sourced: 4 years) + sway, loop shot gets a push + door swing",
+     "no invented numbers"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "D final file",
+    "scores": {
+     "hook": 8,
+     "frame1_cover": 8,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 8,
+     "captions": 9,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "facts": 9,
+     "freshness": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "motion_check 0 DEAD s (avg 10.3)",
+     "-13.9 LUFS, peak -1.0 dBFS",
+     "27.33 s (under the 28.0 cap, 0.3 s over the 27 target)",
+     "cover readable at 180 px",
+     "door POV holds a closed light-grey door for ~0.5 s before it bangs open (minor)"
+    ],
+    "fixed": []
+   }
+  ],
+  "final_scores": {
+   "hook": 8,
+   "frame1_cover": 8,
+   "visual": 8,
+   "smoothness": 8,
+   "pacing": 8,
+   "captions": 9,
+   "voice_sound": 8,
+   "payoff_loop": 8,
+   "title_cover_hook_match": 8,
+   "facts": 9,
+   "freshness": 9,
+   "motion_graphics": 8
+  }
+ },
+ {
   "file": "3-welden-trailer.mp4",
   "cover": "3-welden-trailer.cover.jpg",
   "slot": "trailer",
