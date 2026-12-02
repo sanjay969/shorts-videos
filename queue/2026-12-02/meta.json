@@ -86,6 +86,6 @@
    "slot 'trailer' (rule 2); long_video_id to be added once the long is live (rule 11)"
   ],
   "note": "Trailer Short for long/2026-12-02 (Paula Welden). 9 PM ET slot. Daily build fills slots 1 and 2 only (max 3). Sanjay: set Related video = the long once both are live. Analysis job: add \"long_video_id\" once the long has a video_id.",
-  "long_video_id": null
+  "long_video_id": "aN0zG80NKeA"
  }
 ]

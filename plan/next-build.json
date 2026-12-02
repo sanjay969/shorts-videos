@@ -1,53 +1,58 @@
 {
-  "written_ist": "2026-12-01 14:20",
-  "run": "afternoon",
-  "for_et_date": "2026-12-01",
-  "note": "FINAL for ET 1 Dec (2:07 PM IST run). Topics unchanged from morning: data since then supports them. queue/2026-12-01/ does not exist yet: build all 3 slots. No trailer today; Paula Welden long job (3:52 AM IST Wed 2 Dec) puts its trailer in queue/2026-12-02/ slot 3.",
+  "written_ist": "2026-12-02 09:40",
+  "run": "morning",
+  "for_et_date": "2026-12-02",
+  "note": "Morning plan for ET 2 Dec (the 2:07 PM IST run may refresh it; its version is final). queue/2026-12-02/ already holds slot 3 = Paula Welden trailer (long_video_id aN0zG80NKeA set by this run). Build slots 1 and 2 only. BIGGEST CHANGE TODAY = variety: all 9 recent Shorts used the same hook sentence shape and the same cover layout, and a viewer commented 'Ai slop' on the mall Part 1 (2 Dec 02:07 UTC). Follow the variety_hint of each slot exactly.",
   "shorts": [
     {
       "file_slot": 1,
       "slot": "series",
-      "topic": "What happens if you hiccup for 68 years: Charles Osborne, a farmer from Anthon, Iowa, started hiccuping in 1922 while lifting a hog and did not stop until about 1990 (Guinness: longest attack of hiccups, ~68 years, an estimated ~430 million hiccups; early on ~40 a minute, later ~20). He still married twice and had 8 children; doctors could not cure it; the hiccups stopped on their own about a year before he died (1991). Keep it about what happens to the body (diaphragm spasm, eating/talking around it) + the one person. Answer the 'why' in the story (nerve damage from the fall is the leading explanation). Re-verify all numbers (guinnessworldrecords.com, smithsonianmag.com).",
-      "title": "What Happens If You Hiccup for 68 Years",
-      "hook": "In 1922, an Iowa farmer lifted a hog, started hiccuping, and didn't stop for 68 years.",
-      "cover_text": "68 YEARS STRAIGHT",
-      "why": "Body what-if is the channel's most reliable format: nails what-if = 1,058 public views in 4.6 h (30 Nov 6:01 PM ET), sleep what-if 1,127 (29 Nov), both one ordinary American + extreme body result + a number. Same pattern, new body part. Update 08:40 UTC 1 Dec: nails 1,177 public views at 9.6 h (flattening at ~1.1-1.2K like sleep 1,134), still top of last night."
+      "topic": "What happens if you're exposed to space vacuum: NASA technician Jim LeBlanc, 14 Dec 1966, Manned Spacecraft Center (Houston), vacuum chamber test of an Apollo-era suit; his pressure hose came loose and the suit lost pressure. He stayed conscious about 12-15 s; his last memory was feeling the saliva on his tongue start to bubble/boil. Chamber was repressurized in ~30 s (to half-atmosphere within seconds), he woke up, survived with no lasting injury (ear pain). The answer: the body survives ~15 s of consciousness and roughly a minute or so with fast rescue; blood does not boil inside you because skin and vessels hold pressure. Re-verify every number (NASA oral history / NASA JSC, Smithsonian/Air & Space, Wired).",
+      "title": "What Happens If Your Spacesuit Fails",
+      "hook": "Houston, 1966. My suit just lost its air, and I have about fourteen seconds left.",
+      "cover_text": "14 SECONDS",
+      "variety_hint": "Hook type = FIRST-PERSON POV cold open (Jim speaking, present tense) — NOT the 'X did Y, and Z' fact sentence used by the last 9 Shorts. Structure = countdown 14 -> 0 on screen, then the answer. Look = dark steel-blue chamber at night, cold white light, no green grass; cover text at the BOTTOM third, single line, no red hand-drawn circle; first-person camera (we see gloves/visor edge). Music = low pulsing drone, no upbeat sting.",
+      "why": "Body what-if is the most reliable slot: hiccups 1,021 public views at 4.6 h (1 Dec 6:02 PM ET), same pace as nails 1,058 and sleep 1,127; sleep 11 days held 66.0% avg view (23-29 Nov Analytics). New body part + a real named American + a number + a clear answer (rules 4, 9, 13)."
     },
     {
       "file_slot": 2,
-      "slot": "true story",
-      "topic": "Roy Sullivan, Shenandoah National Park ranger (Virginia), was struck by lightning 7 times between 1942 and 1977 and survived every one (Guinness record): lost a toenail, eyebrows burned off, hair set on fire twice, etc. Answer story: why him? He worked outdoors in one of the most storm-prone ridges for decades; odds of being hit once in a lifetime are about 1 in 15,000. End on a complete line about him (he survived all 7). Re-verify each strike and year (Guinness, NPS / Shenandoah, NOAA lightning odds).",
-      "title": "Lightning Hit This Ranger 7 Times",
-      "hook": "Lightning hit one park ranger in Virginia seven times, and he walked away from every single one.",
-      "cover_text": "HIT 7 TIMES",
-      "why": "New retention rule 9: Shorts with an answer hold 61-93% avg view (22-28 Nov) vs 47-54% for 'no one knows' mysteries. One real named American + a number (rules 4 + 13), the pattern behind the meteorite $500 WIN (1,158 public views). Update: Mothman Part 2 (answer: bridge collapse) 948 public views at 8.1 h vs Part 1 352 at 32 h."
+      "slot": "part 2",
+      "topic": "Secret Mall Apartment Part 2 — follow queue/2026-12-01/meta.json part2_plan exactly: Oct 2007 Providence Place security found the hidden apartment in the parking garage, Michael Townsend charged with misdemeanor trespassing, six months' probation, banned from the mall; later the documentary 'Secret Mall Apartment'. End on a complete line back to the apartment. Re-verify (Brown Daily Herald Oct 2007, NPR Oct 4 2007, 99% Invisible ep 621).",
+      "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
+      "hook": "\"Sir, is this your apartment?\" Mall security had just found a living room inside their own parking garage.",
+      "cover_text": "CAUGHT",
+      "variety_hint": "Hook type = DIALOGUE / QUOTE cold open (the guard's line on screen + voiced) — not a fact sentence. Structure = rewind: start at the knock, flash back 'Yesterday:' in one line, then consequences. Look = warm indoor living-room palette with a security flashlight beam; cover = ONE word, left-aligned, no circle; open on a door/close-up, not the standing character. Music = light suspense pluck, drop out on 'charged'.",
+      "why": "Rule 3 CONFIRMED: Part 2 with a stand-alone opener beat Part 1 4x (Mothman Part 2 985 public vs Part 1 385). Mall Part 1 = 721 public views in 1.6 h (2 Dec 02:01 UTC upload) — fastest Part 1 ever (Mothman P1 160 at 3.2 h), so the audience is waiting for the payoff."
     },
     {
       "file_slot": 3,
-      "slot": "part 1",
-      "topic": "Secret Mall Apartment, Part 1: in 2003 artist Michael Townsend and friends found an empty ~750 sq ft space inside the parking garage structure of Providence Place mall (Providence, Rhode Island), hauled in a couch, TV, PlayStation 2, china cabinet, waffle iron and built a cinder-block wall with a locked door, and used it secretly for about 4 years. Part 1 ends on the cliffhanger: one day in 2007 there was a knock on the door. Part 2 (2 Dec) = mall security caught him, he was banned and charged with trespassing, and the story became the 2024 documentary 'Secret Mall Apartment'. Say 'he and his friends' honestly; they stayed there on and off, not every night. Re-verify (Boston Globe 2025, 99% Invisible ep 621, Ocean State Media).",
-      "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
-      "hook": "For four years, a man had a secret apartment hidden inside a shopping mall, and nobody noticed.",
-      "cover_text": "SECRET MALL HOME",
-      "why": "Week test result: two-parter WINS when Part 2 stands alone (Mothman Part 2 = 697 public views in 3.1 h vs Part 1 160 at the same age; Part 1 then rose 245 -> 336). Rule 13: next Part 1 = one real named American + a number, not a creature. Part 2 has a clear answer (caught + banned), so it fits rule 9."
+      "slot": "trailer",
+      "topic": "ALREADY BUILT by the long job: queue/2026-12-02/3-welden-trailer.mp4. Do not rebuild.",
+      "title": "4 PM: She Asked How Far the Trail Went",
+      "hook": "At four PM, a girl in a red parka asked hikers how far this trail went.",
+      "cover_text": "RED PARKA. GONE.",
+      "variety_hint": "already built (low front angle, red-parka figure, calendar tag) — leave as is",
+      "why": "Trailer for the live long aN0zG80NKeA (The Bennington Triangle: What Happened to Paula Welden?). long_video_id now set so the description links the right long."
     }
   ],
   "long": {
-    "topic": "Paula Jean Welden, 18, Bennington College (Vermont) sophomore, walked out to hike the Long Trail on Sunday Dec 1, 1946 and was never found; last seen by several hikers near the trail; huge search, $5,000 reward, the case led to the creation of the Vermont State Police; part of the 'Bennington Triangle' (4 other people vanished nearby 1945-1950: Middie Rivers, James Tedford, Paul Jepson, Frieda Langer). Theories: lost in the woods, ran away, foul play. Lesser-known than the big-channel cases.",
-    "search_phrase": "what happened to paula welden",
-    "title": "What Happened to Paula Welden? The Bennington Triangle",
-    "why": "Exact 80th anniversary (Dec 1, 1946) and the long job runs Wed 2 Dec 3:52 AM IST = ET 1 Dec evening upload. Real US search phrases ('paula welden', 'bennington triangle'), not a big-channel case. Longs still get ~0 Search/Shorts traffic (Shaffer 1 view, Flight 19 4, D.B. Cooper 3 public; traffic rows to 28 Nov only channel page/subscriber), so a dated, searchable hook is the best shot. Its trailer goes in queue/2026-12-02 as slot 3 with long_video_id once the long is live. Update 08:40 UTC 1 Dec: Shaffer trailer reached 715 public views at 6.6 h (best trailer yet, Flight 19 trailer 451 at 30 h) but the Shaffer long is still at 3 views, so the trailer title style is copied (fix_rules) and the long needs a pinned comment linking it on the trailer."
+    "topic": "The USS Arizona 'unknowns': after Pearl Harbor (7 Dec 1941) the remains of Arizona crew recovered from the ship were buried as 'Unknown' at the National Memorial Cemetery of the Pacific (Punchbowl, Honolulu). In 2026 the DPAA said enough families had given DNA (threshold met, April 2026) and began disinterring the Arizona unknown graves (Oct-Nov 2026) to identify them ahead of the 85th anniversary. Story: who these men were, why they were never named (fire, the ship still holds ~900 men), how the Oklahoma unknowns project (2015-2021, ~355 identified) proved it works, and what families are waiting for. An answer-shaped long (how they get names back), not a 'no one knows' case. Re-verify every figure (dpaa.mil, militarytimes.com 24 Apr 2026, stripes.com 6 Nov 2026, nationalww2museum.org, cbsnews.com).",
+    "search_phrase": "uss arizona unknowns identified",
+    "title": "Pearl Harbor's Unknown Sailors Are Getting Their Names Back",
+    "variety_hint": "Different from Welden (investigation, clue-by-clue, manila evidence cards) and Shaffer (CCTV timeline): structure = ONE family's story first (a named sailor whose family gave DNA, if sources name one), then the science, then the ceremony; cold open = the quiet harbor at dawn with oil sheen ('the ship still leaks'), no map card, no evidence board; palette = dawn gold + navy blue; music = solemn strings, no thriller drones. Keep the tone respectful (real war dead).",
+    "why": "85th Pearl Harbor anniversary is Mon 7 Dec 2026 (next long job Fri 4 Dec IST = ET 3 Dec evening) and the disinterment is live US news, so search demand rises this week. Longs on 'no one knows' cases keep getting ~0 (Shaffer 3 views in 3 days, Flight 19 4, D.B. Cooper 3; traffic only channel page/subscriber) — test an answer-shaped, news-driven long. Backup long: Yuba County Five (California, Feb 1978), search 'yuba county five'."
   },
   "fix_rules": [
-    "HARD CAP 28.0 s for every Short, target 22-27 s. Cut words, not the sign-off.",
-    "Every Short ends with the spoken sign-off 'Subscribe for one strange true story every night' (owner 1 Dec: say Subscribe, never Follow) plus the end card (a Part 1 ends with 'Part 2 tomorrow. Subscribe so you don't miss it.' instead). The last spoken line is a COMPLETE sentence with ~0.6 s breath (owner rule 10), and every question the script asks is answered by the end (owner rule 14; Part 1 cliffhanger excepted).",
-    "Write a \"slot\" field (series / true story / part 1 / part 2 / trailer) into every meta.json entry.",
-    "Title = concrete number or $ + one real named person, under 50 chars (the Part 1 title incl. ' (Part 1)' is allowed up to 52). Cover text max 3 words (trailers too).",
-    "NEW 1 Dec (RUNBOOK rule 9): slots 1 and 2 must be stories WITH an answer the Short pays off. No 'vanished / no one knows' mystery as a daily Short; those go to longs, trailers and Part 1 cliffhangers. Evidence 22-28 Nov avg view %: answer stories 61-93% vs no-answer mysteries 47-54%.",
-    "Part 1 (slot 3 today): last 2 s = clear cliffhanger + 'Part 2 tomorrow. Subscribe so you don't miss it.' Write a \"part2_plan\" field into its meta.json (the answer Part 2 will give) so tomorrow's build continues it.",
-    "Part 2 rule CONFIRMED: first 1.5 s = strongest stand-alone fact, then a one-line 'Yesterday:' recap, then the payoff (Mothman Part 2 = 697 views in 3.1 h, 4x Part 1).",
-    "Any Short whose topic has a live long video gets \"long_video_id\": \"<id>\" in its meta.json entry.",
-    "Long job: use kit/tall-tale/tools/finish.sh as fixed 30 Nov; push the long before 8:00 PM ET (start the final render within ~60 min of run start). Trailer Short for Paula Welden goes into queue/2026-12-02/ as 3-<slug>.mp4 with slot 'trailer'.",
-    "NEW 1 Dec pm (trailer title, RUNBOOK rule 5): trailer Short title = exact clock time or place detail + the open fact, e.g. 'He Rode Up at 1:15 AM. No Camera Saw Him Leave' (715 public views in 6.6 h, best trailer) vs 'Flight 19: His Students Begged Him to Fly West' (451 in 30 h). Paula Welden trailer: use her real departure time / last-seen detail (re-verify, e.g. ~2:45 PM, Dec 1 1946, Long Trail), under 50 chars, cover max 3 words, long_video_id set once the long is live."
+    "HARD CAP 28.0 s for every Short, target 22-27 s (1 Dec Shorts ran 27.0 / 27.9 / 27.6 s: OK, but aim for ~24 s). Cut words, not the sign-off.",
+    "Every Short ends with the spoken sign-off 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if'; Part 1: 'Part 2 tomorrow. Subscribe so you don't miss it.'). Last spoken line = complete sentence + ~0.6 s breath; every question the script asks is answered (Part 1 excepted). Never say 'Follow'.",
+    "Write \"slot\" AND \"variety\" into every meta.json entry, and APPEND the same variety object to variety-log.json \"shorts\" (date, file, title, hook_type, structure, opening_shot, palette, music, captions, transitions, length_s, cover_layout, delivery). 2 Dec check: variety-log.json shorts = 0 entries and none of the 9 Shorts from 29 Nov-1 Dec has a variety field.",
+    "NEW 2 Dec (sameness, RUNBOOK rule 15): the last 9 Shorts all opened with the same sentence shape '<Person> did <extreme thing>, and <twist>.' Next 3 Shorts may NOT use it. Rotate hook types: first-person POV / dialogue-quote / question to the viewer / myth-vs-truth / sound or object close-up / 'you' second-person scene. No hook type twice in a row.",
+    "NEW 2 Dec (cover sameness): 7 of the last 7 covers = 2-line caps text at the top, centered stick figure, 5 of 7 with a red hand-drawn circle. Next builds: no red circle on the next 3 covers; move text (bottom third / left side / one word); at least one cover without the standing character (object or place close-up).",
+    "NEW 2 Dec (title sameness): slot-3 titles started with 'He ...' 3 times in 4 days. The 3 titles of one day must use 3 different formulas (What Happens If / quote or clock-time / number + noun / question). Avoid 'He ...' openers on 3 Dec.",
+    "NEW 2 Dec ('Ai slop' comment on the mall Part 1): add one ORIGINAL TAKE line per Short (why this matters / what it says about people / our verdict) — not a pure fact recital — and write it in script.json as \"take\". Vary sentence length; no two Shorts in a row share the same closing sentence rhythm.",
+    "Slots 1-2 = stories WITH an answer (RUNBOOK rule 9). 'No one knows' only for longs, trailers, Part 1.",
+    "Part 2: first 1.5 s = strongest stand-alone fact (today: the guard's line), then a one-line 'Yesterday:' recap, then payoff.",
+    "Long job: push the long before 8:00 PM ET. 2 Dec Welden long uploaded 9:02 PM ET (02:02:57 UTC), 1 minute after the 9:01 PM trailer slot — third miss in 4 longs. Start the final render within 60 min of run start; port the instanced-trees + '&shadow=1024&nobokeh=1' settings into kit before rendering; never more than 1 render restart.",
+    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check must show 0 DEAD stretches over 1.0 s before the x265 pass (Welden master had ~30)."
   ]
 }
