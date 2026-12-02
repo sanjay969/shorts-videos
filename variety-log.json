@@ -1,5 +1,22 @@
 {
- "shorts": [],
+ "shorts": [
+  {
+   "date": "2026-12-02",
+   "file": "1-spacesuit-14-seconds.mp4",
+   "title": "What Happens If Your Spacesuit Fails",
+   "hook_type": "second-person 'you' scene, shot as first-person POV (inside the helmet)",
+   "structure": "countdown 14 -> 0 on screen, then myth-vs-truth answer, then rescue",
+   "opening_shot": "POV through the visor: gloves, porthole, red alarm (no character)",
+   "palette": "dark steel-blue + cold white, red alarm accents, cyan graphics",
+   "music": "new 'pulse' bed: low pulsing drone, 64 BPM, no melody",
+   "captions": "white Inter Black, CYAN keyword highlight, lower-middle y 1180, pop-in",
+   "transitions": "cut on action, smear whip, zoom-blur drone dive, iris-to-black POV",
+   "length_s": 25.98,
+   "cover_layout": "one line '14 SECONDS' in the bottom third + digital timer top, no circle, no standing character",
+   "delivery": "af_heart x1.25, fastest and most urgent read so far (recent Shorts x1.1-1.2)",
+   "set": "1960s steel vacuum chamber + night space-centre campus (new sets)"
+  }
+ ],
  "long": [
   {
    "date": "2026-12-02",

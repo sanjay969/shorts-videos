@@ -4,7 +4,7 @@
 import { ctx, clamp, lerp, seg, eob } from './lib.js';
 import { T, lineWords } from './timing.js';
 
-export const CAP = { y: 1330, x: 500, size: 92, maxW: 800 };
+export const CAP = { y: 1330, x: 500, size: 92, maxW: 800, hi: '#FFD43B', plate: null, anim: 'pop' };
 let HI = [];
 const isHi = (txt) => /[0-9$]/.test(txt) || HI.some((h) => txt.toLowerCase().replace(/[^a-z0-9' ]/g, '').split(' ').includes(h));
 let caps = [];
@@ -20,7 +20,7 @@ function autoChunks(ws) {
 }
 
 export function buildCaptions(script) {
-  caps = []; HI = (script.hi || []).map((h) => h.toLowerCase());
+  caps = []; HI = (script.hi || []).map((h) => h.toLowerCase()); Object.assign(CAP, script.capStyle || {});
   script.lines.forEach((ln, i) => {
     const ws = lineWords(i); if (!ws.length) return;
     const textWords = ln.text.split(/\s+/).filter(Boolean);
@@ -47,12 +47,15 @@ export function captionText(text, x = CAP.x, y = CAP.y, sc = 1, hi = false) {
   ctx.save(); ctx.font = `900 ${size}px Inter`; ctx.letterSpacing = '0px';
   const fit = Math.min(1, CAP.maxW / ctx.measureText(text).width);
   ctx.translate(x, y); ctx.scale(sc * fit, sc * fit); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  if (CAP.plate) { const w = ctx.measureText(text).width + 70; ctx.fillStyle = CAP.plate; ctx.beginPath(); ctx.roundRect(-w / 2, -size * 0.72, w, size * 1.44, 22); ctx.fill(); }
   ctx.fillStyle = 'rgba(0,0,0,0.45)'; ctx.fillText(text, 3, 9);
   ctx.lineWidth = 17; ctx.strokeStyle = '#0B0B10'; ctx.strokeText(text, 0, 0);
-  ctx.fillStyle = hi ? '#FFD43B' : '#FFFFFF'; ctx.fillText(text, 0, 0);
+  ctx.fillStyle = hi ? CAP.hi : '#FFFFFF'; ctx.fillText(text, 0, 0);
   ctx.restore();
 }
 export function drawCaption(t) {
   const c = caps.find((c) => t >= c.s && t < c.e); if (!c) return;
-  const lt = t - c.s; captionText(c.text, CAP.x, CAP.y, lt < 0.1 ? lerp(0.86, 1, eob(seg(lt, 0, 0.1))) : 1, c.hi);
+  const lt = t - c.s;
+  if (CAP.anim === 'slide') { ctx.save(); const k = eob(seg(lt, 0, 0.12)); ctx.globalAlpha = clamp(lt / 0.06); captionText(c.text, CAP.x, CAP.y + (1 - k) * 40, 1, c.hi); ctx.restore(); return; }
+  captionText(c.text, CAP.x, CAP.y, lt < 0.1 ? lerp(0.86, 1, eob(seg(lt, 0, 0.1))) : 1, c.hi);
 }

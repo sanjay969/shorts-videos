@@ -1,0 +1,62 @@
+{
+ "voice": "af_heart",
+ "speed": 1.25,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.08,
+ "music": "pulse",
+ "title": "What Happens If Your Spacesuit Fails",
+ "take": "The real danger isn't exploding. It's the clock.",
+ "sources": [
+  "Guinness World Records, 'Highest equivalent altitude exposure survived': Jim LeBlanc, 14 Dec 1966, NASA Manned Spacecraft Center, Houston; an equipment failure disconnected the hose pressurizing his suit; about 120,000 ft equivalent (~0.1 psi); 87 s to repressurize to 14,000 ft; no long-term effects",
+  "Gizmodo (quoting NASA's account): conscious about 14 seconds; last conscious memory = the water on his tongue beginning to boil; repressurization began within 15 seconds",
+  "LiveScience, 'What would happen to the human body in the vacuum of space?': hose feeding pressurized air into his suit disconnected; LeBlanc felt the saliva on his tongue start to bubble; blood in the veins boils less quickly because the circulatory system has its own pressure; unconscious within ~10 s; death likely in under two minutes (NASA's Dr. Kris Lehnhardt)",
+  "University of Houston, Engines of Our Ingenuity ep. 2691: saliva boiling off his tongue; chamber rapidly repressurized; he recovered"
+ ],
+ "lines": [
+  {
+   "text": "Your spacesuit just lost its air, and you have fourteen seconds.",
+   "caps": "Your | *spacesuit | just lost | its *air, | and you | have | *14~fourteen | seconds."
+  },
+  {
+   "text": "Houston, 1966. It happened to NASA's Jim LeBlanc.",
+   "caps": "Houston, | *1966. | It | happened | to NASA's | Jim | *LeBlanc."
+  },
+  {
+   "text": "His air hose popped loose inside a vacuum chamber.",
+   "caps": "His | *air hose | popped | loose | inside a | *vacuum | chamber."
+  },
+  {
+   "text": "So what does vacuum do to your body?",
+   "caps": "So | what does | *vacuum | do to | your *body?"
+  },
+  {
+   "text": "Your blood won't boil. Your veins keep it under pressure.",
+   "caps": "Your | blood | *won't | boil. | Your | veins | keep it | under | *pressure."
+  },
+  {
+   "text": "But the spit on your tongue does. LeBlanc felt it bubble.",
+   "caps": "But the | spit | on your | *tongue | does. | LeBlanc | felt it | *bubble."
+  },
+  {
+   "text": "Then everything went black.",
+   "caps": "Then | everything | went | *black."
+  },
+  {
+   "text": "The real danger isn't exploding. It's the clock.",
+   "caps": "The real | danger | *isn't | exploding. | It's the | *clock."
+  },
+  {
+   "text": "Subscribe for tomorrow's what-if.",
+   "caps": "*Subscribe | for | tomorrow's | what-if."
+  },
+  {
+   "text": "Air started rushing back in within fifteen seconds, and LeBlanc woke up unhurt.",
+   "caps": "Air | started | rushing | back in | within | *15~fifteen | seconds, | and | LeBlanc | woke up | *unhurt."
+  }
+ ],
+ "capStyle": {
+  "y": 1180,
+  "hi": "#7FE6FF"
+ }
+}

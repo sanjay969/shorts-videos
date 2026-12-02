@@ -198,6 +198,39 @@ def music_folk():
     fade = np.ones(N); fo = int(2.0 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.4 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_pulse():
+    """cold low pulsing drone (sub + detuned saw-ish pad, heartbeat-like 64 BPM pulse, airy hiss), no melody — for tense science (script.json "music": "pulse")"""
+    t = np.arange(N) / SR; x = np.zeros(N)
+    for f, g in [(41.2, 0.55), (61.7, 0.3), (82.4, 0.22), (123.5, 0.08)]:
+        x += (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 1.003 * t * 2)) * g
+    beat = 60 / 64; pulse = np.zeros(N)
+    for k in range(int(DUR / beat) + 1):
+        for o, a in [(0, 1.0), (0.22, 0.6)]:
+            i = int((k * beat + o) * SR); d = int(0.35 * SR); n = min(d, N - i)
+            if n > 0: tb = np.arange(n) / SR; pulse[i:i + n] += np.sin(2 * np.pi * 52 * tb) * np.exp(-tb * 14) * a
+    air = hp(rng.standard_normal(N), 4000) * (0.4 + 0.6 * np.sin(2 * np.pi * t / 6) ** 2) * 0.03
+    x = lp(x, 900) * (0.6 + 0.4 * np.sin(2 * np.pi * t / 7) ** 2) + pulse * 0.6 + air
+    fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.3 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
+def music_pluck():
+    """light suspense pluck: muted staccato pizzicato in A minor, 96 BPM, soft bass on 1 (script.json "music": "pluck")"""
+    t = np.arange(N) / SR; x = np.zeros(N); beat = 60 / 96
+    def pz(f, d=0.35):
+        n = int(d * SR); tb = np.arange(n) / SR; y = sum((0.5 ** h) * np.sin(2 * np.pi * f * (h + 1) * tb) for h in range(3))
+        return y * np.exp(-tb * 11) * np.minimum(1, tb / 0.003)
+    mel = [440, 0, 523.3, 440, 0, 392, 349.2, 0, 440, 0, 523.3, 587.3, 0, 523.3, 440, 0]
+    bass = [110, 87.3, 98, 82.4]
+    for k in range(int(DUR / (beat / 2)) + 1):
+        i = int(k * beat / 2 * SR); f = mel[k % 16]
+        if f: y = pz(f) * 0.12; n = min(len(y), N - i); x[i:i + n] += y[:n] if n > 0 else 0
+        if k % 8 == 0:
+            y = pz(bass[(k // 16) % 4], 0.9) * 0.3; n = min(len(y), N - i)
+            if n > 0: x[i:i + n] += y[:n]
+    x = lp(x, 3500) + lp(rng.standard_normal(N), 200) * 0.02
+    fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -214,9 +247,11 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else None
+    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
+    for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)
+        tb = np.arange(N) / SR; g = np.clip(np.minimum((tb - a) / 0.08, (b - tb) / 0.4), 0, 1); m = m * (1 - g)
     m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9

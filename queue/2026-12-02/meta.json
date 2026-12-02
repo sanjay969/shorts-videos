@@ -1,5 +1,211 @@
 [
  {
+  "file": "1-spacesuit-14-seconds.mp4",
+  "cover": "1-spacesuit-14-seconds.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If Your Spacesuit Fails",
+  "title_options": [
+   "What Happens If Your Spacesuit Fails",
+   "What Happens If You Have 14 Seconds of Air",
+   "What Happens If Your Suit Leaks in a Vacuum",
+   "What Happens If Space Touches Your Tongue",
+   "What Happens If Your Air Hose Pops Off"
+  ],
+  "title_pick_reason": "Plan title kept: series stem + one concrete object, 36 chars, gives nothing away; option 2 repeats the cover number, option 4 spoils the tongue reveal.",
+  "cover_text": "14 SECONDS",
+  "cover_text_words": 2,
+  "hook": "Your spacesuit just lost its air, and you have fourteen seconds.",
+  "mid_hook": "So what does vacuum do to your body? (9.25 s, 36%) + countdown timer 0:14 -> 0:00 on screen",
+  "loop_line": "Air started rushing back in within fifteen seconds, and LeBlanc woke up unhurt. (complete sentence + 0.6 s; last shot returns to the cover POV framing with gloves raised and the timer reset to 0:14)",
+  "est_seconds": 25.98,
+  "drone_shots": 1,
+  "fps": 30,
+  "motion_blur": "MBLUR=2",
+  "render": "res 1, aa 1, shadow 2048; finish.sh short 1440x2560",
+  "voice": "Kokoro af_heart x1.25",
+  "plan_why": "Body what-if is the most reliable slot: hiccups 1,021 public views at 4.6 h (1 Dec 6:02 PM ET), same pace as nails 1,058 and sleep 1,127; sleep 11 days held 66.0% avg view (23-29 Nov Analytics). New body part + a real named American + a number + a clear answer (rules 4, 9, 13).",
+  "plan_change": "Hook reworded from the plan's 'Houston, 1966. My suit just lost its air, and I have about fourteen seconds left.' to 'Your spacesuit just lost its air, and you have fourteen seconds.' + 'Houston, 1966. It happened to NASA's Jim LeBlanc.': the narrator is the female af_heart voice, so a first-person 'my suit' line would put a woman's voice in a real man's mouth; the POV stays as the camera (visor, gloves) and the shock fact now lands at 0.0 s. Sources: ~14 s conscious; repressurization BEGAN within ~15 s (87 s to 14,000 ft), so the script says 'started rushing back in within fifteen seconds'. Title and cover_text unchanged.",
+  "take": "The real danger isn't exploding. It's the clock.",
+  "source_tag": "Source: Guinness World Records (120,000 ft beat); Source: NASA account; Guinness World Records (payoff)",
+  "description": "December 14, 1966, Houston: the hose feeding air into NASA engineer Jim LeBlanc's suit came loose inside a vacuum chamber, at about 120,000 feet equivalent. Guinness still lists it as the highest equivalent-altitude exposure anyone has survived. #whatif #science #truestory #space #shorts",
+  "tags": [
+   "what happens if your spacesuit fails",
+   "jim leblanc",
+   "vacuum chamber",
+   "space vacuum human body",
+   "nasa 1966",
+   "what if",
+   "science"
+  ],
+  "motion_graphics": [
+   {
+    "t": 0.0,
+    "type": "frame-1 POV: countdown timer 0:14 + one-line kinetic '14 SECONDS' + whipping hose",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.0,
+    "type": "date chips HOUSTON, TEXAS / DEC 14, 1966 over the drone dive",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9.2,
+    "type": "proof beat: altitude meter 0 -> 120,000 FEET, EQUIVALENT, ~0.1 PSI + source tag",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 10.8,
+    "type": "vessel x-ray card BLOOD BOILS? + NO stamp + pressure arrows",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 17.2,
+    "type": "collage beat: torn paper MYTH: YOU'D EXPLODE + FALSE stamp",
+    "engine": "kit-dom (halftone-dossier technique, steel-blue ground)"
+   },
+   {
+    "t": 18.9,
+    "type": "clock card ~15 SEC AWAKE / ~2 MIN WITHOUT AIR",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "Guinness World Records, 'Highest equivalent altitude exposure survived': Jim LeBlanc, 14 Dec 1966, NASA Manned Spacecraft Center, Houston; an equipment failure disconnected the hose pressurizing his suit; about 120,000 ft equivalent (~0.1 psi); 87 s to repressurize to 14,000 ft; no long-term effects",
+   "Gizmodo (quoting NASA's account): conscious about 14 seconds; last conscious memory = the water on his tongue beginning to boil; repressurization began within 15 seconds",
+   "LiveScience, 'What would happen to the human body in the vacuum of space?': hose feeding pressurized air into his suit disconnected; LeBlanc felt the saliva on his tongue start to bubble; blood in the veins boils less quickly because the circulatory system has its own pressure; unconscious within ~10 s; death likely in under two minutes (NASA's Dr. Kris Lehnhardt)",
+   "University of Houston, Engines of Our Ingenuity ep. 2691: saliva boiling off his tongue; chamber rapidly repressurized; he recovered"
+  ],
+  "variety": {
+   "hook_type": "second-person 'you' scene, shot as first-person POV (inside the helmet)",
+   "structure": "countdown 14 -> 0 on screen, then myth-vs-truth answer, then rescue",
+   "opening_shot": "POV through the visor: gloves, porthole, red alarm (no character)",
+   "palette": "dark steel-blue + cold white, red alarm accents, cyan graphics",
+   "music": "new 'pulse' bed: low pulsing drone, 64 BPM, no melody",
+   "captions": "white Inter Black, CYAN keyword highlight, lower-middle y 1180, pop-in",
+   "transitions": "cut on action, smear whip, zoom-blur drone dive, iris-to-black POV",
+   "length_s": 25.98,
+   "cover_layout": "one line '14 SECONDS' in the bottom third + digital timer top, no circle, no standing character",
+   "delivery": "af_heart x1.25, fastest and most urgent read so far (recent Shorts x1.1-1.2)",
+   "set": "1960s steel vacuum chamber + night space-centre campus (new sets)"
+  },
+  "fix_rules_applied": [
+   "HARD CAP 28.0 s: 25.98 s (target 22-27).",
+   "Sign-off spoken: 'Subscribe for tomorrow's what-if.' right before the payoff + SUBSCRIBE button (never 'Follow'); last line complete + 0.6 s outro ('...and LeBlanc woke up unhurt.').",
+   "slot + variety written here and appended to variety-log.json shorts.",
+   "Hook rotation (rule 15): second-person 'you' scene + first-person POV camera, NOT the '<Person> did <extreme>, and <twist>.' shape.",
+   "Cover: no red circle, text one line in the BOTTOM third, no standing character (POV gloves + porthole).",
+   "Titles of the day use 3 formulas: What Happens If... (this) / number+noun with (Part 2) / clock time (trailer).",
+   "Original take line in script.json 'take': 'The real danger isn't exploding. It's the clock.' (myth-vs-truth card + clock card).",
+   "Answer story (rule 9): the what-if is answered (blood doesn't boil, spit does, ~15 s awake, ~2 min without air, he survived).",
+   "Source tags on screen: 'Source: Guinness World Records' on the 120,000 ft number, 'Source: NASA account; Guinness World Records' at the payoff (source_tag).",
+   "Description ending rotated: ends on an extra fact (not a question).",
+   "Every question answered (rule 14): 'So what does vacuum do to your body?' -> lines 4-7; 'fourteen seconds' -> he woke up unhurt.",
+   "Long-job rules (8 PM long push, card motion) not applicable to Shorts; finish.sh short used; motion_check 0 DEAD s on the final file."
+  ],
+  "self_review": [
+   {
+    "pass": 1,
+    "stage": "A script",
+    "scores": {
+     "hook": 6,
+     "pacing": 6,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 8,
+     "facts": 7,
+     "freshness": 8
+    },
+    "problems_found": [
+     "draft ran 29.1 s (cap 28)",
+     "shock fact came after 'Houston, 1966.' (1.2 s)",
+     "plan's first-person 'my suit' line in a female narrator voice for a real man",
+     "'within fifteen seconds' overstated (repressurization BEGAN within ~15 s)"
+    ],
+    "fixed": [
+     "cut to 25.98 s at x1.25",
+     "line 1 now opens 'Your spacesuit just lost its air' at 0.0 s",
+     "second-person narration, first-person POV camera",
+     "'Air started rushing back in within fifteen seconds'"
+    ]
+   },
+   {
+    "pass": 2,
+    "stage": "B QA sheet + C draft",
+    "scores": {
+     "hook": 9,
+     "frame1_cover": 7,
+     "visual": 7,
+     "smoothness": 8,
+     "pacing": 8,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 8,
+     "freshness": 9,
+     "motion_graphics": 8
+    },
+    "problems_found": [
+     "name chips sat on the helmet",
+     "face ECU filled the frame (C08, C15)",
+     "NO stamp covered the BLOOD BOILS? title",
+     "clock card labels overlapped",
+     "source tag under the caption",
+     "cover had no clear 'something broke' cue; porthole a flat blue disc",
+     "porthole with two silhouettes read as a sad face"
+    ],
+    "fixed": [
+     "chips moved below the figure (y 960/1060)",
+     "cameras pulled back to ~1.9-2.7 m",
+     "stamp moved beside the body",
+     "labels re-spaced",
+     "source tag moved to y 1300",
+     "2D air hose whipping across the visor on the cover",
+     "porthole now shows one engineer at a console"
+    ]
+   },
+   {
+    "pass": 3,
+    "stage": "D final file",
+    "scores": {
+     "hook": 9,
+     "frame1_cover": 8,
+     "visual": 8,
+     "smoothness": 8,
+     "pacing": 9,
+     "captions": 8,
+     "voice_sound": 8,
+     "payoff_loop": 8,
+     "title_cover_hook_match": 9,
+     "facts": 8,
+     "freshness": 9,
+     "motion_graphics": 9
+    },
+    "problems_found": [
+     "motion_check 0 DEAD s (avg 11.7)",
+     "-14.4 LUFS, peak -0.9 dBFS",
+     "25.98 s, 1440x2560 30 fps, 24 MB",
+     "cover readable at 180 px wide",
+     "MBLUR blends two captions for 1 frame at some caption changes (minor)"
+    ],
+    "fixed": []
+   }
+  ],
+  "final_scores": {
+   "hook": 9,
+   "frame1_cover": 8,
+   "visual": 8,
+   "smoothness": 8,
+   "pacing": 9,
+   "captions": 8,
+   "voice_sound": 8,
+   "payoff_loop": 8,
+   "title_cover_hook_match": 9,
+   "facts": 8,
+   "freshness": 9,
+   "motion_graphics": 9
+  }
+ },
+ {
   "file": "3-welden-trailer.mp4",
   "cover": "3-welden-trailer.cover.jpg",
   "slot": "trailer",
