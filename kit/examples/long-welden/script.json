@@ -1,0 +1,455 @@
+{
+ "title": "The Bennington Triangle: What Happened to Paula Welden?",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 1.6,
+ "gap": 0.32,
+ "music": "folk",
+ "hi": [
+  "red",
+  "parka",
+  "never",
+  "snow",
+  "canada",
+  "check",
+  "police",
+  "nothing",
+  "confetti",
+  "triangle",
+  "mountain",
+  "buried",
+  "curse",
+  "trail"
+ ],
+ "chapters": [
+  {
+   "n": 0,
+   "title": "Cold Open",
+   "line": 0
+  },
+  {
+   "n": 1,
+   "title": "Clue 1: The Girl in the Red Parka",
+   "line": 14
+  },
+  {
+   "n": 2,
+   "title": "Clue 2: The Ride",
+   "line": 25
+  },
+  {
+   "n": 3,
+   "title": "Clue 3: How Far Does It Go?",
+   "line": 38
+  },
+  {
+   "n": 4,
+   "title": "Clue 4: A Search Without Police",
+   "line": 53
+  },
+  {
+   "n": 5,
+   "title": "Clue 5: The Man on Harbour Road",
+   "line": 69
+  },
+  {
+   "n": 6,
+   "title": "Clue 6: The Triangle",
+   "line": 85
+  },
+  {
+   "n": 7,
+   "title": "What Really Happened to Paula Welden?",
+   "line": 98
+  }
+ ],
+ "lines": [
+  {
+   "text": "A young woman in a bright red parka asked a stranger how far this trail went."
+  },
+  {
+   "text": "Then she walked on, into the Vermont woods, and nobody ever saw her again."
+  },
+  {
+   "text": "Picture yourself standing right here."
+  },
+  {
+   "text": "It's a Sunday, the first of December, nineteen forty-six, about four in the afternoon.",
+   "caps": "It's a Sunday,~its | December 1, 1946,~the | about 4 PM.~about"
+  },
+  {
+   "text": "The sun is already sliding behind Glastenbury Mountain, and the air is turning sharp."
+  },
+  {
+   "text": "She's eighteen, in jeans and sneakers. No pack, no money, no flashlight.",
+   "caps": "She's 18,~shes | in jeans and sneakers.~in | No pack, no money,~no | no flashlight.~no"
+  },
+  {
+   "text": "You might even warn her she isn't dressed for this."
+  },
+  {
+   "text": "Someone did."
+  },
+  {
+   "text": "A few hours later, snow starts to fall on the mountain."
+  },
+  {
+   "text": "By morning, about three inches cover every footprint she left.",
+   "caps": "By morning,~by | about 3 inches~about | cover every footprint~cover | she left.~she"
+  },
+  {
+   "text": "Her name was Paula Jean Welden, and eighty years later, she has still never been found.",
+   "caps": "Her name was~her | Paula Jean Welden,~paula | and 80 years later,~and | she has still~she | never been found.~never"
+  },
+  {
+   "text": "Her case gave Vermont its first state police, and it gave this corner of the state a nickname: the Bennington Triangle."
+  },
+  {
+   "text": "So what happened to Paula Welden?"
+  },
+  {
+   "text": "Let's follow the clues in order, from her dorm room to the last person who saw her, and then test every theory against the evidence."
+  },
+  {
+   "text": "Paula grew up in Stamford, Connecticut, the oldest of four sisters."
+  },
+  {
+   "text": "Her father, Archibald, designed kitchenware and cocktail shakers for a big copper and brass company."
+  },
+  {
+   "text": "In the fall of nineteen forty-six, she was a sophomore at Bennington College, a small arts school in southern Vermont.",
+   "caps": "In the fall of 1946,~in | she was a sophomore~she | at Bennington College,~at | a small arts school~a | in southern Vermont.~in"
+  },
+  {
+   "text": "She'd started out in art, but lately she was drawn to botany, the plants and trees in the hills around campus."
+  },
+  {
+   "text": "About two weeks earlier, a class trip had taken her into those same hills.",
+   "caps": "About 2 weeks earlier,~about | a class trip~a | had taken her~had | into those same hills.~into"
+  },
+  {
+   "text": "She worked shifts in the college dining hall."
+  },
+  {
+   "text": "And that Sunday, after lunch, she went back to her room in Dewey House and said she was going for a hike, on the Long Trail."
+  },
+  {
+   "text": "The Long Trail runs the whole length of Vermont, about two hundred seventy miles, all the way to Canada.",
+   "caps": "The Long Trail~the | runs the whole length~runs | of Vermont,~of | about 270 miles,~about | all the way to Canada.~all"
+  },
+  {
+   "text": "She didn't plan to walk it. She planned to be back by evening."
+  },
+  {
+   "text": "She even left a check from her parents sitting uncashed in her room."
+  },
+  {
+   "text": "Remember that check. It matters later."
+  },
+  {
+   "text": "Around a quarter to three, Paula walked out through the campus gate.",
+   "caps": "Around 2:45 PM,~around | Paula walked out~paula | through the campus gate.~through"
+  },
+  {
+   "text": "Sources differ by a few minutes, but by about three, she was standing by the road with her thumb out.",
+   "caps": "Sources differ~sources | by a few minutes,~by | but by about 3 PM,~but | she was standing by the road~she | with her thumb out.~with"
+  },
+  {
+   "text": "In nineteen forty-six, hitchhiking was ordinary, especially for college students.",
+   "caps": "In 1946,~in | hitchhiking was ordinary,~hitchhiking | especially~especially | for college students.~for"
+  },
+  {
+   "text": "A local building contractor named Louis Knapp pulled over in his truck."
+  },
+  {
+   "text": "She climbed in, and he drove her east on Route Nine, toward the mountains.",
+   "caps": "She climbed in,~she | and he drove her east~and | on Route 9,~on | toward the mountains.~toward"
+  },
+  {
+   "text": "He let her out near his own home, still a couple of miles short of the trailhead."
+  },
+  {
+   "text": "She said thanks, and started walking."
+  },
+  {
+   "text": "And here is the first strange detail."
+  },
+  {
+   "text": "A few minutes later, Knapp's daughter stepped outside."
+  },
+  {
+   "text": "That stretch of road is flat. You can see about half a mile in each direction."
+  },
+  {
+   "text": "She didn't see the hitchhiker anywhere."
+  },
+  {
+   "text": "So either Paula caught a second ride almost instantly, or she left the road and cut through the trees."
+  },
+  {
+   "text": "Either way, she did reach the trail, because people saw her there."
+  },
+  {
+   "text": "Near the start of the trail, a man named Ernest Whitman, who owned a cabin close by, saw her coming up the path."
+  },
+  {
+   "text": "She asked him how far the trail went."
+  },
+  {
+   "text": "About four miles, to a fork near the summit, he told her.",
+   "caps": "About 4 miles,~about | to a fork~to | near the summit,~near | he told her.~he"
+  },
+  {
+   "text": "He also warned her she was dressed too lightly for the mountain."
+  },
+  {
+   "text": "Around four o'clock, a group of hikers coming down passed her going up.",
+   "caps": "Around 4 PM,~around | a group of hikers~a | coming down~coming | passed her going up.~passed"
+  },
+  {
+   "text": "She asked them the same thing. How far does it go?"
+  },
+  {
+   "text": "All the way to Canada, one of them said."
+  },
+  {
+   "text": "One of those hikers worked at the local newspaper, and later recognized her photo."
+  },
+  {
+   "text": "That is the last confirmed sighting of Paula Welden."
+  },
+  {
+   "text": "And here's what bothers me about that moment."
+  },
+  {
+   "text": "Twice, she asked how far the trail went, and both times the answer meant: farther than you can walk before dark."
+  },
+  {
+   "text": "Sunset was around five. She kept climbing anyway.",
+   "caps": "Sunset was around 5 PM.~sunset | She kept climbing anyway.~she"
+  },
+  {
+   "text": "That doesn't sound like someone running away. It sounds like someone who planned to turn around soon, and never got the chance."
+  },
+  {
+   "text": "That night, her roommate assumed she was studying late."
+  },
+  {
+   "text": "Nobody raised the alarm until the next morning."
+  },
+  {
+   "text": "By Monday, the college knew she was gone, and her parents got the call every parent dreads."
+  },
+  {
+   "text": "And here's something hard to believe today: Vermont had no state police."
+  },
+  {
+   "text": "The case fell to a county sheriff and a few local officials, men who had never run a search like this."
+  },
+  {
+   "text": "Bennington College shut down for days."
+  },
+  {
+   "text": "Hundreds of students, teachers, firefighters and National Guard troops climbed the mountain."
+  },
+  {
+   "text": "Teams walked the trail scattering confetti, to mark the ground they had already covered."
+  },
+  {
+   "text": "They checked the trail shelters. Each one still had food inside, and no sign she had ever been there."
+  },
+  {
+   "text": "Searchers even dug through an old gravel pit, moving about five hundred tons of gravel.",
+   "caps": "Searchers even dug~searchers | through an old gravel pit,~through | moving about 500 tons~moving | of gravel.~of"
+  },
+  {
+   "text": "Investigators came in from Connecticut, New York and Massachusetts."
+  },
+  {
+   "text": "A reward of five thousand dollars was offered, a fortune in nineteen forty-six.",
+   "caps": "A reward of $5,000~a | was offered,~was | a fortune in 1946.~a"
+  },
+  {
+   "text": "And a Stamford newspaper hired a famous private detective, Raymond Schindler."
+  },
+  {
+   "text": "He found something the search had missed."
+  },
+  {
+   "text": "Just past the spot where Paula's ride ended, a second trail led into the woods, and the winter snow kept anyone from searching it properly."
+  },
+  {
+   "text": "Schindler's conclusion was blunt. He believed she was dead, and that someone else was involved."
+  },
+  {
+   "text": "But he had no body, and no proof."
+  },
+  {
+   "text": "If you like real cases told this way, evidence first and legend second, subscribe. It truly helps this little channel."
+  },
+  {
+   "text": "The last stretch Paula walked before the woods is a dirt road, known today as Harbour Road."
+  },
+  {
+   "text": "A lumberjack named Fred Gaudette lived along it."
+  },
+  {
+   "text": "That afternoon, he was arguing with his girlfriend when Paula walked past."
+  },
+  {
+   "text": "Accounts split on what he did next. Some say he went back to his shack. Others say he drove up the trail."
+  },
+  {
+   "text": "He changed his story to police more than once."
+  },
+  {
+   "text": "Later, he reportedly told at least two people he knew within a hundred feet where she was buried.",
+   "caps": "Later, he reportedly told~later | at least 2 people~at | he knew within 100 feet~he | where she was buried.~where"
+  },
+  {
+   "text": "Then he said it was just idle talk."
+  },
+  {
+   "text": "Police looked at him in nineteen forty-six, and again when the case was reopened in nineteen fifty-two.",
+   "caps": "Police looked at him~police | in 1946,~in | and again~and | when the case was reopened~when | in 1952.~in"
+  },
+  {
+   "text": "They found nothing, and he was never charged."
+  },
+  {
+   "text": "Meanwhile, the sightings poured in."
+  },
+  {
+   "text": "A waitress in Fall River, Massachusetts, said a girl like Paula came in with an angry young man and asked how far she was from Bennington."
+  },
+  {
+   "text": "Police searched Fall River house to house. Nothing."
+  },
+  {
+   "text": "Other people reported her as far away as South Carolina."
+  },
+  {
+   "text": "In nineteen fifty, a messenger in New York City said a woman signed for a package as Paula Welden.",
+   "caps": "In 1950,~in | a messenger~a | in New York City~in | said a woman signed~said | for a package~for | as Paula Welden.~as"
+  },
+  {
+   "text": "None of it led anywhere. Her father said about two hundred tips had come to nothing.",
+   "caps": "None of it led anywhere.~none | Her father said~her | about 200 tips~about | had come to nothing.~had"
+  },
+  {
+   "text": "Asked if he still hoped she was alive, he answered with one word: no."
+  },
+  {
+   "text": "And Paula wasn't the only one."
+  },
+  {
+   "text": "A year before her, in November nineteen forty-five, a seventy-four-year-old hunting guide named Middie Rivers vanished in the same mountains.",
+   "caps": "A year before her,~a | in November 1945,~in | a 74-year-old hunting guide~a | named Middie Rivers~named | vanished~vanished | in the same mountains.~in"
+  },
+  {
+   "text": "About three hundred people searched. Then the snow came, and they found nothing.",
+   "caps": "About 300 people searched.~about | Then the snow came,~then | and they found nothing.~and"
+  },
+  {
+   "text": "In December nineteen forty-nine, a man named James Tedford disappeared on his way home to Bennington.",
+   "caps": "In December 1949,~in | a man named James Tedford~a | disappeared~disappeared | on his way home~on | to Bennington.~to"
+  },
+  {
+   "text": "In nineteen fifty, a young boy named Paul Jepson and a woman named Frieda Langer vanished, weeks apart.",
+   "caps": "In 1950,~in | a young boy~a | named Paul Jepson~named | and a woman~and | named Frieda Langer~named | vanished, weeks apart.~vanished"
+  },
+  {
+   "text": "Frieda's body was found seven months later. The others were never found.",
+   "caps": "Frieda's body was found~friedas | 7 months later.~seven | The others~the | were never found.~were"
+  },
+  {
+   "text": "Decades later, Vermont writer Joseph Citro gave the area its name: the Bennington Triangle."
+  },
+  {
+   "text": "Ghost stories rushed in to fill the gaps."
+  },
+  {
+   "text": "Paula's story even reached literature. Shirley Jackson, who lived in North Bennington, may have drawn on it for her novel Hangsaman."
+  },
+  {
+   "text": "But here's the part most retellings skip. Five people in five years sounds like a curse, until you look at the map."
+  },
+  {
+   "text": "Glastenbury is one of the emptiest places in New England, miles of steep, thick forest where almost nobody lives."
+  },
+  {
+   "text": "In the nineteen forties, there were no hiker radios, no helicopters with heat cameras, and no statewide police to run a search.",
+   "caps": "In the 1940s,~in | there were no hiker radios,~there | no helicopters~no | with heat cameras,~with | and no statewide police~and | to run a search.~to"
+  },
+  {
+   "text": "Someone who fell into a ravine out there could stay hidden for a very long time. Frieda Langer's seven months are proof.",
+   "caps": "Someone who fell~someone | into a ravine out there~into | could stay hidden~could | for a very long time.~for | Frieda Langer's 7 months~frieda | are proof.~are"
+  },
+  {
+   "text": "So, let's weigh the theories."
+  },
+  {
+   "text": "Theory one: she ran away to start a new life."
+  },
+  {
+   "text": "It's the weakest. She took no bag, no extra clothes, almost no money, and she left that check from her parents behind."
+  },
+  {
+   "text": "People who plan to vanish usually take the money."
+  },
+  {
+   "text": "Theory two: foul play. The argument on Harbour Road, the shifting story, Schindler's hunch."
+  },
+  {
+   "text": "It's possible. But eighty years on, there is still no body, no confession, and no evidence anyone could take to court.",
+   "caps": "It's possible.~its | But 80 years on,~but | there is still no body,~there | no confession,~no | and no evidence~and | anyone could take to court.~anyone"
+  },
+  {
+   "text": "Theory three: she got lost, and died on the mountain."
+  },
+  {
+   "text": "It's the plainest answer, and it's what investigators believed first."
+  },
+  {
+   "text": "She was dressed too lightly, the light was going, the temperature was dropping, and snow fell that same night."
+  },
+  {
+   "text": "One wrong turn onto a side trail, maybe the very one Schindler worried about, and by morning the snow would have hidden everything."
+  },
+  {
+   "text": "If I had to choose, the evidence points to the mountain. Not a monster, and not a curse."
+  },
+  {
+   "text": "But it doesn't close the case. Hundreds of people searched that ground, and found nothing at all."
+  },
+  {
+   "text": "And here's a modern twist. In two thousand eight, a hiker got lost overnight on the Long Trail, in this same stretch of forest.",
+   "caps": "And here's a modern twist.~and | In 2008,~in | a hiker got lost overnight~a | on the Long Trail,~on | in this same stretch of forest.~in"
+  },
+  {
+   "text": "His fiancee called the Vermont State Police, and they found him the next day."
+  },
+  {
+   "text": "That police force exists because of Paula."
+  },
+  {
+   "text": "In July nineteen forty-seven, pushed hard by her father, Vermont created its first state police.",
+   "caps": "In July 1947,~in | pushed hard by her father,~pushed | Vermont created~vermont | its first state police.~its"
+  },
+  {
+   "text": "Paula was declared legally dead in nineteen fifty-six. Her case is still open.",
+   "caps": "Paula was declared~paula | legally dead in 1956.~legally | Her case is still open.~her"
+  },
+  {
+   "text": "Somewhere on Glastenbury Mountain, there may still be an answer, under eighty years of leaves and snow.",
+   "caps": "Somewhere~somewhere | on Glastenbury Mountain,~on | there may still be an answer,~there | under 80 years~under | of leaves and snow.~of"
+  },
+  {
+   "text": "So what happened to Paula Welden? Most likely, the mountain kept her. We just don't know where."
+  },
+  {
+   "text": "If you know anything, the Vermont State Police still take tips. And for the next American mystery, subscribe. There's a new one every few days."
+  }
+ ]
+}

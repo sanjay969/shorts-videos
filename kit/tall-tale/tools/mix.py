@@ -173,6 +173,31 @@ def music_tension():
     x = lp(x, 2200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_folk():
+    """Appalachian-style folk elegy: fingerpicked D-minor guitar-ish plucks (Travis pattern), soft cello drone, wind, 72 BPM"""
+    t = np.arange(N) / SR; x = np.zeros(N); beat = 60 / 72
+    prog = [[146.8, 174.6, 220.0], [116.5, 146.8, 174.6], [130.8, 164.8, 196.0], [110.0, 138.6, 164.8]]   # Dm Bb C A
+    def pluck(f, d=1.6):
+        n = int(d * SR); tt_ = np.arange(n) / SR; y = sum((0.6 ** h) * np.sin(2 * np.pi * f * (h + 1) * tt_) for h in range(4))
+        return y * np.exp(-tt_ * 3.2) * np.minimum(1, tt_ / 0.004)
+    pat = [0, 2, 1, 2, 0, 2, 1, 2]
+    for k in range(int(DUR / (beat / 2)) + 1):
+        ch = prog[(k // 16) % 4]; i = int(k * beat / 2 * SR); f = ch[pat[k % 8]] * (2 if pat[k % 8] else 1)
+        g = 0.16 if k % 8 == 0 else 0.1; y = pluck(f) * g
+        if k % 8 == 0: y = y + pluck(ch[0] / 2, 1.6) * 0.2
+        n = min(len(y), N - i)
+        if n > 0: x[i:i + n] += y[:n]
+    cello = np.zeros(N)
+    for b in range(int(DUR / (beat * 8)) + 1):
+        ch = prog[b % 4]; st = int(b * beat * 8 * SR); n = int(beat * 8 * SR); n2 = max(0, min(n, N - st))
+        if n2 <= 0: break
+        tb = np.arange(n) / SR; e = np.minimum(1, tb / 1.5) * np.minimum(1, (beat * 8 - tb) / 1.5)
+        cello[st:st + n2] += (np.sin(2 * np.pi * ch[0] / 2 * tb * (1 + 0.002 * np.sin(tb * 5))) * e * 0.22)[:n2]
+    wind = bp(rng.standard_normal(N), 300, 1200) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 11) ** 2) * 0.05
+    x = lp(x, 3000) + lp(cello, 900) + wind
+    fade = np.ones(N); fo = int(2.0 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.4 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -189,7 +214,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else None
+    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)

@@ -1,0 +1,329 @@
+{
+ "file": "paula-welden-bennington-triangle.mp4",
+ "thumbnail": "thumbnail.jpg",
+ "title": "The Bennington Triangle: What Happened to Paula Welden?",
+ "title_options": [
+  "What Happened to Paula Welden? The Bennington Triangle",
+  "The Bennington Triangle: What Happened to Paula Welden?",
+  "Paula Welden: The Vermont Hiker Nobody Found",
+  "The Truth About Paula Welden and the Bennington Triangle",
+  "Why Did Paula Welden Vanish on Vermont's Long Trail?",
+  "What Really Happened to Paula Welden in 1946?",
+  "She Asked How Far the Trail Went: Paula Welden",
+  "The Bennington Triangle: 5 People, 5 Years, No Trace"
+ ],
+ "title_choice_why": "Option 1 (the plan's idea) is the exact 'What Happened to X? <detail>' pattern of the previous long (Shaffer), which the run rules forbid. Option 2 keeps both real search phrases ('bennington triangle' first, 'what happened to paula welden' right after), 55 chars, question form, no answer given away, and the video pays it off (chapter 'What Really Happened to Paula Welden?' gives a reasoned answer).",
+ "search_phrase": "what happened to paula welden",
+ "thumbnail_text": "LAST SEEN 4 PM",
+ "thumbnail_variants": {
+  "thumb-a.jpg": "CHOSEN: snowy night trail, small red-parka figure right in a red ring, 'LAST SEEN 4 PM' left (adds the time detail the title doesn't say; readable at 320x180; blue-white + red, different from the last 2 dark CCTV/ocean thumbnails)",
+  "thumb-b.jpg": "golden-hour close on Paula, '80 YEARS NO TRACE' (weaker contrast at 320x180)",
+  "thumb-c.jpg": "Vermont map with red triangle, 'THE TRIANGLE' + '?' (no human focal point)"
+ },
+ "description": "What happened to Paula Welden? On Sunday, December 1, 1946, the 18-year-old Bennington College sophomore walked onto Vermont's Long Trail in a red parka, asked two different people how far the trail went, and was never seen again.\nShe had no pack, no money and no flashlight. That night it snowed. Her case created the Vermont State Police and gave this corner of the Green Mountains a name: the Bennington Triangle.\nWe follow the clues in order, from her dorm room to the last confirmed sighting, then weigh every theory against the evidence.\n\nCHAPTERS\n0:00 She Asked How Far the Trail Went\n0:57 Clue 1: The Girl in the Red Parka\n1:49 Clue 2: The Ride\n2:39 Clue 3: How Far Does It Go?\n3:35 Clue 4: A Search Without Police\n4:53 Clue 5: The Man on Harbour Road\n6:02 Clue 6: The Bennington Triangle\n7:18 What Really Happened to Paula Welden?\n\nSOURCES\n- Vermont State Police, Unsolved Missing Persons: Paula Jean Welden (vsp.vermont.gov)\n- Wikipedia, \"Disappearance of Paula Jean Welden\" (citing the Bennington Banner, 1946, and the Montpelier Evening Argus, July 1, 1947)\n- The Charley Project, \"Paula Jean Welden\"\n- Mental Floss, \"The Bennington Triangle: The Disappearance of Paula Welden\" (Jake Rossen, 2023)\n- New England Historical Society, \"Paula Jean Welden and the Birth of the Vermont State Police\"\n- Seven Days (Vermont), \"Missing\" (Corin Hirsch)\nSources disagree on some details (her exact departure time, which hiker said what). Theories are presented as theories. No one was ever charged in this case.\nIf you have information, contact the Vermont State Police.\n\nAll visuals are original cartoon illustrations made in code; people are generic characters, not likenesses, and maps, documents and places are illustrative reconstructions, not real footage or records. Narration uses an AI voice.\n\n#PaulaWelden #BenningtonTriangle #UnsolvedMysteries #Vermont #ColdCase",
+ "tags": [
+  "what happened to paula welden",
+  "paula welden",
+  "paula jean welden",
+  "bennington triangle",
+  "bennington triangle documentary",
+  "long trail vermont mystery",
+  "glastenbury mountain",
+  "vermont unsolved mystery",
+  "bennington college 1946",
+  "missing hiker",
+  "unsolved mysteries",
+  "cold case documentary"
+ ],
+ "hook": "A young woman in a bright red parka asked a stranger how far this trail went. Then she walked on, into the Vermont woods, and nobody ever saw her again. Picture yourself standing right here. It's a Sunday, the first of December, nineteen forty-six, about four in the afternoon. The sun is already sliding behind Glastenbury Mountain, and the air is turning sharp. She's eighteen, in jeans and sneakers. No pack, no money, no flashlight. You might even warn her she isn't dressed for this. Someone did.",
+ "hook_check": {
+  "first_line_at_s": 0.1,
+  "first_line": "A young woman in a bright red parka asked a stranger how far this trail went.",
+  "big_question_on_screen_at_s": 0.3,
+  "big_question_spoken_at_s": 48.1,
+  "answer_promise_at_s": 50.0,
+  "subscribe_first_at_s": 286.3,
+  "drone_shot_in_first_30s": "~4.7 s drone rise over the trail; ~16 s ridge drone",
+  "visual_change_max_s": 4.0,
+  "verdict": "PASS with note: frame 0 = the red-parka figure on the trail + on-screen 'WHAT HAPPENED TO PAULA WELDEN?'; 'nobody ever saw her again' lands at ~4.7 s; first 30 s show the trail at 4 PM, the warning, the snow; the spoken question comes at 48 s and the promise at 50 s (later than ideal; the on-screen question carries it). No greeting/logo, no subscribe ask before 4:46."
+ },
+ "duration_s": 543.23,
+ "voice": "Kokoro af_heart x1.05",
+ "topic": "Paula Jean Welden, 18, Bennington College sophomore, vanished on Vermont's Long Trail near Glastenbury Mountain, Dec 1, 1946; led to the Vermont State Police (July 1947); 'Bennington Triangle' (Rivers 1945, Tedford 1949, Jepson + Langer 1950).",
+ "plan_why": "Exact 80th anniversary (Dec 1, 1946) and the long job runs Wed 2 Dec 3:52 AM IST = ET 1 Dec evening upload. Real US search phrases ('paula welden', 'bennington triangle'), not a big-channel case. Longs still get ~0 Search/Shorts traffic (Shaffer 1 view, Flight 19 4, D.B. Cooper 3 public; traffic rows to 28 Nov only channel page/subscriber), so a dated, searchable hook is the best shot. Its trailer goes in queue/2026-12-02 as slot 3 with long_video_id once the long is live. Update 08:40 UTC 1 Dec: Shaffer trailer reached 715 public views at 6.6 h (best trailer yet, Flight 19 trailer 451 at 30 h) but the Shaffer long is still at 3 views, so the trailer title style is copied (fix_rules) and the long needs a pinned comment linking it on the trailer.",
+ "fix_rules_applied": [
+  "plan/next-build.json 'long': topic + search phrase used; title idea kept as option 1 but final title reordered (rule: no repeat of the previous long's title pattern)",
+  "fix_rules: trailer title = exact clock time + open fact ('4 PM: She Asked How Far the Trail Went'), cover text 3 words, slot 'trailer', queued as queue/2026-12-02/3-welden-trailer.mp4",
+  "RUNBOOK AUTO-FIX 1: never 'Follow' \u2014 long says 'subscribe' mid (4:46) and end; trailer ends 'Subscribe for one strange true story every night' + SUBSCRIBE end card",
+  "RUNBOOK AUTO-FIX 10/14: trailer last line complete + 0.6 s breath; every question answered (long: 'Most likely, the mountain kept her'; trailer: 'the best answer is still the mountain')",
+  "RUNBOOK AUTO-FIX 7: trailer 22.1 s",
+  "RUNBOOK AUTO-FIX 12: finish.sh long (fixed 30 Nov) used; frame count checked",
+  "RUNBOOK AUTO-FIX 8: final render started ~60 min after run start (lesson 19) \u2014 but the push still landed ~8:15-8:20 PM ET, see fixes-log",
+  "RUNBOOK AUTO-FIX 11: trailer meta has long_video_id null, to be filled by the analysis job once the long is live",
+  "ONE VOICE: Kokoro af_heart (long x1.05, trailer x1.1)",
+  "SMOOTHNESS: 30 fps, eased+linear camera blend with constant drift on every shot, master x264 CRF 14, HEVC 2-pass final",
+  "Hard rules: no AI images, generic toons (no likeness), bloom 0.12/threshold 1.08/aperture <= 0.0002, respectful (Gaudette: 'never charged'; theories labelled)",
+  "MOTION GRAPHICS: clue tags, typewriter lower-thirds, Vermont map sequences, evidence boards, typeset clippings, theory index cards (kit-DOM)"
+ ],
+ "variety": {
+  "cold_open": "one-line shocking fact, then a 'you' scenario ('Picture yourself standing right here... You might even warn her. Someone did.')",
+  "structure": "investigation-style, clue by clue (6 clues), then a theory-by-theory verdict with an explicit pick",
+  "chapters": "8 chapters; manila evidence tags swinging in on a string, red CLUE n stamp, typewriter title",
+  "palette_grade": "warm amber golden hour -> blue dusk -> snowy night (time-of-day arc across the film), amber film wash + soft vignette",
+  "sets": "Vermont mountain forest + Long Trail (blazes, stone wall, log shelter, cabin), Route 9 country road + farmhouse + 1940s pickup, white clapboard college campus, gravel pit, 1946 sheriff's office, dorm room, Fall River diner, purple mountain-ridge drone shots",
+  "music": "new fingerpicked D-minor folk elegy (Dm-Bb-C-A, 72 BPM) + cello drone + wind (mix.py 'folk')",
+  "lower_thirds_maps_dates": "cream typewriter name tags with amber rule; hand-inked cream Vermont map (dashed Long Trail, Route 9, red triangle); 1946 desk-calendar date cards",
+  "captions": "Caladea serif, cream on dark-brown plate with amber underline; keywords amber",
+  "transitions": "eased cuts with constant drift (no whip-pans); drone zoom-blur dives; evidence-board cutaways",
+  "thumbnail": "snowy night trail, small red-parka figure right in a hand-drawn red ring, 3-line 'LAST SEEN 4 PM' left (white/red); blue-white + red palette",
+  "length": "9:03",
+  "narration": "af_heart x1.05, calmer and more intimate (Shaffer x1.07 was brisker)"
+ },
+ "variety_vs_last_2": {
+  "vs_shaffer_2026-11-30": "cold open: you-scenario vs CCTV re-enactment; structure: clue-by-clue investigation vs minute-by-minute chronology; 8 manila clue tags vs 10 slide-in bars; amber golden-hour->snow grade vs cold neon night; forest/road/campus vs city/bar/CCTV; folk elegy vs tension drone; Caladea serif captions vs Inter yellow; snowy-trail thumbnail vs CCTV thumbnail",
+  "vs_flight19_2026-11-29": "forest/land vs ocean/air sets; clue investigation vs radio-transcript chronology; folk score vs tension drone; hand-inked VT map vs Florida radar map; different chapter cards and captions"
+ },
+ "drone_shots": [
+  "0:05 rise over the trail",
+  "0:16 ridge flight toward the mountains",
+  "0:31 orbit in falling snow",
+  "0:48 dive (big question)",
+  "1:05 campus drone",
+  "1:17 orbit (class trip)",
+  "3:20 ridge at sunset",
+  "3:55 dive onto the search",
+  "4:46 orbit + subscribe",
+  "6:02 ridge (The Triangle)",
+  "6:43 campus drone",
+  "7:01 ridge + orbit",
+  "7:14 dive",
+  "7:56 rise (verdict)",
+  "8:13 orbit",
+  "8:37 ridge",
+  "8:47 rise",
+  "8:53 orbit (end)"
+ ],
+ "chapters": [
+  [
+   "She Asked How Far the Trail Went",
+   0
+  ],
+  [
+   "Clue 1: The Girl in the Red Parka",
+   57.5
+  ],
+  [
+   "Clue 2: The Ride",
+   109.9
+  ],
+  [
+   "Clue 3: How Far Does It Go?",
+   159.3
+  ],
+  [
+   "Clue 4: A Search Without Police",
+   215.7
+  ],
+  [
+   "Clue 5: The Man on Harbour Road",
+   293.9
+  ],
+  [
+   "Clue 6: The Bennington Triangle",
+   362.6
+  ],
+  [
+   "What Really Happened to Paula Welden?",
+   438.7
+  ]
+ ],
+ "trailer": {
+  "queue": "queue/2026-12-02/3-welden-trailer.mp4",
+  "title": "4 PM: She Asked How Far the Trail Went"
+ },
+ "sources": [
+  "Vermont State Police, Unsolved Missing Persons: Paula Jean Welden (vsp.vermont.gov/unsolved/missing/c/welden)",
+  "Wikipedia, Disappearance of Paula Jean Welden (citing Bennington Banner Dec 1946; Montpelier Evening Argus July 1 1947)",
+  "The Charley Project, Paula Jean Welden",
+  "Mental Floss, 'The Bennington Triangle' (Jake Rossen, 2023): Knapp ride, Knapp's daughter, Ernest Whitman, confetti/370 searchers, shelters, Schindler + second trail, Fall River waitress, NYC 1950 messenger, ~200 tips, father's 'No', Middie Rivers, Citro naming",
+  "New England Historical Society, 'Paula Jean Welden and the birth of the Vermont State Police' ($5,000 reward, 1947 VSP)",
+  "Seven Days VT, 'Missing' (Corin Hirsch): 'all the way to Canada', snow that night, 1947 VSP"
+ ],
+ "original_pov": [
+  "'Twice she asked how far the trail went, and both times the answer meant: farther than you can walk before dark' -> doesn't sound like someone running away",
+  "Uncashed check planted as an open loop and used to rank 'ran away' as the weakest theory",
+  "'Five people in five years sounds like a curse, until you look at the map' -> empty terrain + 1940s search limits, Frieda Langer found 7 months later",
+  "Explicit verdict (the mountain, most likely) + modern comparison: 2008 hiker lost on the same stretch found next day by the State Police her case created"
+ ],
+ "file_info": {
+  "codec": "HEVC (x265 2-pass, finish.sh long) + AAC 160k",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "master": "x264 CRF 14, 1920x1080 30 fps (render res 0.5, MBLUR 1, shadow 1024, no bokeh)",
+  "loudness": "master normalized to -14 LUFS / TP -1.5"
+ },
+ "motion_graphics": [
+  {
+   "t": 0.3,
+   "type": "typewriter question note",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 13.5,
+   "type": "1946 desk-calendar date card",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 36.3,
+   "type": "missing poster + 80 YEARS stamp",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 41.1,
+   "type": "Vermont map zoom + red triangle",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 50.0,
+   "type": "evidence board + red string",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 57.5,
+   "type": "clue tag chapter cards (x7)",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 100.0,
+   "type": "Long Trail map draw-on",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 105.0,
+   "type": "uncashed check + NEVER CASHED stamp",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 140.0,
+   "type": "Route 9 map route",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 184.0,
+   "type": "typeset clipping",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 259.0,
+   "type": "$5,000 number",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 389.0,
+   "type": "5-case evidence board",
+   "engine": "kit-dom"
+  },
+  {
+   "t": 440.0,
+   "type": "theory index cards with verdict stamps",
+   "engine": "kit-dom"
+  }
+ ],
+ "self_review": [
+  {
+   "pass": 1,
+   "stage": "A script",
+   "scores": {
+    "First-30-s hook": 8,
+    "Thumbnail + title": 8,
+    "Visual quality": 0,
+    "Animation smoothness": 0,
+    "Pacing / retention": 7,
+    "Narration + sound": 8,
+    "Story structure + payoff": 8,
+    "Captions/lower-thirds": 0,
+    "Factual accuracy": 8,
+    "Search-friendliness": 8,
+    "Original point of view": 8,
+    "Freshness vs last 4 long videos": 9,
+    "Motion graphics + collage": 0
+   },
+   "problems_found": [
+    "spoken big question only at 48 s",
+    "Gaudette passage risked implying guilt",
+    "Tedford bus legend and Jepson age not in fetched sources",
+    "father's governor name conflicts between sources (Proctor vs Gibson)"
+   ],
+   "fixed": [
+    "on-screen 'WHAT HAPPENED TO PAULA WELDEN?' from frame 0; 'nobody ever saw her again' at 4.7 s",
+    "'never charged', 'reportedly', 'idle talk' kept; theory card says POSSIBLE, not likely",
+    "Tedford = 'disappeared on his way home', Jepson = 'a young boy' (only what sources support)",
+    "governors not named"
+   ]
+  },
+  {
+   "pass": 2,
+   "stage": "B frames (181-frame sheet, every 3 s)",
+   "scores": {
+    "First-30-s hook": 8,
+    "Thumbnail + title": 8,
+    "Visual quality": 6,
+    "Animation smoothness": 7,
+    "Pacing / retention": 7,
+    "Narration + sound": 8,
+    "Story structure + payoff": 9,
+    "Captions/lower-thirds": 8,
+    "Factual accuracy": 8,
+    "Search-friendliness": 8,
+    "Original point of view": 8,
+    "Freshness vs last 4 long videos": 9,
+    "Motion graphics + collage": 8
+   },
+   "problems_found": [
+    "drone shots: sparse toy forest, pale flat pyramid mountains",
+    "office wall map overlapping the window",
+    "gravel-pit searchers hidden behind heaps",
+    "dirt trail invisible (ribbon culled)",
+    "orange leaf blobs floating on bare trees",
+    "subscribe end card dropped on auto-split"
+   ],
+   "fixed": [
+    "900+500 instanced far trees, 2-layer fog-free mountain silhouettes, fog 60-420, ridge drone lowered to treetop height",
+    "map/poster moved to |x| >= 1.9, map shot reframed",
+    "heaps only behind the pit, camera closer",
+    "trail double-sided + lighter",
+    "leaf blobs mostly removed",
+    "end line split into 3 explicit shots with the subscribe button"
+   ]
+  },
+  {
+   "pass": 3,
+   "stage": "C/D full file",
+   "scores": {
+    "First-30-s hook": 8,
+    "Thumbnail + title": 8,
+    "Visual quality": 8,
+    "Animation smoothness": 7,
+    "Pacing / retention": 8,
+    "Narration + sound": 8,
+    "Story structure + payoff": 9,
+    "Captions/lower-thirds": 8,
+    "Factual accuracy": 8,
+    "Search-friendliness": 8,
+    "Original point of view": 8,
+    "Freshness vs last 4 long videos": 9,
+    "Motion graphics + collage": 8
+   },
+   "problems_found": [
+    "motion_check on the master: ~30 short DEAD stretches (1.1-2.1 s, map/board/card reading beats; longest 50-57 s evidence board + Stamford map)",
+    "render speed ~1 fps/chunk at first",
+    "push landed ~8:05 PM ET"
+   ],
+   "fixed": [
+    "render sped up (instanced trees, shadow 1024, no bokeh) and restarted",
+    "not re-rendered: fixing the card stretches meant another 45-min x265 pass after 8 PM ET; logged in fixes-log + lessons for the next long",
+    "final checked: 16297/16297 frames, 9:03, 1920x1080 HEVC 30 fps, 94.8 MB, -14.0 LUFS / TP -1.1"
+   ]
+  }
+ ]
+}

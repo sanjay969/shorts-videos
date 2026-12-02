@@ -1,0 +1,19 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "folk",
+ "title": "4 PM: She Asked How Far the Trail Went",
+ "hi": ["red", "canada", "never", "snowed", "mountain", "channel", "subscribe"],
+ "lines": [
+  { "text": "At four PM, a girl in a red parka asked hikers how far this trail went.", "caps": "At 4 PM,~at | a girl~a | in a red parka~in | asked hikers~asked | how far~how | this trail went.~this" },
+  { "text": "All the way to Canada, they said." },
+  { "text": "Vermont, December first, nineteen forty-six. The sun was going down.", "caps": "Vermont,~vermont | Dec. 1, 1946.~december | The sun~the | was going down.~was" },
+  { "text": "She kept climbing. That night, it snowed." },
+  { "text": "Paula Welden was never seen again." },
+  { "text": "Eighty years later, the best answer is still the mountain.", "caps": "80 years later,~eighty | the best answer~the | is still~is | the mountain.~the" },
+  { "text": "Full story on the channel. Subscribe for one strange true story every night." }
+ ]
+}

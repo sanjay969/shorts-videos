@@ -276,6 +276,10 @@ function drawHat(g, L, hx, hy, r) {
     g.beginPath(); g.moveTo(hx - r * 0.66, top + 26); g.lineTo(hx - r * 0.5, top - 40); g.lineTo(hx - r * 0.18, top - 70); g.lineTo(hx, top - 52); g.lineTo(hx + r * 0.18, top - 70); g.lineTo(hx + r * 0.5, top - 40); g.lineTo(hx + r * 0.66, top + 26); g.closePath(); g.fill(); g.stroke();
     g.strokeStyle = shadeOf(c, 0.7); g.lineWidth = 5; g.beginPath(); g.moveTo(hx, top - 48); g.lineTo(hx, top + 4); g.stroke(); g.strokeStyle = INK;
     band(top + 10, r * 0.64, L.band || '#4A3A2A');
+  } else if (L.hat === 'hood') {                                 // parka hood with a fur trim around the face (blonde fringe)
+    const fx = hx, fy = hy + 4; g.fillStyle = c; g.beginPath(); g.ellipse(fx, fy - 6, r * 1.16, r * 1.2, 0, 0, Math.PI * 2); g.ellipse(fx, fy + 10, r * 0.8, r * 0.84, 0, 0, Math.PI * 2); g.fill('evenodd'); g.beginPath(); g.ellipse(fx, fy - 6, r * 1.16, r * 1.2, 0, 0, Math.PI * 2); g.stroke();
+    g.fillStyle = L.hairCol || '#E8C46A'; g.beginPath(); g.ellipse(fx - 18, fy - r * 0.62, r * 0.62, 30, -0.15, 0, Math.PI * 2); g.fill(); g.lineWidth = 5; g.stroke();
+    g.fillStyle = L.band || '#EFE6D2'; g.lineWidth = 4; for (let i = 0; i < 22; i++) { const a = i / 22 * Math.PI * 2; g.beginPath(); g.arc(fx + Math.cos(a) * r * 0.9, fy + 10 + Math.sin(a) * r * 0.94, 17, 0, 7); g.fill(); g.stroke(); }
   } else if (L.hat === 'beanie') {
     g.beginPath(); g.ellipse(hx, top + 50, r * 0.95, 96, 0, Math.PI, 0); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = shadeOf(c, 0.8); g.beginPath(); g.roundRect(hx - r * 0.98, top + 30, r * 1.96, 40, 18); g.fill(); g.stroke();

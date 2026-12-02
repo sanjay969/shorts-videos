@@ -76,7 +76,10 @@ Long ideas: (1) Paula Welden / Bennington Triangle (plan, ET 1 Dec); (2) "What R
 Re-verify every fact at build time. Excluded: everything in topics-done.txt / long-topics-done.txt.
 
 ## Manual step for Sanjay (Studio only)
+- **"4 PM: She Asked How Far the Trail Went"** (trailer, queue/2026-12-02 slot 3) → Related video **"The Bennington Triangle: What Happened to Paula Welden?"** once both are live.
 - **"He Rode Up at 1:15 AM. No Camera Saw Him Leave"** + **"He Walked Into a Bar and Never Walked Out"** → Related video **"What Happened to Brian Shaffer? No Camera Saw Him Leave"** (if not done).
 - **"Flight 19: His Students Begged Him to Fly West"** + **"27 Men Vanished Off Florida in One Night"** → **"What Really Happened to Flight 19? 27 Men, No Trace"** (if not done).
 
 Sources: guinnessworldrecords.com + smithsonianmag.com (Charles Osborne hiccups) · 99percentinvisible.org/episode/621-secret-mall-apartment + bostonglobe.com 2025 + oceanstatemedia.org (Secret Mall Apartment) · prologue.blogs.archives.gov (Ni'ihau incident) · Guinness / NPS (Roy Sullivan, verify at build)
+
+pending playlist: Unsolved American Mysteries — The Bennington Triangle: What Happened to Paula Welden? (long/2026-12-02; add once it has a video_id; also set long_video_id on queue/2026-12-02 3-welden-trailer)
