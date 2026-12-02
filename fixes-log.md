@@ -46,3 +46,7 @@
 - 2026-12-02 | Longs still ~0 views (Shaffer 3 in 3 days despite trailer at 909 + trailer comment) | videos_public, long_traffic | next long switched to an answer-shaped, news-dated topic (USS Arizona unknowns, Pearl Harbor 85th) as a test; Related video still a manual Studio step | test pending (check Welden + next long ~5 Dec)
 - 2026-12-02 | Actions scan last 24 h: upload x4, stats x2 all success; ET 1 Dec 3/3 Shorts uploaded in slot; no edit errors | actions runs, edits/log.jsonl | nothing to fix | worked
 - 2026-12-02 | 3 new Shorts + Welden long not in playlists; no pinned-style comments yet | uploaded.json, edits log | edits/pending.json: 3 playlist_add, 4 comments | see channel-edit run
+
+- 2026-12-02 pm | 'Ai slop' comment on mall Part 1 + every true story reads as unsourced narration | recent_comments 02:07 UTC 2 Dec | RUNBOOK rule 15(e) + fix_rule: on-screen source tag at payoff, meta.json source_tag | pending (check 3 Dec build)
+- 2026-12-02 pm | Descriptions and our channel comments all end 'Could you / Would you ...?' (template look) | queue meta.json 29 Nov-1 Dec, edits/log.jsonl | RUNBOOK rule 15(f) + fix_rule: rotate ending types; analysis job rotates comment styles | pending
+- 2026-12-02 pm | Actions scan last 24 h | 4 uploads, 3 stats, 2 edits all success | nothing to fix | worked

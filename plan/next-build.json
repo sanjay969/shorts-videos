@@ -1,8 +1,8 @@
 {
-  "written_ist": "2026-12-02 09:40",
-  "run": "morning",
+  "written_ist": "2026-12-02 14:20",
+  "run": "afternoon",
   "for_et_date": "2026-12-02",
-  "note": "Morning plan for ET 2 Dec (the 2:07 PM IST run may refresh it; its version is final). queue/2026-12-02/ already holds slot 3 = Paula Welden trailer (long_video_id aN0zG80NKeA set by this run). Build slots 1 and 2 only. BIGGEST CHANGE TODAY = variety: all 9 recent Shorts used the same hook sentence shape and the same cover layout, and a viewer commented 'Ai slop' on the mall Part 1 (2 Dec 02:07 UTC). Follow the variety_hint of each slot exactly.",
+  "note": "FINAL afternoon plan for ET 2 Dec (2:07 PM IST run). Morning plan confirmed: stats re-run 08:39 UTC 2 Dec, Analytics still ends 29 Nov, public views at 08:39 UTC back every pick (mall Part 1 959 views in 6.6 h = best Part 1 ever, so Part 2 tonight; hiccups 1,045, lightning 954). queue/2026-12-02/ already holds slot 3 = Paula Welden trailer (long_video_id aN0zG80NKeA). Build slots 1 and 2 only. BIGGEST CHANGE = variety + credibility: follow each variety_hint exactly and add the on-screen source line (new fix_rule).",
   "shorts": [
     {
       "file_slot": 1,
@@ -22,7 +22,7 @@
       "hook": "\"Sir, is this your apartment?\" Mall security had just found a living room inside their own parking garage.",
       "cover_text": "CAUGHT",
       "variety_hint": "Hook type = DIALOGUE / QUOTE cold open (the guard's line on screen + voiced) — not a fact sentence. Structure = rewind: start at the knock, flash back 'Yesterday:' in one line, then consequences. Look = warm indoor living-room palette with a security flashlight beam; cover = ONE word, left-aligned, no circle; open on a door/close-up, not the standing character. Music = light suspense pluck, drop out on 'charged'.",
-      "why": "Rule 3 CONFIRMED: Part 2 with a stand-alone opener beat Part 1 4x (Mothman Part 2 985 public vs Part 1 385). Mall Part 1 = 721 public views in 1.6 h (2 Dec 02:01 UTC upload) — fastest Part 1 ever (Mothman P1 160 at 3.2 h), so the audience is waiting for the payoff."
+      "why": "Rule 3 CONFIRMED: Part 2 with a stand-alone opener beat Part 1 4x (Mothman Part 2 985 public vs Part 1 385). Mall Part 1 = 721 public views in 1.6 h (2 Dec 02:01 UTC upload) — fastest Part 1 ever (Mothman P1 160 at 3.2 h), so the audience is waiting for the payoff. Afternoon update: Part 1 reached 959 public views at 6.6 h (08:39 UTC 2 Dec), 11 likes, 4 comments incl. 'Ai slop' -> Part 2 must look hand-made and sourced."
     },
     {
       "file_slot": 3,
@@ -53,6 +53,8 @@
     "Slots 1-2 = stories WITH an answer (RUNBOOK rule 9). 'No one knows' only for longs, trailers, Part 1.",
     "Part 2: first 1.5 s = strongest stand-alone fact (today: the guard's line), then a one-line 'Yesterday:' recap, then payoff.",
     "Long job: push the long before 8:00 PM ET. 2 Dec Welden long uploaded 9:02 PM ET (02:02:57 UTC), 1 minute after the 9:01 PM trailer slot — third miss in 4 longs. Start the final render within 60 min of run start; port the instanced-trees + '&shadow=1024&nobokeh=1' settings into kit before rendering; never more than 1 render restart.",
-    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check must show 0 DEAD stretches over 1.0 s before the x265 pass (Welden master had ~30)."
+    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check must show 0 DEAD stretches over 1.0 s before the x265 pass (Welden master had ~30).",
+    "NEW 2 Dec afternoon (credibility vs the 'Ai slop' comment on mall Part 1): every true-story / Part 2 Short shows ONE small on-screen source tag for 2-3 s at the payoff (e.g. 'Source: NPR, Oct 2007'), uses at least one real date/place detail spoken in the narrator's own words, and keeps the original take line. Series Shorts: on-screen 'NASA oral history' style tag for the key number. Write the source into meta.json \"source_tag\".",
+    "NEW 2 Dec afternoon (description sameness): descriptions may NOT all end with a 'Could you / Would you ...?' question. Rotate endings: one fact you didn't hear in the video / a verdict line / a question / a 'Part 2 at 7:30 PM ET' pointer. No ending type twice in a row."
   ]
 }

@@ -1,4 +1,16 @@
-# Insights — 2026-12-02 (Wed), 9:07 AM IST run (morning; the 2:07 PM run finalises the ET 2 Dec build)
+# Insights — 2026-12-02 (Wed), 2:07 PM IST run (afternoon, FINAL for the ET 2 Dec build)
+
+## Afternoon update (stats re-run 08:39 UTC 2 Dec, no errors; Analytics still ends 29 Nov, so the 23–29 Nov / 2–29 Nov numbers below are unchanged)
+- **63 subs** (+1 since 03:39 UTC), 42,883 total views.
+- Last night's Shorts at 08:39 UTC (public views): **Hiccups 1,045 at 9.6 h** (flattening, WIN) · **Lightning ranger 954 at 8.1 h** (WIN, 13 likes) · **Mall apartment Part 1 959 at 6.6 h** (WIN — best Part 1 ever, 3.7× Mothman P1 at 389 total; 11 likes, 4 comments incl. "Ai slop"). All three ≈ or above the ~950 median.
+- Welden long aN0zG80NKeA: **2 views at 6.6 h** — longs still not getting traffic; trailer goes up tonight 9 PM ET with long_video_id set.
+- Actions last 24 h: 4 uploads, 3 stats, 2 edit runs — all success. No edit errors. No new real viewer comments to answer (one empty comment on lightning).
+- **New sameness find:** our own channel comments AND the Short descriptions all end with "Could you / Would you …?" — reads like a template. Fix: RUNBOOK rule 15 (f) + fix_rule (rotate endings); channel comments from this job now rotate too.
+- **Credibility fix vs "Ai slop":** RUNBOOK rule 15 (e) + fix_rule — on-screen source tag at the payoff of every true-story / Part 2 Short (meta.json "source_tag").
+- Build plan unchanged (spacesuit what-if / mall Part 2 / Welden trailer); long = USS Arizona unknowns.
+
+---
+(Morning analysis, still valid:)
 
 **GROWTH_PLAN.md is the master plan** (read it). Build jobs: follow **plan/next-build.json** + RUNBOOK.md "AUTO-FIX RULES" (now 15 rules).
 Daily Short mix: 6:00 PM ET = "What Happens If You…" series · 7:30 PM = strange true US story / Part 2 of yesterday's two-parter · 9:00 PM = Part 1 cliffhanger or a long video's trailer Short. (ET 2 Dec: slot 2 = Secret Mall Apartment Part 2, slot 3 = Paula Welden trailer, already built.)
