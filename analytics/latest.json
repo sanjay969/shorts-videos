@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-02T03:39:28.394975Z",
+ "generated_utc": "2026-12-02T08:39:17.569245Z",
  "errors": [],
  "channel": {
-  "viewCount": "42760",
-  "subscriberCount": "62",
+  "viewCount": "42883",
+  "subscriberCount": "63",
   "hiddenSubscriberCount": false,
   "videoCount": "50"
  },
@@ -13,43 +13,43 @@
    "title": "The Bennington Triangle: What Happened to Paula Welden?",
    "published": "2026-12-02T02:03:42Z",
    "duration": "PT9M4S",
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "6Ej0l0sWsx4",
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
    "published": "2026-12-02T02:01:54Z",
    "duration": "PT28S",
-   "views": 721,
-   "likes": 18,
-   "comments": 2
+   "views": 959,
+   "likes": 11,
+   "comments": 4
   },
   {
    "id": "xc2hxllvaWs",
    "title": "Lightning Hit This Ranger 7 Times",
    "published": "2026-12-02T00:32:27Z",
    "duration": "PT28S",
-   "views": 726,
-   "likes": 15,
-   "comments": 1
+   "views": 954,
+   "likes": 13,
+   "comments": 2
   },
   {
    "id": "j9wlLStUrkY",
    "title": "What Happens If You Hiccup for 68 Years",
    "published": "2026-12-01T23:02:23Z",
    "duration": "PT28S",
-   "views": 1021,
+   "views": 1045,
    "likes": 16,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "4nYUfSMwpm0",
    "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
    "published": "2026-12-01T02:01:58Z",
    "duration": "PT29S",
-   "views": 909,
+   "views": 912,
    "likes": 11,
    "comments": 1
   },
@@ -58,8 +58,8 @@
    "title": "It Chased Their Car at 100 MPH (Part 2)",
    "published": "2026-12-01T00:32:05Z",
    "duration": "PT28S",
-   "views": 985,
-   "likes": 19,
+   "views": 989,
+   "likes": 20,
    "comments": 1
   },
   {
@@ -67,7 +67,7 @@
    "title": "What Happens If You Never Cut Your Nails",
    "published": "2026-11-30T23:01:55Z",
    "duration": "PT27S",
-   "views": 1198,
+   "views": 1225,
    "likes": 16,
    "comments": 1
   },
@@ -85,7 +85,7 @@
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 546,
+   "views": 549,
    "likes": 7,
    "comments": 1
   },
@@ -94,7 +94,7 @@
    "title": "It Chased Their Car at 100 MPH (Part 1)",
    "published": "2026-11-30T00:31:59Z",
    "duration": "PT29S",
-   "views": 385,
+   "views": 389,
    "likes": 7,
    "comments": 1
   },
@@ -166,7 +166,7 @@
    "title": "The JFK Witness No One Ever Found",
    "published": "2026-11-27T09:36:48Z",
    "duration": "PT29S",
-   "views": 334,
+   "views": 335,
    "likes": 6,
    "comments": 0
   },
@@ -175,7 +175,7 @@
    "title": "Why She Built Stairs Into the Ceiling",
    "published": "2026-11-27T09:35:48Z",
    "duration": "PT31S",
-   "views": 1149,
+   "views": 1150,
    "likes": 18,
    "comments": 0
   },
@@ -274,7 +274,7 @@
    "title": "Did King Tut's Curse Really Kill Carnarvon?",
    "published": "2026-11-22T22:52:24Z",
    "duration": "PT9M1S",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0
   },
@@ -427,7 +427,7 @@
    "title": "What if you jump on the Sun's surface?",
    "published": "2026-11-17T13:57:56Z",
    "duration": "PT38S",
-   "views": 1254,
+   "views": 1257,
    "likes": 12,
    "comments": 0
   },
@@ -499,11 +499,11 @@
    ],
    [
     "1bThWQbjIa4",
-    1151,
-    670,
-    231,
+    1144,
+    666,
+    230,
     18,
-    60.4,
+    60.45,
     2,
     18,
     0,
@@ -535,11 +535,11 @@
    ],
    [
     "f8w64YmA2KA",
-    1020,
-    512,
+    1013,
+    510,
     141,
     14,
-    48.66,
+    48.65,
     1,
     10,
     0,
@@ -559,11 +559,11 @@
    ],
    [
     "GtUzds9Ox-8",
-    942,
-    471,
+    939,
+    470,
     129,
     14,
-    50.43,
+    50.5,
     0,
     12,
     0,
@@ -607,7 +607,7 @@
    ],
    [
     "BJDfXIyBmNE",
-    333,
+    332,
     115,
     35,
     15,
@@ -1247,11 +1247,11 @@
    ],
    [
     "1bThWQbjIa4",
-    1151,
-    670,
-    231,
+    1144,
+    666,
+    230,
     18,
-    60.4,
+    60.45,
     2,
     18,
     0,
@@ -1283,11 +1283,11 @@
    ],
    [
     "f8w64YmA2KA",
-    1020,
-    512,
+    1013,
+    510,
     141,
     14,
-    48.66,
+    48.65,
     1,
     10,
     0,
@@ -1319,11 +1319,11 @@
    ],
    [
     "GtUzds9Ox-8",
-    942,
-    471,
+    939,
+    470,
     129,
     14,
-    50.43,
+    50.5,
     0,
     12,
     0,
@@ -1379,7 +1379,7 @@
    ],
    [
     "BJDfXIyBmNE",
-    333,
+    332,
     115,
     35,
     15,
@@ -1757,19 +1757,19 @@
   "rows": [
    [
     "SHORTS",
-    11397
+    11369
    ],
    [
     "YT_SEARCH",
-    315
+    318
    ],
    [
     "YT_CHANNEL",
-    74
+    75
    ],
    [
     "YT_OTHER_PAGE",
-    49
+    50
    ],
    [
     "SUBSCRIBER",
@@ -2113,12 +2113,44 @@
  },
  "recent_comments": [
   {
+   "thread_id": "UgzSd2-wKElwWTX15L14AaABAg",
+   "video_id": "aN0zG80NKeA",
+   "author": "@RedactHour",
+   "text": "She walked onto the Long Trail 80 years ago this week. Which theory do you believe: lost, ran away, or something else?",
+   "published": "2026-12-02T03:43:48Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgzCBwdY9RSqKwk-Jmx4AaABAg",
+   "video_id": "6Ej0l0sWsx4",
+   "author": "@RedactHour",
+   "text": "Part 2 is tomorrow at 7:30 PM ET: who knocked on that door. Would you have kept the secret for 4 years? \ud83e\udd2b",
+   "published": "2026-12-02T03:43:48Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgxrCC-p478Ctq14mRR4AaABAg",
+   "video_id": "xc2hxllvaWs",
+   "author": "@RedactHour",
+   "text": "Seven strikes in 35 years. Would you ever step outside in a storm again after the first one? \u26a1",
+   "published": "2026-12-02T03:43:47Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgwbPaT8Fh5mvQguSMt4AaABAg",
+   "video_id": "j9wlLStUrkY",
+   "author": "@RedactHour",
+   "text": "He still got married and raised a big family through all of it. Could you sleep with hiccups every single night? \ud83d\ude2e",
+   "published": "2026-12-02T03:43:47Z",
+   "replies": 0
+  },
+  {
    "thread_id": "Ugw2tRTvSzBClwghKgZ4AaABAg",
    "video_id": "6Ej0l0sWsx4",
    "author": "@dave-the-clone-trooper",
    "text": "Ai slop",
    "published": "2026-12-02T02:07:49Z",
-   "replies": 1
+   "replies": 2
   },
   {
    "thread_id": "UgwFg0LH5H4aw-XbLpR4AaABAg",
