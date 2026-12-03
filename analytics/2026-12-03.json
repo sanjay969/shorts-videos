@@ -1,20 +1,29 @@
 {
- "generated_utc": "2026-12-03T00:36:01.559287Z",
+ "generated_utc": "2026-12-03T03:40:07.303759Z",
  "errors": [],
  "channel": {
   "viewCount": "45974",
-  "subscriberCount": "63",
+  "subscriberCount": "65",
   "hiddenSubscriberCount": false,
-  "videoCount": "50"
+  "videoCount": "51"
  },
  "videos_public": [
+  {
+   "id": "FMqw9Y-s1OI",
+   "title": "4 PM: She Asked How Far the Trail Went",
+   "published": "2026-12-03T02:01:50Z",
+   "duration": "PT23S",
+   "views": 281,
+   "likes": 4,
+   "comments": 0
+  },
   {
    "id": "SOdJ7OFiHo0",
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
    "published": "2026-12-03T00:31:59Z",
    "duration": "PT28S",
-   "views": 0,
-   "likes": 0,
+   "views": 715,
+   "likes": 19,
    "comments": 0
   },
   {
@@ -22,8 +31,8 @@
    "title": "What Happens If Your Spacesuit Fails",
    "published": "2026-12-02T23:02:00Z",
    "duration": "PT27S",
-   "views": 551,
-   "likes": 18,
+   "views": 921,
+   "likes": 16,
    "comments": 0
   },
   {
@@ -40,7 +49,7 @@
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
    "published": "2026-12-02T02:01:54Z",
    "duration": "PT28S",
-   "views": 1003,
+   "views": 1010,
    "likes": 11,
    "comments": 4
   },
@@ -49,7 +58,7 @@
    "title": "Lightning Hit This Ranger 7 Times",
    "published": "2026-12-02T00:32:27Z",
    "duration": "PT28S",
-   "views": 980,
+   "views": 983,
    "likes": 14,
    "comments": 2
   },
@@ -67,7 +76,7 @@
    "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
    "published": "2026-12-01T02:01:58Z",
    "duration": "PT29S",
-   "views": 980,
+   "views": 981,
    "likes": 11,
    "comments": 1
   },
@@ -121,7 +130,7 @@
    "title": "What Happens If You Don't Sleep for 11 Days",
    "published": "2026-11-29T23:01:48Z",
    "duration": "PT29S",
-   "views": 1138,
+   "views": 1134,
    "likes": 18,
    "comments": 2
   },
@@ -447,15 +456,6 @@
    "duration": "PT38S",
    "views": 1257,
    "likes": 12,
-   "comments": 0
-  },
-  {
-   "id": "OhbgCXc2wB4",
-   "title": "What if you get stung by 100 bees? \ud83d\udc1d #indianfood #whatif #ytshorts",
-   "published": "2026-11-17T13:56:18Z",
-   "duration": "PT38S",
-   "views": 1488,
-   "likes": 17,
    "comments": 0
   }
  ],
