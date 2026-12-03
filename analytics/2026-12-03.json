@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-03T03:40:07.303759Z",
+ "generated_utc": "2026-12-03T08:39:54.713850Z",
  "errors": [],
  "channel": {
   "viewCount": "45974",
-  "subscriberCount": "65",
+  "subscriberCount": "63",
   "hiddenSubscriberCount": false,
   "videoCount": "51"
  },
@@ -13,27 +13,27 @@
    "title": "4 PM: She Asked How Far the Trail Went",
    "published": "2026-12-03T02:01:50Z",
    "duration": "PT23S",
-   "views": 281,
-   "likes": 4,
-   "comments": 0
+   "views": 410,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "SOdJ7OFiHo0",
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
    "published": "2026-12-03T00:31:59Z",
    "duration": "PT28S",
-   "views": 715,
-   "likes": 19,
-   "comments": 0
+   "views": 1030,
+   "likes": 16,
+   "comments": 1
   },
   {
    "id": "aFieeMsqMY8",
    "title": "What Happens If Your Spacesuit Fails",
    "published": "2026-12-02T23:02:00Z",
    "duration": "PT27S",
-   "views": 921,
+   "views": 928,
    "likes": 16,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "aN0zG80NKeA",
@@ -49,7 +49,7 @@
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
    "published": "2026-12-02T02:01:54Z",
    "duration": "PT28S",
-   "views": 1010,
+   "views": 1013,
    "likes": 11,
    "comments": 4
   },
@@ -58,7 +58,7 @@
    "title": "Lightning Hit This Ranger 7 Times",
    "published": "2026-12-02T00:32:27Z",
    "duration": "PT28S",
-   "views": 983,
+   "views": 987,
    "likes": 14,
    "comments": 2
   },
@@ -67,7 +67,7 @@
    "title": "What Happens If You Hiccup for 68 Years",
    "published": "2026-12-01T23:02:23Z",
    "duration": "PT28S",
-   "views": 1057,
+   "views": 1061,
    "likes": 16,
    "comments": 1
   },
@@ -491,7 +491,7 @@
     611,
     173,
     14,
-    64.42,
+    64.18,
     3,
     14,
     0,
@@ -503,7 +503,7 @@
     668,
     231,
     18,
-    60.43999999999999,
+    60.5,
     2,
     18,
     0,
@@ -646,8 +646,8 @@
     334,
     115,
     36,
-    15,
-    55.02,
+    16,
+    55.31,
     1,
     6,
     0,
@@ -1263,7 +1263,7 @@
     611,
     173,
     14,
-    64.42,
+    64.18,
     3,
     14,
     0,
@@ -1275,7 +1275,7 @@
     668,
     231,
     18,
-    60.43999999999999,
+    60.5,
     2,
     18,
     0,
@@ -1442,8 +1442,8 @@
     334,
     115,
     36,
-    15,
-    55.02,
+    16,
+    55.31,
     1,
     6,
     0,
@@ -1769,11 +1769,11 @@
   "rows": [
    [
     "SHORTS",
-    13095
+    13065
    ],
    [
     "YT_SEARCH",
-    342
+    346
    ],
    [
     "YT_CHANNEL",
@@ -2134,6 +2134,30 @@
   ]
  },
  "recent_comments": [
+  {
+   "thread_id": "UgyQg_UqwD8htQRau4V4AaABAg",
+   "video_id": "SOdJ7OFiHo0",
+   "author": "@RedactHour",
+   "text": "Four years inside a mall and nobody noticed until 2007. Honestly, the quietest neighbors Providence ever had. \ud83c\udfec",
+   "published": "2026-12-03T03:45:36Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugx9pNg27rZKiG8q7KF4AaABAg",
+   "video_id": "aFieeMsqMY8",
+   "author": "@RedactHour",
+   "text": "The chamber was back to a safe pressure in about 87 seconds, and LeBlanc walked away with no lasting injury. Guinness still lists it as a record. \ud83d\ude80",
+   "published": "2026-12-03T03:45:35Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgygiWU-sEFjDrOnf-d4AaABAg",
+   "video_id": "FMqw9Y-s1OI",
+   "author": "@RedactHour",
+   "text": "The whole 9-minute investigation, clue by clue, is up on the channel: The Bennington Triangle: What Happened to Paula Welden? \ud83c\udf32",
+   "published": "2026-12-03T03:45:35Z",
+   "replies": 0
+  },
   {
    "thread_id": "UgzSd2-wKElwWTX15L14AaABAg",
    "video_id": "aN0zG80NKeA",
