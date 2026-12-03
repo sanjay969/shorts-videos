@@ -1,0 +1,61 @@
+{
+ "voice": "af_heart",
+ "speed": 1.22,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.12,
+ "music": "brass",
+ "title": "What Killed 21 People in Boston in 1919?",
+ "take": "Twenty-one lives, lost to leaks someone painted over.",
+ "sources": [
+  "City of Boston (boston.gov, 15 Jan 2019): 15 Jan 1919, tank at Commercial Street / Copps Hill Wharf, North End; 2.3 million gallons; 21 killed, 150 injured; owner painted the tank brown to disguise oozing molasses; initially blamed an anarchist bomb plot; a court-appointed auditor found against the company; afterwards engineers had to sign and seal plans (Stephen Puleo)",
+  "NPR (15 Jan 2019): 50-ft tank, 2.3 million gallons, wave at 35 mph, 21 dead, 150 injured; painted brown to disguise the leaks rather than repair them; under-designed, brittle steel",
+  "History.com: 12:40 p.m.; 50-ft tank; wave at 35 mph knocked Engine 31's firehouse off its foundation; April 1925 auditor Hugh W. Ogden ruled against USIA; $628,000 in damages",
+  "Britannica: 15-40 ft wave reports, 35 mph, 21 dead, ~150 injured; stricter construction codes followed",
+  "Wikipedia 'Great Molasses Flood' (citing witness accounts / Puleo, Dark Tide): rivets shot out with a machine-gun-like rattle; wave up to 25 ft"
+ ],
+ "lines": [
+  {
+   "text": "Pop. Pop. Pop. Rivets shot out of a tank holding over two million gallons of molasses.",
+   "caps": "*Pop. | *Pop. | *Pop. | Rivets | shot out | of a | tank | holding | over | *2~two | million | gallons | of | *molasses."
+  },
+  {
+   "text": "Boston, 1919. A wave up to twenty-five feet tall tore through at thirty-five miles an hour.",
+   "caps": "Boston, | *1919. | A | wave | up to | *25~twenty-five | feet | tall | tore | through | at | *35~thirty-five | miles | an hour."
+  },
+  {
+   "text": "Twenty-one people died.",
+   "caps": "*21~Twenty-one | people | died."
+  },
+  {
+   "text": "So why did it burst?",
+   "caps": "So | why | did it | *burst?"
+  },
+  {
+   "text": "The steel was too thin, and it leaked so badly they just painted it brown.",
+   "caps": "The | steel | was | too | *thin, | and it | leaked | so badly | they just | *painted | it | *brown."
+  },
+  {
+   "text": "A court blamed the company, and Massachusetts made engineers sign off.",
+   "caps": "A | *court | blamed the | company, | and | Massachusetts | made | engineers | *sign | off."
+  },
+  {
+   "text": "Subscribe for one strange true story every night.",
+   "caps": "*Subscribe | for one | strange | true | story | every | night."
+  },
+  {
+   "text": "Twenty-one lives, lost to leaks someone painted over.",
+   "caps": "*21~Twenty-one | lives, | lost to | leaks | someone | *painted | over."
+  }
+ ],
+ "music_mute": [],
+ "capStyle": {
+  "y": 1400,
+  "hi": "#E8B04A",
+  "size": 96,
+  "anim": "type",
+  "font": "700 {s}px Caladea",
+  "fill": "#F4E9D0",
+  "stroke": "#1A0F06"
+ }
+}

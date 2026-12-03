@@ -231,6 +231,71 @@ def music_pluck():
     fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_marimba():
+    """bright plucky marimba, 112 BPM, F major, wooden mallet tone + soft shaker (script.json "music": "marimba")"""
+    t = np.arange(N) / SR; x = np.zeros(N); beat = 60 / 112
+    def mb(f, d=0.45, g=1.0):
+        n = int(d * SR); tb = np.arange(n) / SR; y = np.sin(2 * np.pi * f * tb) + 0.25 * np.sin(2 * np.pi * f * 4 * tb) * np.exp(-tb * 40) + 0.12 * np.sin(2 * np.pi * f * 10 * tb) * np.exp(-tb * 80)
+        return y * np.exp(-tb * 9) * np.minimum(1, tb / 0.002) * g
+    prog = [[349.2, 440.0, 523.3], [293.7, 349.2, 440.0], [233.1, 293.7, 349.2], [261.6, 329.6, 392.0]]
+    pat = [0, 2, 1, 2, 0, 1, 2, 1]
+    for k in range(int(DUR / (beat / 2)) + 1):
+        ch = prog[(k // 8) % 4]; i = int(k * beat / 2 * SR); f = ch[pat[k % 8]] * (2 if k % 4 == 3 else 1)
+        if k % 8 in (5,): continue
+        y = mb(f, 0.4, 0.13 if k % 2 == 0 else 0.09); n = min(len(y), N - i)
+        if n > 0: x[i:i + n] += y[:n]
+        if k % 4 == 0:
+            y = mb(ch[0] / 2, 0.7, 0.22); n = min(len(y), N - i)
+            if n > 0: x[i:i + n] += y[:n]
+    sh = np.zeros(N)
+    for k in range(int(DUR / (beat / 2)) + 1):
+        i = int(k * beat / 2 * SR); n = min(int(0.06 * SR), N - i)
+        if n > 0: sh[i:i + n] += rng.standard_normal(n) * np.exp(-np.arange(n) / SR * 60) * (0.5 if k % 2 else 0.25)
+    x = lp(x, 5000) + hp(sh, 6000) * 0.05
+    fade = np.ones(N); fo = int(1.4 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.05 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
+def music_brass():
+    """low brass stabs + clock ticking, D minor, 80 BPM; a big swell; for historic disasters (script.json "music": "brass")"""
+    t = np.arange(N) / SR; x = np.zeros(N); beat = 60 / 80
+    def horn(f, d=1.2, g=1.0):
+        n = int(d * SR); tb = np.arange(n) / SR; ph = 2 * np.pi * f * tb * (1 + 0.003 * np.sin(tb * 30))
+        y = sum((0.75 ** h) * np.sin(ph * (h + 1)) for h in range(7)); e = np.minimum(1, tb / 0.06) * np.exp(-tb * 1.6)
+        return lp(y * e, 1400) * g
+    chords = [[73.4, 110.0, 146.8], [58.3, 87.3, 116.5], [65.4, 98.0, 130.8], [55.0, 82.4, 110.0]]
+    for b in range(int(DUR / (beat * 4)) + 1):
+        ch = chords[b % 4]; i = int(b * beat * 4 * SR)
+        for o, g in [(0, 0.5), (beat * 2.5, 0.3)]:
+            j = i + int(o * SR); y = sum(horn(f, 1.4, g / 3) for f in ch); n = min(len(y), N - j)
+            if n > 0: x[j:j + n] += y[:n]
+    tick = np.zeros(N)
+    for k in range(int(DUR / (beat / 2)) + 1):
+        i = int(k * beat / 2 * SR); n = min(int(0.03 * SR), N - i)
+        if n > 0: tb = np.arange(n) / SR; tick[i:i + n] += np.sin(2 * np.pi * (2200 if k % 2 else 1700) * tb) * np.exp(-tb * 250) * 0.5
+    x = x + tick * 0.35 + lp(rng.standard_normal(N), 120) * 0.04
+    fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.05 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
+def music_hum():
+    """cargo-hold bed: turboprop/jet engine hum + wood creaks; a low 70 BPM pulse fades in after ~8 s (script.json "music": "hum")"""
+    t = np.arange(N) / SR
+    hum = sum(np.sin(2 * np.pi * f * t + 0.3 * np.sin(t * 0.7 + f)) * g for f, g in [(48, 0.5), (96, 0.25), (144, 0.12), (61, 0.2)])
+    hum = hum * (0.8 + 0.2 * np.sin(2 * np.pi * t / 5)) + lp(rng.standard_normal(N), 400) * 0.6
+    cr = np.zeros(N)
+    for k in range(int(DUR / 2.3) + 1):
+        i = int((k * 2.3 + rnd_(k) * 1.2) * SR); n = min(int(0.35 * SR), N - i)
+        if n > 0: tb = np.arange(n) / SR; cr[i:i + n] += bp(rng.standard_normal(n), 300, 900) * np.sin(np.pi * tb / 0.35) * np.abs(np.sin(2 * np.pi * 23 * tb)) * 0.9
+    beat = 60 / 70; pulse = np.zeros(N)
+    for k in range(int(DUR / beat) + 1):
+        i = int(k * beat * SR); n = min(int(0.4 * SR), N - i)
+        if n > 0: tb = np.arange(n) / SR; pulse[i:i + n] += np.sin(2 * np.pi * 55 * tb) * np.exp(-tb * 10)
+    pg = np.clip((t - 8) / 3, 0, 1)
+    x = lp(hum, 600) * 0.6 + cr * 0.25 + pulse * pg * 0.8
+    fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.05 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
+def rnd_(i): v = np.sin(i * 127.1 + 311.7) * 43758.5453; return v - np.floor(v)
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -247,7 +312,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else None
+    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)

@@ -1,0 +1,58 @@
+{
+ "voice": "af_heart",
+ "speed": 1.23,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.06,
+ "music": "hum",
+ "title": "$550 to Fly Home in a Wooden Crate (Part 1)",
+ "take": "For that same money, he could have flown first class.",
+ "sources": [
+  "AP via Lawrence Journal-World / CBS News (10 Sep 2003): Charles D. McKinley, 25, shipping clerk at a New York warehouse; shipping papers said the crate held a computer and clothes; crate 42 x 36 x 15 inches; truck from Kennedy Airport to New Jersey, Kitty Hawk cargo plane Newark -> Niagara Falls -> Fort Wayne, Ind. -> Dallas; 15-hour journey; $550 freight billed to his employer; Pilot Air Freight CEO: 'he could have flown first-class'; delivered to his parents' home in DeSoto, Texas; driver Billy Ray Thomas saw a pair of eyes; homesick; no food or water",
+  "CBS News 'Federal charges for the box man' (Sept 2003): homesick, looking for a cheap way to visit his parents; ~1,500 miles overnight",
+  "NBC News / AP plea story: eluded security at five airports; 15-hour journey; pleaded guilty to stowing away on a cargo jet (misdemeanor)"
+ ],
+ "lines": [
+  {
+   "text": "The shipping label said computer and clothes. Inside was a twenty-five-year-old man.",
+   "caps": "The | shipping | *label | said | *computer | and | clothes. | Inside | was a | *25-year-old~twenty-five-year-old | man."
+  },
+  {
+   "text": "Charles McKinley was homesick in New York, and short on cash.",
+   "caps": "Charles | *McKinley | was | *homesick | in New | York, | and short | on cash."
+  },
+  {
+   "text": "So in 2003, he shipped himself to his parents in Texas.",
+   "caps": "So in | *2003, | he | *shipped | himself | to his | parents | in *Texas."
+  },
+  {
+   "text": "Cargo planes, five airports, fifteen hours. No food, no water.",
+   "caps": "Cargo | planes, | *five | airports, | *15~fifteen | hours. | No | food, | no | *water."
+  },
+  {
+   "text": "The bill? Five hundred fifty dollars, charged to his employer.",
+   "caps": "The | *bill? | *$550~Five | dollars, | charged | to his | employer."
+  },
+  {
+   "text": "For that money, he could have flown first class.",
+   "caps": "For | that | money, | he could | have | flown | *first | class."
+  },
+  {
+   "text": "Then, at his parents' door, the driver saw a pair of eyes in the crate.",
+   "caps": "Then, | at his | parents' | *door, | the | driver | saw a | pair | of *eyes | in the | crate."
+  },
+  {
+   "text": "Part 2 tomorrow. Subscribe so you don't miss it.",
+   "caps": "*Part 2~Part | tomorrow. | *Subscribe | so you | don't | miss it."
+  }
+ ],
+ "capStyle": {
+  "y": 1480,
+  "hi": "#FFB45A",
+  "size": 90,
+  "anim": "pop",
+  "font": "700 {s}px \"Courier New\", monospace",
+  "fill": "#FFFFFF",
+  "stroke": "#0A0806"
+ }
+}

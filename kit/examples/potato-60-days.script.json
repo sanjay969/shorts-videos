@@ -1,0 +1,56 @@
+{
+ "voice": "af_heart",
+ "speed": 1.2,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.08,
+ "music": "marimba",
+ "title": "What Happens If You Eat Only Potatoes",
+ "take": "Potatoes keep you alive, but they can't cover everything: you'd survive, not thrive.",
+ "sources": [
+  "TODAY/NBC (2010): Chris Voigt, head of the Washington State Potato Commission, ate about 20 potatoes a day for 60 days (Oct 1 - Nov 29, 2010), only potatoes, seasoning and cooking oil, no butter or sour cream; weight 197 -> 176 lb (21 lb); cholesterol fell 67 points; protest of potatoes being barred from WIC and limited in school meals",
+  "LiveScience: Oct 1 - Nov 29, 2010; consulted a doctor and dietitian first; blood sugar mid-90s, lower than before; an all-potato diet would eventually leave you short of vitamins A, B12 and E, calcium and selenium",
+  "PotatoPro interview (16 Dec 2010): executive director; fasting glucose 104 -> 94 mg/dL; triglycerides down nearly 50%",
+  "Spudman (Nov 2018): '2,200 calories of potatoes a day', 'I lost 21 pounds', cholesterol down 67 points, 'I actually got healthier'"
+ ],
+ "lines": [
+  {
+   "text": "How many potatoes would you need every day to live on nothing else?",
+   "caps": "How many | *potatoes | would you | need | every | *day | to live | on nothing | else?"
+  },
+  {
+   "text": "In 2010, potato boss Chris Voigt tried it for sixty days.",
+   "caps": "In *2010, | potato | boss | Chris | *Voigt | tried it | for *60~sixty | days."
+  },
+  {
+   "text": "No butter, no sour cream. Just spuds, seasoning and a little oil.",
+   "caps": "No | *butter, | no sour | cream. | Just | *spuds, | seasoning | and a | little | oil."
+  },
+  {
+   "text": "So what did sixty days do to him?",
+   "caps": "So | what did | *60~sixty | days | do to | *him?"
+  },
+  {
+   "text": "He lost twenty-one pounds, and his cholesterol dropped sixty-seven points.",
+   "caps": "He lost | *21~twenty-one | pounds, | and his | cholesterol | dropped | *67~sixty-seven | points."
+  },
+  {
+   "text": "The catch? Potatoes lack vitamin A and B12. You'd survive, not thrive.",
+   "caps": "The | *catch? | Potatoes | lack | vitamin | A | and *B12. | You'd | *survive, | not | thrive."
+  },
+  {
+   "text": "Subscribe for tomorrow's what-if.",
+   "caps": "*Subscribe | for | tomorrow's | what-if."
+  },
+  {
+   "text": "So: twenty a day, and his blood work actually improved.",
+   "caps": "So: | *20~twenty | a day, | and his | blood | work | actually | *improved."
+  }
+ ],
+ "capStyle": {
+  "y": 1420,
+  "hi": "#FFC83D",
+  "size": 96,
+  "anim": "bounce"
+ }
+}
