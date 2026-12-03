@@ -1,8 +1,8 @@
 {
-  "written_ist": "2026-12-03 09:40",
-  "run": "morning",
+  "written_ist": "2026-12-03 14:20",
+  "run": "afternoon",
   "for_et_date": "2026-12-03",
-  "note": "Morning plan for ET 3 Dec (the 2:07 PM IST run may refresh it; its version is final). ET 2 Dec had a Part 2 + a trailer, no Part 1, so slot 2 = new true story. No trailer is queued for ET 3 Dec (the USS Arizona long job runs Fri 4 Dec IST and its trailer goes into queue/2026-12-04), so slot 3 = new Part 1 whose Part 2 is slot 2 on ET 4 Dec. Build all 3 slots. Sameness improved on 2 Dec (POV + quote hooks, new covers) - keep rotating: this plan uses 3 NEW hook types (viewer question / sound close-up / document close-up) and 3 new looks.",
+  "note": "FINAL for ET 3 Dec (2:07 PM IST refresh; stats re-run 08:39 UTC). Morning plan kept: nothing in the new data argues against it. Mall Part 2 reached 1,030 public views in 8.1 h (passed its Part 1's 1,013) -> two-parter with a named person + $ number confirmed, so slot 3 stays the McKinley crate Part 1. Spacesuit (space/equipment what-if) stalled at 928 (+7 in 5 h) while body what-ifs (nails 1,230, hiccups 1,061, sleep 1,134) kept climbing -> slot 1 stays a BODY/food what-if (potatoes). Welden trailer 410 at 6.6 h vs Shaffer trailer 715 at the same age -> trailer cover/hook fix (rule 15g) stands for the USS Arizona trailer. Build all 3 slots; no Part 2 owed, no trailer queued for ET 3 Dec.",
   "shorts": [
     {
       "file_slot": 1,
@@ -56,6 +56,7 @@
     "NEW 3 Dec: scripts/yt_upload.py now puts '▶ Part 1: <link>' at the top of every '(Part 2)' description automatically (matching title stem in queue/*/uploaded.json). The Part 2 title MUST be exactly the Part 1 title with '(Part 1)' -> '(Part 2)'.",
     "Long job: push the long before 8:00 PM ET (Welden 9:02 PM, Shaffer 9:05 PM, Flight 19 10:10 PM). Benchmark the scene before the final render, start the final render within 60 min of run start, max 1 restart.",
     "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check 0 DEAD stretches over 1.0 s before the x265 pass.",
-    "Long titles: the last 3 longs all used 'What (Really) Happened to X?' - the USS Arizona long keeps its different, answer-shaped title ('Pearl Harbor's Unknown Sailors Are Getting Their Names Back'); thumbnail layout must differ from the Welden/Shaffer thumbnails."
+    "Long titles: the last 3 longs all used 'What (Really) Happened to X?' - the USS Arizona long keeps its different, answer-shaped title ('Pearl Harbor's Unknown Sailors Are Getting Their Names Back'); thumbnail layout must differ from the Welden/Shaffer thumbnails.",
+    "NEW 3 Dec pm: series slot = body/food/everyday what-ifs (the 3 best series Shorts are all body topics, 1,06-1,23K); space/gear what-ifs (spacesuit 928, stalled after 5 h) only once a week at most."
   ]
 }

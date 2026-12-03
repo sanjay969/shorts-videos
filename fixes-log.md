@@ -56,3 +56,7 @@
 - 2026-12-03 | Last 3 long titles = 'What (Really) Happened to X?'; 4 'no one knows' longs at 3-5 views | videos_public | next long already answer-shaped + different title; fix_rule: different thumbnail layout | pending (check ~5 Dec)
 - 2026-12-03 | 2 Dec sameness fixes (POV/quote hooks, new covers, source tags, varied description endings, variety-log) | queue/2026-12-02/meta.json, variety-log.json | rule 15 working for daily builds | worked
 - 2026-12-03 | Actions scan last 24 h: upload x3, stats x2 all success; ET 2 Dec 3/3 Shorts in slot; no long owed; edits log no errors | actions runs, uploaded.json | nothing to fix | worked
+
+- 2026-12-03 pm (14:07 IST) | Spacesuit what-if stalled at 928 (+7 in 5 h) vs body what-ifs 1,06-1,23K | videos_public 03:40 vs 08:39 UTC | fix_rule in plan: series slot = body/food/everyday what-ifs, space/gear max 1/week | pending (check potatoes Short 4 Dec)
+- 2026-12-03 pm | Welden trailer 410 @6.6 h vs Shaffer trailer 715 | videos_public | rule 15(g) cover fix already set for the USS Arizona trailer; no new rule | pending (check 5 Dec)
+- 2026-12-03 pm | Actions scan last 24 h: uploads x3, stats x3, edits x2 all success; ET 3 Dec build not due yet (3:43 PM IST) | actions runs | nothing to fix | worked

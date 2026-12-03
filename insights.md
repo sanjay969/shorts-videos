@@ -1,4 +1,18 @@
-# Insights — 2026-12-03 (Thu), 9:07 AM IST run (morning; the 2:07 PM IST run refreshes the plan for the ET 3 Dec build)
+# Insights — 2026-12-03 (Thu), 2:07 PM IST run (afternoon refresh — plan/next-build.json is FINAL for the ET 3 Dec build)
+
+## Afternoon update (stats re-run 08:39 UTC 3 Dec; Analytics still ends 30 Nov, so ET 2 Dec Shorts = public views)
+| Published (ET) | Short | Views 03:40 UTC → 08:39 UTC | Verdict |
+|---|---|---|---|
+| 2 Dec 6:01 PM | What Happens If Your Spacesuit Fails | 921 → **928** at 9.6 h (+7) | **≈ median, stalled** (hiccups was 1,045 at 9.6 h) |
+| 2 Dec 7:31 PM | He Hid an Apartment in a Mall for 4 Years (Part 2) | 715 → **1,030** at 8.1 h | **WIN** (already above Part 1's 1,013; best Part 2) |
+| 2 Dec 9:01 PM | 4 PM: She Asked How Far the Trail Went (Welden trailer) | 281 → **410** at 6.6 h | **FLOP for a trailer** (Shaffer trailer 715 at 6.6 h) |
+- Subs public **63** (65 in the morning, −2): unsubs, likely old Hindi-Short subscribers (24–30 Nov Analytics: −8 lost). Welden long still 3 views, no traffic rows.
+- Actions last 24 h: 3 uploads, 3 stats, 2 edits — all success. No real new viewer comments (only our own). No edits needed this run.
+- Plan change: none to topics; added fix_rule "series = body/food what-ifs, space/gear max once a week" (spacesuit stall vs nails/hiccups/sleep).
+
+---
+*(morning analysis below, still valid)*
+
 
 **GROWTH_PLAN.md is the master plan** (read it). Build jobs: follow **plan/next-build.json** + RUNBOOK.md "AUTO-FIX RULES" (15 rules).
 Daily Short mix: 6:00 PM ET = "What Happens If You…" series · 7:30 PM = strange true US story / Part 2 of yesterday's two-parter · 9:00 PM = Part 1 cliffhanger or a long video's trailer Short. (ET 3 Dec: no Part 2 owed, no trailer queued → slot 2 = true story, slot 3 = new Part 1; the USS Arizona trailer lands in queue/2026-12-04.)
