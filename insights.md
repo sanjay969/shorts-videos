@@ -1,81 +1,67 @@
-# Insights — 2026-12-02 (Wed), 2:07 PM IST run (afternoon, FINAL for the ET 2 Dec build)
+# Insights — 2026-12-03 (Thu), 9:07 AM IST run (morning; the 2:07 PM IST run refreshes the plan for the ET 3 Dec build)
 
-## Afternoon update (stats re-run 08:39 UTC 2 Dec, no errors; Analytics still ends 29 Nov, so the 23–29 Nov / 2–29 Nov numbers below are unchanged)
-- **63 subs** (+1 since 03:39 UTC), 42,883 total views.
-- Last night's Shorts at 08:39 UTC (public views): **Hiccups 1,045 at 9.6 h** (flattening, WIN) · **Lightning ranger 954 at 8.1 h** (WIN, 13 likes) · **Mall apartment Part 1 959 at 6.6 h** (WIN — best Part 1 ever, 3.7× Mothman P1 at 389 total; 11 likes, 4 comments incl. "Ai slop"). All three ≈ or above the ~950 median.
-- Welden long aN0zG80NKeA: **2 views at 6.6 h** — longs still not getting traffic; trailer goes up tonight 9 PM ET with long_video_id set.
-- Actions last 24 h: 4 uploads, 3 stats, 2 edit runs — all success. No edit errors. No new real viewer comments to answer (one empty comment on lightning).
-- **New sameness find:** our own channel comments AND the Short descriptions all end with "Could you / Would you …?" — reads like a template. Fix: RUNBOOK rule 15 (f) + fix_rule (rotate endings); channel comments from this job now rotate too.
-- **Credibility fix vs "Ai slop":** RUNBOOK rule 15 (e) + fix_rule — on-screen source tag at the payoff of every true-story / Part 2 Short (meta.json "source_tag").
-- Build plan unchanged (spacesuit what-if / mall Part 2 / Welden trailer); long = USS Arizona unknowns.
+**GROWTH_PLAN.md is the master plan** (read it). Build jobs: follow **plan/next-build.json** + RUNBOOK.md "AUTO-FIX RULES" (15 rules).
+Daily Short mix: 6:00 PM ET = "What Happens If You…" series · 7:30 PM = strange true US story / Part 2 of yesterday's two-parter · 9:00 PM = Part 1 cliffhanger or a long video's trailer Short. (ET 3 Dec: no Part 2 owed, no trailer queued → slot 2 = true story, slot 3 = new Part 1; the USS Arizona trailer lands in queue/2026-12-04.)
 
----
-(Morning analysis, still valid:)
-
-**GROWTH_PLAN.md is the master plan** (read it). Build jobs: follow **plan/next-build.json** + RUNBOOK.md "AUTO-FIX RULES" (now 15 rules).
-Daily Short mix: 6:00 PM ET = "What Happens If You…" series · 7:30 PM = strange true US story / Part 2 of yesterday's two-parter · 9:00 PM = Part 1 cliffhanger or a long video's trailer Short. (ET 2 Dec: slot 2 = Secret Mall Apartment Part 2, slot 3 = Paula Welden trailer, already built.)
-
-**Data source: API ✅** — channel-stats run 03:39 UTC 2 Dec, no errors. **Analytics now reaches 29 Nov**: API "7d" = **23–29 Nov**, "28d" = **2–29 Nov** (Studio's 28-day view runs 2–3 days later). Last night's Shorts judged on public views.
+**Data source: API ✅** — channel-stats run 03:40 UTC 3 Dec, no errors. **Analytics now reaches 30 Nov**: API "7d" = **24–30 Nov**, "28d" = **3–30 Nov** (Studio's 28-day view runs 2–3 days later). Shorts from 1–2 Dec are judged on public views (snapshot 03:40 UTC 3 Dec).
 
 ## Channel snapshot
-- **62 subs** (+5 vs 57 at 08:39 UTC 1 Dec, public count), 42,760 total views.
-- **23–29 Nov: 18,949 views, +28 / −12 subs → 1.5 gained per 1,000 views** (target 2.0; up from 1.2 for 22–28 Nov). 29 Nov alone: +8 / −3 on 3,069 views (best day since 23 Nov).
-- US share: **23–29 Nov 66%** (6,225 of 9,482 top countries) · **2–29 Nov 52%** (17,055 of 32,846; India 10,211 = 31%). Prime-time slots keep pushing US up.
-- Traffic 23–29 Nov: Shorts feed 11,397 (96%), Search 315, channel page 74, other YT 49, subscriber feed 21, external 19.
-- Median Short (last 10 ≥24 h, public) ≈ **940**.
+- **65 subs** (+3 vs 62 at 03:39 UTC 2 Dec, public count), 45,974 total views.
+- **24–30 Nov: 16,760 views, +26 / −8 subs → 1.6 gained per 1,000 views** (target 2.0; 1.5 for 23–29 Nov). 30 Nov alone: +6 / −0 on 3,324 views.
+- US share: **24–30 Nov 68%** (7,566 of 11,157 top-10 countries; Philippines 1,310 = 12%, new #2) · **3–30 Nov 55%** (19,616 of 35,863; India 10,267 = 29%, shrinking as the old Hindi Shorts age out). 28-day target 55% by 31 Dec is reached now.
+- Traffic 24–30 Nov: Shorts feed 13,095 (96%), Search 342, channel page 111, other YT 50, subscriber feed 17, external 15, playlist 2.
+- Median Short (last 10 that are ≥24 h old, public) ≈ **990**.
 
-## WIN / FLOP — Shorts from the last 3 days (public views at 03:39 UTC 2 Dec; times ET)
-| Published (ET) | Short | Len | Views | Avg view % (23–29 Nov) | Verdict |
+## WIN / FLOP — Shorts from the last 3 days (public views at 03:40 UTC 3 Dec; times ET)
+| Published (ET) | Short | Len | Views | Avg view % (24–30 Nov) | Verdict |
 |---|---|---|---|---|---|
-| 1 Dec 6:02 PM | What Happens If You Hiccup for 68 Years | 27.0 s | **1,021 in 4.6 h** | n/a yet | **WIN** (= nails/sleep pace) |
-| 1 Dec 7:32 PM | Lightning Hit This Ranger 7 Times | 27.9 s | **726 in 3.1 h** | n/a | **WIN pace** (Mothman P2 697 at the same age) |
-| 1 Dec 9:01 PM | He Hid an Apartment in a Mall for 4 Years (Part 1) | 27.6 s | **721 in 1.6 h** | n/a | **WIN pace** — best Part 1 / 9 PM start ever (Mothman P1 160 at 3.2 h, Shaffer trailer 211 at 1.6 h). One comment: "Ai slop". |
-| 30 Nov 6:01 PM | What Happens If You Never Cut Your Nails | 27 s | 1,198 (33 h) | n/a | **WIN** (flat ~1.2K) |
-| 30 Nov 7:32 PM | It Chased Their Car at 100 MPH (Part 2) | 28 s | 985 (32 h) | n/a | **WIN** (2.6× Part 1) |
-| 30 Nov 9:01 PM | He Rode Up at 1:15 AM. No Camera Saw Him Leave (trailer) | 29 s | 909 (30.6 h) | n/a | ≈ median (best trailer) — long still 3 views |
-| 29 Nov 6:01 PM | What Happens If You Don't Sleep for 11 Days | 29 s | 1,138 | **66.0%** | WIN |
-| 29 Nov 7:31 PM | It Chased Their Car at 100 MPH (Part 1) | 29 s | 385 | 58.1% | FLOP |
-| 29 Nov 9:01 PM | Flight 19: His Students Begged Him to Fly West (trailer) | 22 s | 546 | 59.0% | FLOP |
-Timing: all 3 Shorts in slot (6:02 / 7:32 / 9:01 PM ET, 90 min apart ✅). **Long (Welden) uploaded 9:02 PM ET — 1 min after the trailer slot and an hour past the 8:15 PM target (rule 8, third miss in 4 longs).**
+| 2 Dec 6:01 PM | What Happens If Your Spacesuit Fails | 26 s | **921 in 4.6 h** (16 likes) | n/a yet | **WIN pace** (hiccups 1,021 at 4.6 h) |
+| 2 Dec 7:31 PM | He Hid an Apartment in a Mall for 4 Years (Part 2) | 27.3 s | **715 in 3.1 h** (19 likes) | n/a | **WIN pace** (lightning 726, Mothman P2 697 at the same age; best like rate) |
+| 2 Dec 9:01 PM | 4 PM: She Asked How Far the Trail Went (Welden trailer) | 22 s | **281 in 1.6 h** | n/a | **WIN pace for a trailer** (Shaffer trailer 211 at 1.6 h → 981 now) |
+| 1 Dec 6:02 PM | What Happens If You Hiccup for 68 Years | 27 s | 1,057 (28.6 h) | n/a | WIN |
+| 1 Dec 7:32 PM | Lightning Hit This Ranger 7 Times | 27.9 s | 983 (27.1 h) | n/a | ≈ median |
+| 1 Dec 9:01 PM | He Hid an Apartment in a Mall for 4 Years (Part 1) | 27.6 s | 1,010 (25.6 h) | n/a | **WIN** (best Part 1 ever; 2.6× Mothman P1) |
+| 30 Nov 6:01 PM | What Happens If You Never Cut Your Nails | 27 s | 1,230 | **75.8%** | **WIN** (best series retention) |
+| 30 Nov 7:32 PM | It Chased Their Car at 100 MPH (Part 2) | 28 s | 999 | **68.2%** | WIN |
+| 30 Nov 9:01 PM | He Rode Up at 1:15 AM. No Camera Saw Him Leave (trailer) | 29 s | 981 | 56.5% | ≈ median, low retention |
+Timing: all 3 Shorts of ET 2 Dec in slot (6:01 / 7:31 / 9:01 PM ET, 90 min apart ✅). No long owed on ET 2 Dec.
 
 ## Longs
-Welden aN0zG80NKeA 0 views at 1.6 h · Shaffer 3 views in 3 days (0 from the trailer's 909 viewers, even with the trailer comment) · Flight 19 4 · D.B. Cooper 3. Long traffic is only channel page/subscriber/1-2 search. "No one knows" longs are not working → next long is an answer-shaped, news-dated long (USS Arizona unknowns, Pearl Harbor 85th on 7 Dec).
+Welden aN0zG80NKeA **3 views in 25 h** (no traffic rows yet) · Shaffer 3 · Flight 19 5 · D.B. Cooper 3. Traffic is only channel page / subscriber / 1–3 search; zero from Shorts even though the Shaffer trailer reached 981. Four "no one knows" longs in a row failed the 7-day check → topic type changes (GROWTH_PLAN Pillar 3): next long is the answer-shaped, news-dated USS Arizona unknowns (Pearl Harbor 85th on Mon 7 Dec).
 
 ## What wins vs flops
-- Body what-if keeps winning every night (sleep 1,138 / 66%, nails 1,198, hiccups 1,021 in 4.6 h) but every one flattens at ~1.1–1.2K → views per Short are capped by the first push; subs/1K (1.5) is the lever.
-- Two-parters work when Part 1 is a real named person + number (mall P1 721 in 1.6 h vs Mothman creature P1 160 at 3.2 h — rule 13 confirmed).
-- Retention 23–29 Nov keeps the rule-9 split: answer stories 63–66% vs "no one knows" 48–59%.
+- Series what-if = the most reliable slot every night (nails 1,230 / 75.8%, sleep 1,134 / 66%, hiccups 1,057, spacesuit on pace) but all flatten at ~1.0–1.2K.
+- Two-parters work when Part 1 is a real named person + number: mall P1 1,010 → mall P2 715 in 3 h with the highest like rate (19). Part 2 viewers flow back to Part 1 (Mothman P1 245 → 390).
+- Trailers bring views (Shaffer trailer 981) but their retention is the lowest (56.5%, Flight 19 63%) and they send ~0 viewers to the long.
+- Answer stories keep beating "no one knows" on retention (68–76% vs 48–57%), rule 9 stands.
 
-## SAMENESS CHECK (monetization risk) — ❌ PROBLEM
-- **Hooks:** 9 of 9 Shorts (29 Nov–1 Dec) open with the same sentence shape "<Person> did <extreme thing>, and <twist>." ("An Iowa farmer hiccuped for 68 years, and it all started with a hog" / "Lightning hit one Virginia ranger 7 times, and he survived every one" / "Two couples floored it to 100 mph, and the thing kept up"…).
-- **Covers:** 7 of 7 = 2-line caps text at the top + centered stick figure; 5 of 7 have the red hand-drawn circle.
-- **Titles:** slot-3 titles opened "He …" 3 times in 4 days; descriptions all end in "Could you / Would you …?".
-- **Logging:** variety-log.json "shorts" is empty and no Short meta.json from 29 Nov–1 Dec has "variety".
-- **Viewer signal:** "Ai slop" comment on the mall Part 1 (2 Dec 02:07 UTC).
-- **Fix:** RUNBOOK rule 15 (variety logging + rotation of hook/cover/palette/music + one original "take" line) and 4 new fix_rules; today's two Shorts get a first-person POV hook (space vacuum) and a dialogue hook (mall Part 2), with covers moved off the top/center template and no red circle.
-- Longs OK: Welden = investigation clue-by-clue, Shaffer = CCTV timeline; next long hint = family-first, dawn harbor, no map/evidence board.
+## SAMENESS CHECK (monetization risk) — 🟡 IMPROVING, 1 open problem
+- ✅ 2 Dec Shorts broke the template: hooks = second-person POV (spacesuit), dialogue quote (mall P2), clock-time fact (trailer); covers = POV timer no character / one word mid-left / top caps; descriptions end extra fact / verdict / long pointer; source tags + take lines added; variety logged for the 2 daily-build Shorts.
+- ❌ **Trailer covers from the long job** (Flight 19, Shaffer, Welden) all = 2-line caps at the top + centered standing figure, and the Welden trailer's variety used a different schema and was missing from variety-log.json (backfilled). Fix: RUNBOOK rule 15 (g) + fix_rule for the USS Arizona trailer.
+- ❌ (longs) the last 3 long titles all "What (Really) Happened to X?" — the next long already has a different, answer-shaped title; fix_rule asks for a different thumbnail layout too.
+- Watch: the mall Part 2 reused the Part 1 room and character (expected for a two-parter, fine).
 
 ## Rules for the next build (also in plan/next-build.json fix_rules)
-1. **Break the template:** no "<Person> did X, and Y." opener on the next 3 Shorts; rotate POV / quote / question / myth-vs-truth / close-up; no red circle on the next 3 covers; 3 different title formulas per day.
-2. **Log variety** in meta.json + variety-log.json for every Short (hard requirement, checked every run).
-3. **One original take line** per Short (why it matters / verdict), not a fact recital.
-4. Slots 1–2 = stories with an answer; Part 1 = real named American + number; Part 2 opens on its own strongest fact.
-5. Hard cap 28 s (aim ~24 s); complete last line; sign-off "Subscribe for one strange true story every night".
+1. **3 new hook types today:** viewer question (potatoes) / sound close-up (molasses rivets) / document close-up (shipping label) — none repeats the last 3.
+2. **Log variety for every Short incl. the long job's trailer**, same schema, appended to variety-log.json.
+3. **Part 2 title = Part 1 title with "(Part 2)"** — the uploader now links Part 1 automatically.
+4. Take line + on-screen source tag on every true-story / Part Short; 3 title formulas per day; no "He …" opener.
+5. Hard cap 28 s (aim ~24 s); complete last line; the right sign-off per slot.
 
 Baseline kept: US audience, English only (American voice, units), one niche (curiosity / what-if / mystery), on-niche hashtags (mystery → #mystery #unsolved; science → #science #whatif; true story → #truestory #history, + #shorts), title <50 chars with a curiosity gap, 20–28 s looping Shorts (picture returns to the cover framing), payoff back to the start, one sign-off "Subscribe for one strange true story every night", one Short at a time at 6:00 / 7:30 / 9:00 PM ET, every long linked from its trailer Short, every video varied in hook type / structure / look so the channel never looks template-made. Never flush a backlog.
 
-## Build plan for ET 2 Dec (plan/next-build.json)
-1. series — **What Happens If Your Spacesuit Fails** (Jim LeBlanc, NASA Houston vacuum chamber, 14 Dec 1966, ~14 s conscious) — first-person POV countdown, dark blue chamber, cover text bottom.
-2. part 2 — **He Hid an Apartment in a Mall for 4 Years (Part 2)** — guard-quote cold open, warm room + flashlight, one-word cover "CAUGHT".
-3. trailer — **4 PM: She Asked How Far the Trail Went** (already built; long_video_id aN0zG80NKeA set).
-Long (next long job, Fri 4 Dec IST): **Pearl Harbor's Unknown Sailors Are Getting Their Names Back** (USS Arizona unknowns, DPAA disinterment 2026; search "uss arizona unknowns identified").
+## Build plan for ET 3 Dec (plan/next-build.json)
+1. series — **What Happens If You Eat Only Potatoes** (Chris Voigt, Washington State Potato Commission, 20 a day for 60 days, 2010) — viewer-question hook, Day 1→60 diary, daylight kitchen top-down, marimba.
+2. true story — **What Killed 21 People in Boston in 1919?** (Great Molasses Flood) — rivet-pop sound hook, minute-by-minute clock, sepia harbor, brass + ticking.
+3. part 1 — **$550 to Fly Home in a Wooden Crate (Part 1)** (Charles McKinley, NY → Dallas, Sept 2003) — shipping-label close-up, cargo-hold amber, cliffhanger at his parents' door; Part 2 = ET 4 Dec slot 2.
+Long (next long job, Fri 4 Dec IST): **Pearl Harbor's Unknown Sailors Are Getting Their Names Back** (search "uss arizona unknowns identified").
 
 ## Topic ideas (ranked, not in topics-done / long-topics-done)
-1. series — What Happens If Your Spacesuit Fails · "Houston, 1966. My suit just lost its air, and I have about fourteen seconds left." (today)
-2. true story (3 Dec, Pearl Harbor week) — "They Were Buried as 'Unknown' for 85 Years" · "Is this sailor's name finally coming home?" — USS Arizona unknowns being identified by DNA.
-3. series (3 Dec) — What Happens If You Eat Only Potatoes for 60 Days · myth-vs-truth: "Everyone told him he'd get sick. His blood test said otherwise." (Chris Voigt, Washington State Potato Commission, 2010).
-4. part 1 — "$550 to Ship Himself Across America (Part 1)" · second-person: "You're folded inside a wooden crate in a cargo plane…" (Charles McKinley, New York → Dallas, 2003; Part 2 = the crate opened at his parents' door, charges).
-5. true story — "A 25-Foot Wave of Molasses Hit Boston" · sound/object hook: the rivets popping (Great Molasses Flood, 1919, 21 dead; answer: bad tank, first class-action-style accountability).
-6. long backup — "What Happened to the Yuba County Five?" (California, Feb 1978; search "yuba county five").
+1. series — What Happens If You Eat Only Potatoes · "How many potatoes would you have to eat every day to stay alive on nothing else?" (today)
+2. true story — What Killed 21 People in Boston in 1919? · "Pop. Pop. Pop. Rivets were firing out of a tank like bullets…" (today)
+3. part 1 — $550 to Fly Home in a Wooden Crate (Part 1) · "The shipping label said 'computer and clothes.'" (today; Part 2 tomorrow)
+4. series (backup, December hook) — What Happens If You Freeze Solid · "Her skin was too hard for a needle." (Jean Hilliard, Lengby, Minnesota, 20 Dec 1980, found frozen at −22 °F and recovered)
+5. true story (backup) — The 1904 Olympic Marathon Was a Disaster · "One runner was fed rat poison to keep going — and he won." (St. Louis Olympics, Thomas Hicks, strychnine + brandy; Fred Lorz rode in a car)
+6. long backups — "Who Was the Lady of the Dunes?" (Provincetown, Massachusetts, 1974; named Ruth Marie Terry by the FBI in 2022 — answer-shaped, search "lady of the dunes identified") · "What Happened to the Yuba County Five?" (California, Feb 1978).
 
-Sources for trends: nps.gov National Pearl Harbor Remembrance Day; militarytimes.com (24 Apr 2026) and stripes.com (6 Nov 2026) on the USS Arizona unknowns disinterment; nationalww2museum.org.
+Sources for trends: cbsnews.com (Chris Voigt ends potato-only diet), today.com (60 days of nothing but spuds), spokesman.com (28 Nov 2010), cbsnews.com + deseret.com (10 Sep 2003, man ships himself in crate), nbcnews.com, nps.gov National Pearl Harbor Remembrance Day, wikipedia Portal:United States/Anniversaries/December.

@@ -1,38 +1,38 @@
 {
-  "written_ist": "2026-12-02 14:20",
-  "run": "afternoon",
-  "for_et_date": "2026-12-02",
-  "note": "FINAL afternoon plan for ET 2 Dec (2:07 PM IST run). Morning plan confirmed: stats re-run 08:39 UTC 2 Dec, Analytics still ends 29 Nov, public views at 08:39 UTC back every pick (mall Part 1 959 views in 6.6 h = best Part 1 ever, so Part 2 tonight; hiccups 1,045, lightning 954). queue/2026-12-02/ already holds slot 3 = Paula Welden trailer (long_video_id aN0zG80NKeA). Build slots 1 and 2 only. BIGGEST CHANGE = variety + credibility: follow each variety_hint exactly and add the on-screen source line (new fix_rule).",
+  "written_ist": "2026-12-03 09:40",
+  "run": "morning",
+  "for_et_date": "2026-12-03",
+  "note": "Morning plan for ET 3 Dec (the 2:07 PM IST run may refresh it; its version is final). ET 2 Dec had a Part 2 + a trailer, no Part 1, so slot 2 = new true story. No trailer is queued for ET 3 Dec (the USS Arizona long job runs Fri 4 Dec IST and its trailer goes into queue/2026-12-04), so slot 3 = new Part 1 whose Part 2 is slot 2 on ET 4 Dec. Build all 3 slots. Sameness improved on 2 Dec (POV + quote hooks, new covers) - keep rotating: this plan uses 3 NEW hook types (viewer question / sound close-up / document close-up) and 3 new looks.",
   "shorts": [
     {
       "file_slot": 1,
       "slot": "series",
-      "topic": "What happens if you're exposed to space vacuum: NASA technician Jim LeBlanc, 14 Dec 1966, Manned Spacecraft Center (Houston), vacuum chamber test of an Apollo-era suit; his pressure hose came loose and the suit lost pressure. He stayed conscious about 12-15 s; his last memory was feeling the saliva on his tongue start to bubble/boil. Chamber was repressurized in ~30 s (to half-atmosphere within seconds), he woke up, survived with no lasting injury (ear pain). The answer: the body survives ~15 s of consciousness and roughly a minute or so with fast rescue; blood does not boil inside you because skin and vessels hold pressure. Re-verify every number (NASA oral history / NASA JSC, Smithsonian/Air & Space, Wired).",
-      "title": "What Happens If Your Spacesuit Fails",
-      "hook": "Houston, 1966. My suit just lost its air, and I have about fourteen seconds left.",
-      "cover_text": "14 SECONDS",
-      "variety_hint": "Hook type = FIRST-PERSON POV cold open (Jim speaking, present tense) — NOT the 'X did Y, and Z' fact sentence used by the last 9 Shorts. Structure = countdown 14 -> 0 on screen, then the answer. Look = dark steel-blue chamber at night, cold white light, no green grass; cover text at the BOTTOM third, single line, no red hand-drawn circle; first-person camera (we see gloves/visor edge). Music = low pulsing drone, no upbeat sting.",
-      "why": "Body what-if is the most reliable slot: hiccups 1,021 public views at 4.6 h (1 Dec 6:02 PM ET), same pace as nails 1,058 and sleep 1,127; sleep 11 days held 66.0% avg view (23-29 Nov Analytics). New body part + a real named American + a number + a clear answer (rules 4, 9, 13)."
+      "topic": "What happens if you eat only potatoes: Chris Voigt, executive director of the Washington State Potato Commission, ate nothing but potatoes (about 20 a day, ~2,200 calories, little or no oil/toppings) for 60 days, 1 Oct - 29 Nov 2010, to prove potatoes are nutritious (protest vs their removal from a federal school-meal/WIC list). Result: lost about 21 lb, blood tests improved (cholesterol and glucose down) - doctor-supervised. Answer: you can survive a while because potatoes carry protein, potassium, vitamin C, but it's not a complete diet (no B12, low calcium/fat) - and boredom was the hardest part. Re-verify every number (CBS News, Today/NBC, Spokesman-Review 28 Nov 2010, potatopro).",
+      "title": "What Happens If You Eat Only Potatoes",
+      "hook": "How many potatoes would you have to eat every single day to stay alive on nothing else?",
+      "cover_text": "20 A DAY",
+      "variety_hint": "Hook type = VIEWER QUESTION (not POV, not a quote - the last two Shorts used those). Structure = day-counter diary: DAY 1 -> DAY 60 chips, weigh-in + blood-test card at the end, then the answer + take. Look = bright daylight farm kitchen, warm yellow/brown palette, opens TOP-DOWN on a table piled with 20 potatoes; cover = text on the LEFT side, potato pile, no standing character, no circle. Music = light plucky marimba (no drone - the spacesuit used a drone). Captions: a new highlight color (warm yellow, not cyan). Description ending = a verdict line.",
+      "why": "Body/food what-if is the safest slot: nails 1,230 public views and 75.8% avg view (24-30 Nov Analytics, best series retention), hiccups 1,057, spacesuit 921 at 4.6 h (2 Dec 6:02 PM ET, ~ median pace). A real named American + a number + a clear answer (rules 4, 9, 13)."
     },
     {
       "file_slot": 2,
-      "slot": "part 2",
-      "topic": "Secret Mall Apartment Part 2 — follow queue/2026-12-01/meta.json part2_plan exactly: Oct 2007 Providence Place security found the hidden apartment in the parking garage, Michael Townsend charged with misdemeanor trespassing, six months' probation, banned from the mall; later the documentary 'Secret Mall Apartment'. End on a complete line back to the apartment. Re-verify (Brown Daily Herald Oct 2007, NPR Oct 4 2007, 99% Invisible ep 621).",
-      "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
-      "hook": "\"Sir, is this your apartment?\" Mall security had just found a living room inside their own parking garage.",
-      "cover_text": "CAUGHT",
-      "variety_hint": "Hook type = DIALOGUE / QUOTE cold open (the guard's line on screen + voiced) — not a fact sentence. Structure = rewind: start at the knock, flash back 'Yesterday:' in one line, then consequences. Look = warm indoor living-room palette with a security flashlight beam; cover = ONE word, left-aligned, no circle; open on a door/close-up, not the standing character. Music = light suspense pluck, drop out on 'charged'.",
-      "why": "Rule 3 CONFIRMED: Part 2 with a stand-alone opener beat Part 1 4x (Mothman Part 2 985 public vs Part 1 385). Mall Part 1 = 721 public views in 1.6 h (2 Dec 02:01 UTC upload) — fastest Part 1 ever (Mothman P1 160 at 3.2 h), so the audience is waiting for the payoff. Afternoon update: Part 1 reached 959 public views at 6.6 h (08:39 UTC 2 Dec), 11 likes, 4 comments incl. 'Ai slop' -> Part 2 must look hand-made and sourced."
+      "slot": "true story",
+      "topic": "Great Molasses Flood, Boston North End, 15 Jan 1919 ~12:40 PM: a 50-ft steel tank of the Purity Distilling / United States Industrial Alcohol (USIA) company burst, sending ~2.3 million gallons of molasses in a wave up to ~25 ft high at ~35 mph; 21 dead, ~150 injured. Witnesses described the rivets popping like machine-gun fire. Answer: the tank was badly built (thin steel, never properly tested, it leaked so badly it was painted brown), a court auditor found USIA liable after years of hearings (about $628,000 paid), and Massachusetts then required engineers to sign off on such structures. Molasses got deadlier as it cooled in the cold air (thickened, trapped people). Re-verify (Massachusetts Historical Society, Boston Globe, Smithsonian, Stephen Puleo's 'Dark Tide').",
+      "title": "What Killed 21 People in Boston in 1919?",
+      "hook": "Pop. Pop. Pop. Rivets were firing out of a tank like bullets, and inside it sat two million gallons of molasses.",
+      "cover_text": "25-FOOT WAVE",
+      "variety_hint": "Hook type = SOUND / OBJECT CLOSE-UP (rivets popping on a steel seam, sound first, black frame for 0.3 s). Structure = minute-by-minute clock chips (12:40 PM -> 12:41 -> after) then the cause and the court verdict. Look = cold sepia/brown winter 1919 harbor, high drone angle down the street; cover = text in the BOTTOM third, the tank silhouette with the brown wave, no character close-up, no red circle. Music = low brass hits + ticking, drop out at the burst. Take line = 'It took a flood of molasses to make someone sign off on the steel.' Source tag at payoff (e.g. 'Source: Massachusetts Historical Society'). Description ending = an extra fact.",
+      "why": "Answer stories hold retention (Mothman Part 2 68.2% and Black Friday 92.9% vs 'no one knows' 48-57%, rule 9); true-story slot keeps ~950-1,000 (lightning 983, mall P1 1,010 public). A famous-but-not-overdone US disaster with a clear cause and a strange image = curiosity without a 'nobody knows' ending. Question title = a different formula from slots 1 and 3."
     },
     {
       "file_slot": 3,
-      "slot": "trailer",
-      "topic": "ALREADY BUILT by the long job: queue/2026-12-02/3-welden-trailer.mp4. Do not rebuild.",
-      "title": "4 PM: She Asked How Far the Trail Went",
-      "hook": "At four PM, a girl in a red parka asked hikers how far this trail went.",
-      "cover_text": "RED PARKA. GONE.",
-      "variety_hint": "already built (low front angle, red-parka figure, calendar tag) — leave as is",
-      "why": "Trailer for the live long aN0zG80NKeA (The Bennington Triangle: What Happened to Paula Welden?). long_video_id now set so the description links the right long."
+      "slot": "part 1",
+      "topic": "Charles McKinley, 25, a shipping clerk in New York, mailed himself to his parents' home near Dallas in a wooden crate in September 2003 (a co-worker's company shipping account, about $550, labeled as computer/clothes), riding ~15 hours in cargo holds through several airports. Part 1 ends when the crate arrives at his parents' door in DeSoto, Texas and the delivery driver sees eyes through the slats - cliffhanger: 'what happened when the box opened?'. Part 2 (ET 4 Dec slot 2) = he pops out, the driver calls police, FBI/TSA probe, charges (stowaway / federal), outcome and the security change. Write part2_plan in meta.json. Re-verify every fact incl. city, cost, hours and the outcome (CBS News Sept 2003, Deseret News 10 Sep 2003, NBC News, Lawrence Journal-World).",
+      "title": "$550 to Fly Home in a Wooden Crate (Part 1)",
+      "hook": "The shipping label said 'computer and clothes.' Inside the crate, a 25-year-old man was holding his breath.",
+      "cover_text": "$550. ONE CRATE.",
+      "variety_hint": "Hook type = DOCUMENT CLOSE-UP (the shipping label filling the frame, then pull back to the crate). Structure = 3 legs of the trip with an airport-code route line (NYC -> ... -> DFW) and an hour counter, ending on the driver's eyes at the slats (cliffhanger). Look = dark cargo hold, amber cargo lights, handheld sway; cover = the crate close-up with stencil text centered on the wood, no standing character, no circle. Music = no bed at first (engine hum + wood creak), low pulse only from the 2nd leg. End line: 'Part 2 tomorrow. Subscribe so you don't miss it.' Description ending = 'Part 2 tomorrow at 7:30 PM ET' pointer.",
+      "why": "Part 1 with ONE real named American + a $ number is the best Part 1 type: mall P1 1,010 public views (best Part 1 ever) vs Mothman creature P1 390 (rule 13); Part 2s then beat Part 1 (Mothman P2 999, mall P2 715 in 3.1 h, 19 likes). Title avoids the 'He ...' opener (rule 4)."
     }
   ],
   "long": {
@@ -43,18 +43,19 @@
     "why": "85th Pearl Harbor anniversary is Mon 7 Dec 2026 (next long job Fri 4 Dec IST = ET 3 Dec evening) and the disinterment is live US news, so search demand rises this week. Longs on 'no one knows' cases keep getting ~0 (Shaffer 3 views in 3 days, Flight 19 4, D.B. Cooper 3; traffic only channel page/subscriber) — test an answer-shaped, news-driven long. Backup long: Yuba County Five (California, Feb 1978), search 'yuba county five'."
   },
   "fix_rules": [
-    "HARD CAP 28.0 s for every Short, target 22-27 s (1 Dec Shorts ran 27.0 / 27.9 / 27.6 s: OK, but aim for ~24 s). Cut words, not the sign-off.",
-    "Every Short ends with the spoken sign-off 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if'; Part 1: 'Part 2 tomorrow. Subscribe so you don't miss it.'). Last spoken line = complete sentence + ~0.6 s breath; every question the script asks is answered (Part 1 excepted). Never say 'Follow'.",
-    "Write \"slot\" AND \"variety\" into every meta.json entry, and APPEND the same variety object to variety-log.json \"shorts\" (date, file, title, hook_type, structure, opening_shot, palette, music, captions, transitions, length_s, cover_layout, delivery). 2 Dec check: variety-log.json shorts = 0 entries and none of the 9 Shorts from 29 Nov-1 Dec has a variety field.",
-    "NEW 2 Dec (sameness, RUNBOOK rule 15): the last 9 Shorts all opened with the same sentence shape '<Person> did <extreme thing>, and <twist>.' Next 3 Shorts may NOT use it. Rotate hook types: first-person POV / dialogue-quote / question to the viewer / myth-vs-truth / sound or object close-up / 'you' second-person scene. No hook type twice in a row.",
-    "NEW 2 Dec (cover sameness): 7 of the last 7 covers = 2-line caps text at the top, centered stick figure, 5 of 7 with a red hand-drawn circle. Next builds: no red circle on the next 3 covers; move text (bottom third / left side / one word); at least one cover without the standing character (object or place close-up).",
-    "NEW 2 Dec (title sameness): slot-3 titles started with 'He ...' 3 times in 4 days. The 3 titles of one day must use 3 different formulas (What Happens If / quote or clock-time / number + noun / question). Avoid 'He ...' openers on 3 Dec.",
-    "NEW 2 Dec ('Ai slop' comment on the mall Part 1): add one ORIGINAL TAKE line per Short (why this matters / what it says about people / our verdict) — not a pure fact recital — and write it in script.json as \"take\". Vary sentence length; no two Shorts in a row share the same closing sentence rhythm.",
-    "Slots 1-2 = stories WITH an answer (RUNBOOK rule 9). 'No one knows' only for longs, trailers, Part 1.",
-    "Part 2: first 1.5 s = strongest stand-alone fact (today: the guard's line), then a one-line 'Yesterday:' recap, then payoff.",
-    "Long job: push the long before 8:00 PM ET. 2 Dec Welden long uploaded 9:02 PM ET (02:02:57 UTC), 1 minute after the 9:01 PM trailer slot — third miss in 4 longs. Start the final render within 60 min of run start; port the instanced-trees + '&shadow=1024&nobokeh=1' settings into kit before rendering; never more than 1 render restart.",
-    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check must show 0 DEAD stretches over 1.0 s before the x265 pass (Welden master had ~30).",
-    "NEW 2 Dec afternoon (credibility vs the 'Ai slop' comment on mall Part 1): every true-story / Part 2 Short shows ONE small on-screen source tag for 2-3 s at the payoff (e.g. 'Source: NPR, Oct 2007'), uses at least one real date/place detail spoken in the narrator's own words, and keeps the original take line. Series Shorts: on-screen 'NASA oral history' style tag for the key number. Write the source into meta.json \"source_tag\".",
-    "NEW 2 Dec afternoon (description sameness): descriptions may NOT all end with a 'Could you / Would you ...?' question. Rotate endings: one fact you didn't hear in the video / a verdict line / a question / a 'Part 2 at 7:30 PM ET' pointer. No ending type twice in a row."
+    "HARD CAP 28.0 s for every Short, target 22-27 s (aim ~24 s). 2 Dec: 25.98 / 27.33 / 22.13 s OK. Cut words, not the sign-off.",
+    "Sign-off spoken: 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if'; Part 1: 'Part 2 tomorrow. Subscribe so you don't miss it.'). Last line complete + ~0.6 s breath; every question answered (Part 1 excepted). Never 'Follow'.",
+    "Every Short meta.json entry carries 'slot' + 'variety' {hook_type, structure, opening_shot, palette, music, captions, transitions, length_s, cover_layout, delivery} and the SAME object is appended to variety-log.json 'shorts' - this includes the trailer Short written by the LONG job (3 Dec: the Welden trailer used a different schema and was not in variety-log; backfilled).",
+    "Variety (RUNBOOK rule 15): the last 3 hook types were second-person POV, dialogue quote, clock-time fact sentence -> today use viewer question / sound close-up / document close-up as in the variety_hints. No hook type, palette, music mood or cover layout 3 Shorts in a row.",
+    "NEW 3 Dec (trailer covers): the last 3 trailer covers from the long job (Flight 19, Shaffer, Welden) all = 2-line caps text at the TOP + centered standing figure. Next trailer (USS Arizona, queue/2026-12-04): object/place cover (e.g. the memorial at dawn or a dog tag), text bottom or side, no standing figure.",
+    "The 3 titles of one ET day use 3 different formulas (today: What Happens If / question / $ number + noun). No 'He ...' opener.",
+    "One original 'take' line per Short in script.json 'take' (verdict / why it matters), and one small on-screen source tag for 2-3 s at the payoff of every true-story / Part 1 / Part 2 Short (meta.json 'source_tag'). 2 Dec builds did this - keep it.",
+    "Descriptions rotate their ending (extra fact / verdict / question / Part-2 pointer) - 2 Dec did extra fact / verdict / long pointer; today = verdict / extra fact / Part-2 pointer.",
+    "Slots 1-2 = stories WITH an answer (rule 9). 'No one knows' only for longs, trailers, Part 1.",
+    "Part 1 writes 'part2_plan' into meta.json (the facts and the stand-alone opener for tomorrow's Part 2). Part 2 opens on its strongest stand-alone fact, then a one-line 'Yesterday:' recap.",
+    "NEW 3 Dec: scripts/yt_upload.py now puts '▶ Part 1: <link>' at the top of every '(Part 2)' description automatically (matching title stem in queue/*/uploaded.json). The Part 2 title MUST be exactly the Part 1 title with '(Part 1)' -> '(Part 2)'.",
+    "Long job: push the long before 8:00 PM ET (Welden 9:02 PM, Shaffer 9:05 PM, Flight 19 10:10 PM). Benchmark the scene before the final render, start the final render within 60 min of run start, max 1 restart.",
+    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check 0 DEAD stretches over 1.0 s before the x265 pass.",
+    "Long titles: the last 3 longs all used 'What (Really) Happened to X?' - the USS Arizona long keeps its different, answer-shaped title ('Pearl Harbor's Unknown Sailors Are Getting Their Names Back'); thumbnail layout must differ from the Welden/Shaffer thumbnails."
   ]
 }

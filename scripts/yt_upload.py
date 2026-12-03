@@ -148,8 +148,21 @@ def latest_long_url():
     return arr[-1]['url'] if arr else None
 
 
+def part1_url(title):
+    """'X (Part 2)' -> URL of the already-uploaded 'X (Part 1)' from any queue/*/uploaded.json, else None."""
+    import glob
+    if '(part 2)' not in (title or '').lower(): return None
+    want = norm(title.lower().replace('(part 2)', '(part 1)'))
+    for p in sorted(glob.glob(os.path.join(ROOT, 'queue', '*', 'uploaded.json')), reverse=True):
+        for r in load(p, []):
+            if norm(r.get('title')) == want and r.get('video_id'): return f"https://youtu.be/{r['video_id']}"
+    return None
+
+
 def short_description(m):
     d = m.get('description', '').rstrip()
+    p1 = part1_url(m.get('title'))                 # 3 Dec 2026: Part 2 links its Part 1 at upload (was a manual edit every day)
+    if p1 and p1 not in d: d = f'▶ Part 1: {p1}\n\n' + d
     if '#shorts' not in d.lower(): d += ' #shorts'
     # A trailer / topic Short links to ITS own long (meta "long_video_id"), else to the newest long.
     lu = f"https://www.youtube.com/watch?v={m['long_video_id']}" if m.get('long_video_id') else latest_long_url()
