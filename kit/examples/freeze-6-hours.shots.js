@@ -3,7 +3,10 @@
 import * as THREE from 'three';
 import { ctx, clamp, lerp, eo, eio, eob, rnd } from './core/lib.js';
 import { L, Wd } from './core/timing.js';
-import { Toon, INK } from './core/toon.js';
+import { INK } from './core/toon.js';
+import { Actor, CAST, soft } from './actor3d.js';
+import { ellipsoid, capsule, smin, rbox } from './core/sdf.js';
+import { roundCar } from './actor3d.js';
 import * as WD from './core/world.js';
 import * as WN from './core/winter.js';
 import { V3, blink, talk, makeShoot, mark, speedLines } from './jh.js';
@@ -21,33 +24,33 @@ export function buildShots(E) {
   const W = (w, l) => Wd(w, l);
   const { shoot, cam } = makeShoot(E);
   const br = (t) => Math.sin(t * 2.3) * 3;
-  const jeanLook = () => ({ body: '#D8584A', hat: 'beanie', hatCol: '#F2C230', neck: 'scarf', neckCol: '#3C6FB6', extra: ['blush'] });
-  const friendLook = { body: '#3F6B52', hat: 'cap', hatCol: '#8A3A2E', neck: 'collar', neckCol: '#F4EFE4', pattern: 'check', patCol: '#2E5240' };
 
   // ── snow scene for the top-down (dawn light so the cover reads bright) ──
-  const C = WN.winterScene(E, { dawn: true }); const lie = new Toon(jeanLook(), { height: 1.75 }); C.scene.add(lie.group); lie.blob.visible = false; lie.mesh.rotation.x = -Math.PI / 2; lie.group.position.set(0, 0.08, 0.9);
-  // body hollow in the snow
-  const hollow = new THREE.Mesh(new THREE.CircleGeometry(1, 40), new THREE.MeshStandardMaterial({ color: '#8FA6CC', roughness: 1 })); hollow.rotation.x = -Math.PI / 2; hollow.scale.set(0.78, 1.15, 1); hollow.position.set(0, 0.03, 0.03); C.scene.add(hollow);
+  const C = WN.winterScene(E, { dawn: true }); const lie = new Actor(CAST.jean, { height: 1.75 }); C.scene.add(lie.group); lie.blob.visible = false; lie.mesh.rotation.x = -Math.PI / 2; lie.group.position.set(0, 0.13, 0.9);
+  // a soft snow drift ringing the body
+  const drift = soft((p) => { let d = 9; for (let i = 0; i < 18; i++) { const a = i / 18 * 6.283, b = (i + 1) / 18 * 6.283; d = smin(d, capsule(p, [Math.cos(a) * 0.86, -0.04, Math.sin(a) * 1.22 + 0.03], [Math.cos(b) * 0.86, -0.04, Math.sin(b) * 1.22 + 0.03], 0.13 + 0.035 * Math.sin(i * 2.7), 0.13 + 0.035 * Math.sin((i + 1) * 2.7)), 0.14); } return d; }, [[-1.2, -0.1, -1.55], [1.2, 0.2, 1.6]], '#E4EBF8', 0.028); C.scene.add(drift);
   // ── night road + house ──
   const N = WN.winterScene(E); const house = WN.house2(); house.position.set(0, 0, -14); N.scene.add(house);
-  const car = WD.car('#4A6E9A'); N.scene.add(car);
+  const car = roundCar('#4A7AB0'); N.scene.add(car);
   const road = new THREE.Mesh(new THREE.PlaneGeometry(5, 90), new THREE.MeshStandardMaterial({ color: '#5A6684', roughness: 0.9 })); road.rotation.x = -Math.PI / 2; road.position.set(9, 0.02, 10); N.scene.add(road);
-  const jean = new Toon(jeanLook(), { height: 1.72 }); N.scene.add(jean.group);
+  const jean = new Actor(CAST.jean, { height: 1.72 }); N.scene.add(jean.group);
   const moonFill = new THREE.PointLight('#FFC27A', 6, 14, 1.4); moonFill.position.set(0, 2.4, -9); N.scene.add(moonFill);
+  const fill = new THREE.PointLight('#FFE8D0', 0, 9, 1.3); N.scene.add(fill);
   // ── dawn at the house ──
   const D = WN.winterScene(E, { dawn: true }); const house2 = WN.house2(); house2.position.set(0, 0, -9); D.scene.add(house2);
-  const lie2 = new Toon(jeanLook(), { height: 1.72 }); D.scene.add(lie2.group); lie2.blob.visible = false; lie2.mesh.rotation.x = -Math.PI / 2; lie2.group.rotation.y = Math.PI / 2; lie2.group.position.set(0.95, 0.1, -3.6);
-  const fr = new Toon(friendLook, { height: 1.86 }); D.scene.add(fr.group);
+  const lie2 = new Actor(CAST.jean, { height: 1.72 }); D.scene.add(lie2.group); lie2.blob.visible = false; lie2.mesh.rotation.x = -Math.PI / 2; lie2.group.rotation.y = Math.PI / 2; lie2.group.position.set(0.95, 0.16, -3.6);
+  const fr = new Actor(CAST.friend, { height: 1.86 }); D.scene.add(fr.group);
   // ── clinic ──
   const H = WD.interior(E, { wall: '#9FC4C0', motif: '#B4D6D2', floor: '#C9B79A', ceiling: '#7FA8A6', counterOn: false, bulbs: false, signText: 'FOSSTON HOSPITAL', picture: false, litter: false });
   H.scene.add(new THREE.HemisphereLight('#FFFFFF', '#8A8070', 0.5));
   const bed = WN.bed('#EDEFF4'); bed.scale.set(1.35, 1.2, 1.25); bed.position.set(-0.55, 0, -4.2); H.scene.add(bed);
-  const pat = new Toon({ body: '#CFE3F5', hat: 'hair', hatCol: '#7A4A2A', extra: ['blush'] }, { height: 1.7 }); H.scene.add(pat.group); pat.blob.visible = false; pat.mesh.rotation.x = -Math.PI / 2; pat.group.position.set(-0.55, 0.93, -3.2);
-  const blanket = new THREE.Mesh(new THREE.BoxGeometry(1.38, 0.2, 1.35), new THREE.MeshStandardMaterial({ color: '#6FA0D8', roughness: 0.9 })); blanket.position.set(-0.55, 0.93, -3.55); blanket.castShadow = true; H.scene.add(blanket);
-  const pads = [[-0.85, -3.8], [-0.25, -3.45], [-0.8, -3.15]].map(([x, z]) => { const p = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.07, 0.34), new THREE.MeshStandardMaterial({ color: '#F2793A', emissive: '#F2793A', emissiveIntensity: 0.35 })); p.position.set(x, 1.07, z); H.scene.add(p); return p; });
-  const doc = new Toon({ body: '#F4F4F8', hat: 'none', neck: 'tie', neckCol: '#3C6FB6', extra: ['glasses', 'mustache'] }, { height: 1.84 }); H.scene.add(doc.group);
-  const nurse = new Toon({ body: '#7FC9B8', hat: 'bun', hatCol: '#3A2A22', neck: 'collar', neckCol: '#FFFFFF' }, { height: 1.7 }); H.scene.add(nurse.group);
-  const up = new Toon({ body: '#CFE3F5', hat: 'hair', hatCol: '#7A4A2A', extra: ['blush'] }, { height: 1.72 }); H.scene.add(up.group);
+  const pat = new Actor(CAST.patient, { height: 1.7 }); H.scene.add(pat.group); pat.blob.visible = false; pat.mesh.rotation.x = -Math.PI / 2; pat.group.position.set(-0.55, 0.945, -3.15); Object.values(pat.h.leg).forEach((l) => (l.hip.visible = false)); pat.skirt.visible = false;
+  const blanket = soft((p) => { let d = rbox(p, [0, -0.02, 0], [0.7, 0.1, 0.72], 0.09); d = smin(d, capsule(p, [-0.1, 0.05, -0.52], [-0.09, 0.04, 0.55], 0.1, 0.075), 0.1); return smin(d, capsule(p, [0.1, 0.05, -0.52], [0.09, 0.04, 0.55], 0.1, 0.075), 0.1); }, [[-0.76, -0.17, -0.78], [0.76, 0.21, 0.78]], '#5E93D2', 0.018); blanket.position.set(-0.55, 0.985, -3.45); H.scene.add(blanket);
+  const pillow = soft((p) => ellipsoid(p, [0, 0, 0], [0.46, 0.1, 0.27]), [[-0.5, -0.13, -0.31], [0.5, 0.13, 0.31]], '#FFFFFF'); pillow.position.set(-0.55, 0.87, -4.92); H.scene.add(pillow);
+  const pads = [[-0.86, -3.72], [-0.24, -3.45], [-0.82, -3.1]].map(([x, z]) => { const g = new THREE.Group(); const m = soft((p) => rbox(p, [0, 0, 0], [0.17, 0.035, 0.13], 0.033), [[-0.2, -0.06, -0.16], [0.2, 0.06, 0.16]], '#F2793A', 0.009); g.add(m); g.position.set(x + (x < -0.5 ? 0.03 : -0.03), 1.145, z); H.scene.add(g); return g; });
+  const doc = new Actor(CAST.doctor, { height: 1.84 }); H.scene.add(doc.group);
+  const nurse = new Actor(CAST.nurse, { height: 1.7 }); H.scene.add(nurse.group);
+  const up = new Actor(CAST.patient, { height: 1.72 }); H.scene.add(up.group);
 
   const flat = (t, st) => { lie.set(st); };
   const frost = (a, t) => { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; const g = ctx.createRadialGradient(540, 960, 520, 540, 960, 1150); g.addColorStop(0, 'rgba(220,245,255,0)'); g.addColorStop(1, 'rgba(220,245,255,0.95)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920);
@@ -55,7 +58,7 @@ export function buildShots(E) {
   const flakes = (t, a = 1, n = 70) => { ctx.save(); ctx.fillStyle = '#FFFFFF'; for (let i = 0; i < n; i++) { const y = (rnd(i) * 1920 + t * (180 + rnd(i * 2) * 260)) % 1960 - 20, x = (rnd(i * 3) * 1200 + t * 90 + Math.sin(t * 2 + i) * 25) % 1140 - 30; ctx.globalAlpha = a * (0.35 + rnd(i * 4) * 0.55); ctx.beginPath(); ctx.arc(x, y, 3 + rnd(i * 5) * 6, 0, 7); ctx.fill(); } ctx.restore(); };
   const topCam = (t, h, roll, tz = -0.27) => { if (cam.fov !== 46) { cam.fov = 46; cam.updateProjectionMatrix(); } cam.position.set(0, h, tz + 0.01); cam.up.set(Math.sin(roll), 0, -Math.cos(roll)); cam.lookAt(0, 0, tz); E.render(C.scene, cam, { ...LK, aperture: 0, exposure: 0.98, focus: h }); cam.up.set(0, 1, 0); };
   const coverTxt = (k, k2) => { coverWords('6 HOURS', k, { y: 280, size: 210, col: '#FFFFFF' }); coverWords('FROZEN', k2, { y: 505, size: 232, col: ICE }); };
-  const cover = (lt, t, h, roll, k, k2, blit) => { C.snow.update(t, cam, 0); lie.tint('#BFDcff'); flat(t, { mood: 'tired', blink: 1, armL: [28, 8], armR: [28, 8] }); topCam(t, h, roll); blit(); frost(0.8, t); flakes(t, 0.9); coverTxt(k, k2); };
+  const cover = (lt, t, h, roll, k, k2, blit) => { C.snow.update(t, cam, 0); lie.tint('#D6E9FF'); flat(t, { mood: 'tired', blink: 1, armL: [28, 8], armR: [28, 8] }); topCam(t, h, roll); blit(); frost(0.8, t); flakes(t, 0.9); coverTxt(k, k2); };
 
   // 0 cover
   add({ id: 'COVER', at: 0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)); cover(lt, t, lerp(4.1, 3.65, k), lerp(-0.1, 0.02, k), lt / 0.25 + 0.75, (lt - 0.08) / 0.25 + 0.6, blit); } });
@@ -117,7 +120,7 @@ export function buildShots(E) {
   // 5 walking
   { const s0 = W('so', 2) - 0.05;
     add({ id: 'WALK', at: s0, draw(lt, d, t, blit) { const k = clamp(lt / d); N.snow.update(t * 1.8, cam); car.position.set(5.6, -0.3, -1); car.rotation.set(0.08, 4.1, -0.3);
-      const x = lerp(3.4, 1.6, k), z = lerp(1.5, -0.5, k); jean.at(x, 0, z); jean.tint('#E6EEFF'); jean.set({ mood: 'worried', legs: 'walk', phase: t * 1.5, lean: -9, armL: [40, -95], armR: [45, -100], blink: blink(t, 1), look: [-0.6, 0] });
+      const x = lerp(3.4, 1.6, k), z = lerp(1.5, -0.5, k); jean.at(x, 0, z); jean.tint('#FFFFFF'); fill.position.set(x - 0.7, 2.2, z + 1.9); fill.intensity = 5; jean.set({ mood: 'worried', legs: 'walk', phase: t * 1.5, lean: -9, armL: [40, -95], armR: [45, -100], blink: blink(t, 1), look: [-0.6, 0] });
       shoot(N.scene, [jean], V3(x - 1.7, 1.45, z + 3.3), null, V3(x, 1.05, z), null, 0, { ...LK, fov: 48 }); blit(); flakes(t * 1.7, 0.9, 100);
     } });
     cue(s0, 'whoosh', { gain: 0.45 }); cue(s0 + 0.2, 'chug', { gain: 0.25 }); }
@@ -125,7 +128,7 @@ export function buildShots(E) {
   // 6 collapse in front of the house
   { const s0 = L(3) - 0.05, fall = W('collapsed', 3);
     add({ id: 'FALL', at: s0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)), f = clamp((t - fall - 0.15) / 0.55); N.snow.update(t * 1.5, cam); car.position.set(40, 0, 0);
-      jean.at(-0.45 + f * 0.05, 0.3 * eio(f), -5.5); jean.set({ mood: 'tired', legs: f > 0 ? 'stand' : 'walk', phase: t, armL: [lerp(40, 110, f), -40], armR: [lerp(45, 95, f), -30], blink: f > 0.5 ? 1 : 0 }); jean.mesh.rotation.z = -eio(f) * 1.42;
+      fill.position.set(-0.2, 2.4, -3.6); fill.intensity = 6; jean.at(-0.45 + f * 0.05, 0.3 * eio(f), -5.5); jean.set({ mood: 'tired', legs: f > 0 ? 'stand' : 'walk', phase: t, armL: [lerp(40, 110, f), -40], armR: [lerp(45, 95, f), -30], blink: f > 0.5 ? 1 : 0 }); jean.mesh.rotation.z = -eio(f) * 1.42;
       shoot(N.scene, [jean], V3(lerp(1.7, 1.0, k), lerp(1.7, 1.15, k), lerp(1.2, -0.4, k)), null, V3(0.35, 1.05 - 0.55 * k, -8), null, 0, { ...LK, fov: 52 }); blit(); jean.mesh.rotation.z = 0; flakes(t * 1.5, 0.8);
       chip('A FRIEND\'S DOOR ↓', 540, 420, (t - W('steps', 3)) / 0.25, { size: 56 });
     } });
@@ -144,7 +147,7 @@ export function buildShots(E) {
   // 8 found
   { const s0 = W('he', 4) - 0.05;
     add({ id: 'FOUND', at: s0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)), r = eo(clamp(lt / 0.7)); D.snow.update(t, cam, 0.5); lie2.tint('#C4E0FF'); lie2.set({ mood: 'tired', blink: 1, armL: [25, 5], armR: [25, 5] });
-      fr.at(lerp(-2.1, -0.9, r), 0, -4.05); fr.set({ mood: 'shock', legs: r < 0.95 ? 'run' : 'stand', phase: t * 2, armL: [120, -40], armR: [110, -30], look: [0.7, 0.5], bob: br(t) });
+      fr.at(lerp(-2.0, -0.72, r), 0, -4.05); fr.set({ mood: 'shock', legs: r < 0.95 ? 'run' : 'stand', phase: t * 2, armL: [120, -40], armR: [110, -30], look: [0.7, 0.5], bob: br(t) });
       shoot(D.scene, [fr], V3(lerp(0.15, -0.1, k), lerp(2.7, 2.25, k), lerp(1.3, 0.55, k)), null, V3(-0.08, 0.6, -3.9), null, 0, { ...LK, fov: 52, exposure: 1.05, aperture: 0 }); blit(); flakes(t, 0.35, 30);
       mark('!', 330, 560, (t - W('found', 4)) / 0.25);
     } });
@@ -172,7 +175,7 @@ export function buildShots(E) {
   // 11 talking
   { const s0 = W('and', 5) - 0.05, wake = W('later', 5);
     add({ id: 'WAKE', at: s0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)), on = t > wake, w = clamp((t - wake) / 1.0); clinic(t, { solo: true }); pads.forEach((p) => { p.visible = true; p.scale.setScalar(1); });
-      pat.tint(on ? '#FFFFFF' : '#D5E8FF'); pat.set({ mood: on ? 'happy' : 'tired', blink: on ? blink(t, 2) : 1, talk: t > W('talking', 5) ? talk(t) : 0, armL: [12, 0], armR: [t > W('talking', 5) ? 75 : 12, -20] });
+      pat.tint(on ? '#FFFFFF' : '#D5E8FF'); pat.set({ mood: on ? 'happy' : 'tired', blink: on ? blink(t, 2) : 1, talk: t > W('talking', 5) ? talk(t) : 0, armL: [8, 0], armR: [8, 0], look: [0, -1.1] });
       shoot(H.scene, [], V3(lerp(-0.2, -0.45, k), lerp(3.5, 3.0, k), lerp(-2.5, -2.9, k)), null, V3(-0.55, 0.9, -4.2), null, 0, { ...LKh, fov: 52, aperture: 0 }); blit(); topShade(0.3);
       chip('HOURS LATER...', 540, 320, (t - W('hours', 5)) / 0.25, { size: 62, bg: '#FFFDF4' }); mark('!', 850, 620, (t - W('talking', 5)) / 0.25);
     } });
@@ -207,7 +210,7 @@ export function buildShots(E) {
 
   // 15 every finger
   { const s0 = L(8) - 0.05;
-    add({ id: 'FINGERS', at: s0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)), r = eob(clamp(lt / 0.3)); stand(t, { mood: 'laugh', armL: [lerp(30, 130, r), -45], armR: [lerp(30, 130, r), -45], blink: blink(t, 0.2), bob: br(t * 2) });
+    add({ id: 'FINGERS', at: s0, draw(lt, d, t, blit) { const k = eio(clamp(lt / d)), r = eob(clamp(lt / 0.3)); stand(t, { mood: 'laugh', armL: [lerp(30, 96, r), -95], armR: [lerp(30, 96, r), -95], blink: blink(t, 0.2), bob: br(t * 2) });
       shoot(H.scene, [up], V3(lerp(0.25, 0.55, k), lerp(1.2, 1.35, k), lerp(0.7, -0.1, k)), null, V3(0.7, 1.4, -3.1), null, 0, { ...LKh, fov: 48 }); blit(); topShade(0.35);
       chip('10 / 10 FINGERS ✓', 540, 360, (t - W('every', 8)) / 0.25, { size: 62, bg: '#2FE07A' });
     } });

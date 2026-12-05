@@ -72,7 +72,8 @@
    "script": "checked once; 23.9 s; loops 'girl whose' -> 'Her skin'",
    "qa": "1 draft sheet + fixes (cover framing, fall/found/clinic staging, needle arm); final contact sheet checked; 1 static 1.1 s stretch fixed by re-rendering that shot, motion_check 0 dead",
    "audio": "-14.4 LUFS, peak -1.0 dBFS",
-   "limits": "source pages could not be opened (search returned titles/links only); details match the widely reported account. Whisper blocked, captions timed from voice line times. MBLUR=1."
+   "limits": "source pages could not be opened (search returned titles/links only); details match the widely reported account. Whisper blocked, captions timed from voice line times. MBLUR=1.",
+   "v2": "Owner feedback 5 Dec: flat cut-out characters looked like paper. Rebuilt with sculpted 3D characters (src/actor3d.js), rounded car, bed and snow; contact sheet checked; motion_check 0 dead. res 1, aa 2, MBLUR=1."
   }
  }
 ]
