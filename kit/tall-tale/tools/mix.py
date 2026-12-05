@@ -160,6 +160,21 @@ def music_bounce():
     x = lp(x, 4200); fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_musicbox():
+    """winter music box: slow celesta notes in E minor, soft airy wind, 80 BPM (script.json "music": "musicbox")"""
+    t = np.arange(N) / SR; beat = 60 / 80; x = lp(rng.standard_normal(N), 700) * (0.25 + 0.2 * np.sin(2 * np.pi * t / 6) ** 2)
+    seq = [659.3, 987.8, 784.0, 987.8, 523.3, 784.0, 659.3, 784.0, 587.3, 880.0, 740.0, 880.0, 493.9, 740.0, 622.3, 740.0]
+    k = 0
+    while k * beat / 2 < DUR:
+        i = int(k * beat / 2 * SR); nt = tt(1.4); f = seq[k % 16]
+        y = (np.sin(2 * np.pi * f * nt) + 0.3 * np.sin(2 * np.pi * f * 3.01 * nt) * np.exp(-nt * 9)) * env(len(nt), 0.003, 4.5) * (0.5 if k % 4 == 0 else 0.32)
+        if k % 8 == 0: y = y + np.sin(2 * np.pi * seq[k % 16] / 4 * nt) * env(len(nt), 0.05, 2) * 0.45
+        n = min(len(y), N - i)
+        if n > 0: x[i:i + n] += y[:n]
+        k += 1
+    x = lp(x, 5000); fade = np.ones(N); fo = int(0.8 * SR); fade[-fo:] = np.linspace(1, 0, fo)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def music_tension():
     """low drone + slow minor pulse, for mysterious / tense explainers (script.json "music": "tension")"""
     t = np.arange(N) / SR; x = np.zeros(N)
@@ -312,7 +327,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
+    m = music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)

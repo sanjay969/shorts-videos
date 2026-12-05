@@ -60,3 +60,7 @@
 - 2026-12-03 pm (14:07 IST) | Spacesuit what-if stalled at 928 (+7 in 5 h) vs body what-ifs 1,06-1,23K | videos_public 03:40 vs 08:39 UTC | fix_rule in plan: series slot = body/food/everyday what-ifs, space/gear max 1/week | pending (check potatoes Short 4 Dec)
 - 2026-12-03 pm | Welden trailer 410 @6.6 h vs Shaffer trailer 715 | videos_public | rule 15(g) cover fix already set for the USS Arizona trailer; no new rule | pending (check 5 Dec)
 - 2026-12-03 pm | Actions scan last 24 h: uploads x3, stats x3, edits x2 all success; ET 3 Dec build not due yet (3:43 PM IST) | actions runs | nothing to fix | worked
+
+- 2026-12-05 (lean build) | queue/2026-12-03 has the potato + molasses MP4s but no meta.json, so scripts/yt_upload.py skips that day (neither title found in analytics/latest.json); no queue/2026-12-04 folder at all; crate Part 1 never pushed | git tree, yt_upload.py pending() | not changed by this run (owner to decide whether to add meta.json) | open
+- 2026-12-05 (lean build) | No page-reading tool without subagents: Jean Hilliard sources checked by search result titles/links only | WebSearch | owner can spot-check the MPR link | open
+- 2026-12-05 (lean build) | Whisper model still blocked (proxy); captions timed from voice line times | setup.sh | same as 29 Nov | open

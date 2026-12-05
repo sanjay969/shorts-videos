@@ -1,0 +1,78 @@
+[
+ {
+  "file": "1-freeze-6-hours.mp4",
+  "cover": "1-freeze-6-hours.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If You Freeze for 6 Hours",
+  "cover_text": "6 HOURS FROZEN",
+  "hook": "Her skin was so hard, the needle wouldn't go in.",
+  "description": "December 1980, near Lengby, Minnesota: 19-year-old Jean Hilliard spent about six hours in the cold at around -22°F, and walked out of the hospital weeks later. Emergency doctors have a saying for cases like this: you're not dead until you're warm and dead. #whatif #science #truestory #shorts",
+  "tags": [
+   "what happens if",
+   "jean hilliard",
+   "frozen",
+   "minnesota",
+   "hypothermia",
+   "science",
+   "true story"
+  ],
+  "take": "The cold that nearly killed her may be what kept her alive.",
+  "source_tag": "Source: MPR News, 2018",
+  "variety": {
+   "hook_type": "physical-impossibility fact (needle that wouldn't go in) with a collage needle graphic",
+   "structure": "shock detail first, then rewind to the night, rescue, why, payoff",
+   "opening_shot": "top-down on a frosted generic toon lying in a snow hollow, then a bending-needle graphic",
+   "palette": "ice blue + pink dawn snow + pale mint clinic",
+   "set": "snowy Minnesota night road + farmhouse, dawn porch, 1980 clinic room",
+   "music": "new 'musicbox' bed: slow E-minor celesta + wind, 80 BPM",
+   "captions": "white Inter Black, ice-blue highlight, y 1400, pop",
+   "transitions": "hard cuts between 3D and navy graphic cards, frost vignette",
+   "length_s": 23.9,
+   "cover_layout": "two stacked lines '6 HOURS / FROZEN' top, full figure below",
+   "delivery": "af_heart x1.12"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 1.2,
+    "type": "bending needle collage",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 2.5,
+    "type": "Minnesota map pin-drop",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 4.1,
+    "type": "thermometer counter to -22F",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 11,
+    "type": "6-hour clock",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 16.9,
+    "type": "oxygen-need meter",
+    "engine": "kit-dom"
+   }
+  ],
+  "sources": [
+   "MPR News, 'Frozen. Thawed. Not dead: Jean Hilliard's amazing Minnesota story' (25 Jan 2018) https://www.mprnews.org/story/2018/01/25/jean-hilliard-northern-minnesota-frozen-survived",
+   "ScienceAlert, 'Amazing True Story: The Woman Who Survived Being Frozen Solid' https://www.sciencealert.com/amazing-true-story-the-woman-who-survived-being-frozen-solid",
+   "Almanac, 'Frozen Stiff: A True Story of Winter Survival' https://www.almanac.com/extra/frozen-stiff-true-story-winter-survival"
+  ],
+  "self_review": {
+   "script": "checked once; 23.9 s; loops 'girl whose' -> 'Her skin'",
+   "qa": "1 draft sheet + fixes (cover framing, fall/found/clinic staging, needle arm); final contact sheet checked; 1 static 1.1 s stretch fixed by re-rendering that shot, motion_check 0 dead",
+   "audio": "-14.4 LUFS, peak -1.0 dBFS",
+   "limits": "source pages could not be opened (search returned titles/links only); details match the widely reported account. Whisper blocked, captions timed from voice line times. MBLUR=1."
+  }
+ }
+]

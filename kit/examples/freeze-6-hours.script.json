@@ -1,0 +1,22 @@
+{
+ "voice": "af_heart", "speed": 1.12, "lead": 0.05, "outro": 0.45, "gap": 0.06, "music": "musicbox",
+ "title": "What Happens If You Freeze for 6 Hours",
+ "take": "The cold that nearly killed her may be what kept her alive.",
+ "sources": [
+  "MPR News, 'Frozen. Thawed. Not dead: Jean Hilliard's amazing Minnesota story' (25 Jan 2018) https://www.mprnews.org/story/2018/01/25/jean-hilliard-northern-minnesota-frozen-survived",
+  "ScienceAlert, 'Amazing True Story: The Woman Who Survived Being Frozen Solid' https://www.sciencealert.com/amazing-true-story-the-woman-who-survived-being-frozen-solid",
+  "Almanac, 'Frozen Stiff: A True Story of Winter Survival' https://www.almanac.com/extra/frozen-stiff-true-story-winter-survival"
+ ],
+ "lines": [
+  {"text": "Her skin was so hard, the needle wouldn't go in.", "caps": "Her | *skin | was so | *hard, | the | *needle | wouldn't | go in."},
+  {"text": "Minnesota, 1980. Twenty-two below zero.", "caps": "*Minnesota, | *1980. | *22~Twenty-two | below | zero."},
+  {"text": "Jean Hilliard's car slid into a ditch, so she walked for help.", "caps": "Jean | *Hilliard's | car | slid | into a | *ditch, | so she | *walked | for help."},
+  {"text": "She collapsed just steps from a friend's door.", "caps": "She | *collapsed | just | steps | from a | friend's | *door."},
+  {"text": "Six hours later, he found her, stiff as a board.", "caps": "*6~Six | hours | later, | he | *found | her, | *stiff | as a | board."},
+  {"text": "Doctors warmed her up, and hours later, she was talking.", "caps": "*Doctors | warmed | her up, | and | hours | later, | she was | *talking."},
+  {"text": "Why? A chilled body needs far less oxygen.", "caps": "*Why? | A | *chilled | body | needs | far less | *oxygen."},
+  {"text": "Subscribe for tomorrow's what-if.", "caps": "*Subscribe | for | tomorrow's | what-if."},
+  {"text": "She kept every finger. Not bad for a girl whose", "caps": "She | kept | *every | finger. | Not | *bad | for a | girl | whose"}
+ ],
+ "capStyle": {"y": 1400, "hi": "#9FE8FF", "size": 94, "anim": "pop"}
+}
