@@ -309,6 +309,26 @@ def music_hum():
     fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.05 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_strings():
+    """solemn string ensemble: slow bowed chords in D minor/F, soft solo violin line, distant harbor swell, 56 BPM (script.json "music": "strings")"""
+    t = np.arange(N) / SR; beat = 60 / 56; bar = beat * 4; x = np.zeros(N)
+    prog = [[146.8, 220.0, 293.7, 349.2], [116.5, 233.1, 293.7, 349.2], [174.6, 220.0, 261.6, 349.2], [130.8, 196.0, 261.6, 329.6], [98.0, 233.1, 293.7, 392.0], [110.0, 220.0, 277.2, 329.6]]
+    mel = [587.3, 523.3, 440.0, 392.0, 466.2, 440.0, 523.3, 587.3, 698.5, 587.3, 523.3, 440.0]
+    def bow(f, d, g, att=1.2):
+        n = int(d * SR); tb = np.arange(n) / SR; ph = 2 * np.pi * f * tb + 0.004 * f / 5.2 * np.sin(2 * np.pi * 5.2 * tb)
+        y = sum(np.sin(ph * h) / h ** 1.35 for h in range(1, 7)) + sum(np.sin(ph * h * 1.004) / h ** 1.5 for h in range(1, 5))
+        return y * np.minimum(1, tb / att) * np.minimum(1, np.maximum(0, (d - tb)) / 1.1) * g
+    def put(y, at):
+        i = int(at * SR); n = min(len(y), N - i)
+        if n > 0: x[i:i + n] += y[:n]
+    for b in range(int(DUR / (bar * 1)) + 1):
+        for k, f in enumerate(prog[b % len(prog)]): put(bow(f, bar + 0.9, 0.09 if k else 0.15), b * bar)
+        if b % 4 >= 2: put(bow(mel[(b * 2) % 12], beat * 2.2, 0.06, 0.6), b * bar); put(bow(mel[(b * 2 + 1) % 12], beat * 2.2, 0.055, 0.6), b * bar + beat * 2)
+    sea = lp(rng.standard_normal(N), 260) * (0.4 + 0.6 * np.sin(2 * np.pi * t / 9) ** 2) * 0.12
+    x = lp(x, 2400) + sea
+    fade = np.ones(N); fo = int(3.0 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.5 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def rnd_(i): v = np.sin(i * 127.1 + 311.7) * 43758.5453; return v - np.floor(v)
 
 def load_audio(f):
@@ -327,7 +347,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
+    m = music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)

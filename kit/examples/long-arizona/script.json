@@ -1,0 +1,367 @@
+{
+ "title": "USS Arizona Unknowns: The Fight to Get Their Names Back",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "lead": 0.1,
+ "outro": 3.0,
+ "gap": 0.34,
+ "music": "strings",
+ "hi": [
+  "unknown",
+  "leaking",
+  "oil",
+  "names",
+  "name",
+  "sixty",
+  "dna",
+  "oklahoma",
+  "arizona",
+  "kline",
+  "opened",
+  "families",
+  "ship",
+  "grave",
+  "graves"
+ ],
+ "chapters": [
+  {
+   "n": 0,
+   "title": "Cold Open",
+   "line": 0
+  },
+  {
+   "n": 1,
+   "title": "One Name: Kline",
+   "line": 10
+  },
+  {
+   "n": 2,
+   "title": "Eight Ten A.M.",
+   "line": 18
+  },
+  {
+   "n": 3,
+   "title": "Buried as Unknown",
+   "line": 33
+  },
+  {
+   "n": 4,
+   "title": "The 60 Percent Wall",
+   "line": 46
+  },
+  {
+   "n": 5,
+   "title": "Proof From the Oklahoma",
+   "line": 63
+  },
+  {
+   "n": 6,
+   "title": "How a Bone Gets a Name",
+   "line": 74
+  },
+  {
+   "n": 7,
+   "title": "What Families Are Waiting For",
+   "line": 88
+  }
+ ],
+ "lines": [
+  {
+   "text": "This sunken battleship is still leaking."
+  },
+  {
+   "text": "Eighty-five years after it went down, dark drops of oil still rise to the surface of Pearl Harbor."
+  },
+  {
+   "text": "But the Arizona left behind something else, a few miles inland."
+  },
+  {
+   "text": "Rows of graves, holding men from this ship, marked with a single word. Unknown."
+  },
+  {
+   "text": "In twenty twenty-six, for the first time, those graves are being opened to give them names."
+  },
+  {
+   "text": "By the end of this video, you'll know why that took more than eight decades,"
+  },
+  {
+   "text": "how a name can be pulled from a bone this old,"
+  },
+  {
+   "text": "and what thousands of American families could do about it."
+  },
+  {
+   "text": "One of those families helped force the door open."
+  },
+  {
+   "text": "It starts with a sailor named Kline."
+  },
+  {
+   "text": "Robert Edwin Kline was a Gunner's Mate, Second Class, aboard the U.S.S. Arizona."
+  },
+  {
+   "text": "On the morning of December seventh, nineteen forty-one, he was one of her crew."
+  },
+  {
+   "text": "He didn't come home. And his family was never shown a grave with his name over the man himself."
+  },
+  {
+   "text": "For his relatives, that left a question that outlived almost everyone who first asked it."
+  },
+  {
+   "text": "Was he still inside the ship? Or was he lying somewhere on land, under the word unknown?"
+  },
+  {
+   "text": "Decades later, his great-nephew, Kevin Kline, decided that question deserved a real answer."
+  },
+  {
+   "text": "He would run into a wall made of rules, money, and math."
+  },
+  {
+   "text": "To understand the wall, you have to understand what happened to the ship."
+  },
+  {
+   "text": "The Arizona was already a veteran. She had entered service in nineteen sixteen."
+  },
+  {
+   "text": "That Sunday she was tied up along Ford Island, on what sailors called Battleship Row."
+  },
+  {
+   "text": "Just before eight in the morning, Japanese aircraft arrived over the harbor."
+  },
+  {
+   "text": "At about ten minutes past eight, a bomb punched through the Arizona's deck, near her forward gun turrets."
+  },
+  {
+   "text": "Below it sat the ammunition magazines."
+  },
+  {
+   "text": "The explosion that followed lifted the huge ship and tore her forward section apart."
+  },
+  {
+   "text": "Fires burned for more than two days."
+  },
+  {
+   "text": "One thousand, one hundred and seventy-seven of her sailors and Marines were killed."
+  },
+  {
+   "text": "That is nearly half of all the Americans who died in the entire attack."
+  },
+  {
+   "text": "Her captain was lost. So was an admiral, Isaac Kidd, who had his flag aboard."
+  },
+  {
+   "text": "All twenty-one members of the ship's band were gone."
+  },
+  {
+   "text": "Brothers had served side by side on this ship, and for many families, more than one son never returned."
+  },
+  {
+   "text": "More than nine hundred of the dead are still inside her."
+  },
+  {
+   "text": "The ship became their grave, and in nineteen sixty-two a white memorial opened, stretched across the sunken hull."
+  },
+  {
+   "text": "But not every man stayed with the ship. And that is where the second mystery begins."
+  },
+  {
+   "text": "In the days and months after the attack, the harbor and the wreck gave up some of the dead."
+  },
+  {
+   "text": "Many could be named on the spot. Others could not."
+  },
+  {
+   "text": "Think about what identification meant in nineteen forty-one."
+  },
+  {
+   "text": "A metal tag. A dental chart. A tattoo. A friend who recognized a face."
+  },
+  {
+   "text": "Fire and seawater could erase every one of those."
+  },
+  {
+   "text": "And the paperwork meant to match them was often incomplete, or had gone down with the ship."
+  },
+  {
+   "text": "There was no DNA test. The shape of the molecule wouldn't even be described until nineteen fifty-three."
+  },
+  {
+   "text": "So the men were buried without names."
+  },
+  {
+   "text": "After the war, the military tried again, and then moved the unidentified to a new national cemetery."
+  },
+  {
+   "text": "It sits inside an extinct volcanic crater above Honolulu, a place Americans call the Punchbowl."
+  },
+  {
+   "text": "Flat markers in green grass. Date, December seventh. Name, unknown."
+  },
+  {
+   "text": "And there they stayed, while their parents grew old, and then their brothers and sisters."
+  },
+  {
+   "text": "So why not simply open the graves once DNA testing arrived? That's the wall Kevin Kline hit."
+  },
+  {
+   "text": "The Defense Department has a rule for graves like these, where the remains of many people may be mixed together."
+  },
+  {
+   "text": "Before it digs, it wants DNA reference samples from the families of at least sixty percent of the men who could be in there."
+  },
+  {
+   "text": "The logic is not cruel. If you open a grave with nothing to compare against, you can disturb the dead and still fail to name them."
+  },
+  {
+   "text": "But with the Arizona, the number of missing was enormous."
+  },
+  {
+   "text": "More than a thousand men. Families scattered across eighty years of moves, marriages, and name changes."
+  },
+  {
+   "text": "For years, the answer was essentially this. Not enough families. The graves stay closed."
+  },
+  {
+   "text": "So relatives started doing the detective work themselves."
+  },
+  {
+   "text": "Kline's campaign, called Operation Eighty-Five, set out to find the families, one family tree at a time."
+  },
+  {
+   "text": "Genealogy. Old letters. Phone calls to strangers who had no idea a great-uncle was on that ship."
+  },
+  {
+   "text": "Then each family had to be asked for something very personal. A swab from the inside of a cheek."
+  },
+  {
+   "text": "One by one, the percentage climbed."
+  },
+  {
+   "text": "If this story matters to you, subscribe now, because the next part is the moment the wall finally broke."
+  },
+  {
+   "text": "In April of twenty twenty-six, the Pentagon's accounting agency announced it."
+  },
+  {
+   "text": "The DNA threshold had been met. The Arizona unknowns could be disinterred."
+  },
+  {
+   "text": "By early November, the first graves had been opened."
+  },
+  {
+   "text": "Reports put the number of people who might now be identified at nearly one hundred and fifty."
+  },
+  {
+   "text": "But opening a grave is the easy part. And the best proof that the hard part works is another ship."
+  },
+  {
+   "text": "On the same morning, a short distance from the Arizona, the battleship Oklahoma was hit by torpedoes and rolled over."
+  },
+  {
+   "text": "Four hundred and twenty-nine of her crew died."
+  },
+  {
+   "text": "When she was finally salvaged, most of the remains could not be told apart. They too went into graves marked unknown."
+  },
+  {
+   "text": "In twenty fifteen, the Defense Department decided to dig them up."
+  },
+  {
+   "text": "What came out of the ground was deeply mixed. A single casket could hold parts of many different men."
+  },
+  {
+   "text": "Critics could fairly ask whether anyone would ever sort it out."
+  },
+  {
+   "text": "Over the next six years, scientists did."
+  },
+  {
+   "text": "They identified more than three hundred and fifty of those sailors and Marines."
+  },
+  {
+   "text": "Men who had been unknown for three quarters of a century were buried at home, under their own names."
+  },
+  {
+   "text": "Here's my take. The Oklahoma changed the question."
+  },
+  {
+   "text": "It was no longer, can this be done? It became, why hasn't it been done for the Arizona?"
+  },
+  {
+   "text": "So how do you name someone after eighty-five years? Not with one test. With several kinds of evidence that have to agree."
+  },
+  {
+   "text": "First, anthropologists lay out what was recovered, and work out how many people are really there."
+  },
+  {
+   "text": "They study bone for age, height, and old injuries."
+  },
+  {
+   "text": "Teeth are compared with surviving dental records."
+  },
+  {
+   "text": "Then comes DNA, and this is why the family tree matters so much."
+  },
+  {
+   "text": "One kind, called mitochondrial DNA, passes from a mother to her children. It can link a sailor to relatives through an unbroken line of women."
+  },
+  {
+   "text": "Another, the Y chromosome, travels from father to son, down the line of men."
+  },
+  {
+   "text": "A third kind compares the rest of your genetic code, and works best with close relatives, who get rarer every year."
+  },
+  {
+   "text": "Old DNA is fragile. It breaks into short pieces, and decades in the ground don't help."
+  },
+  {
+   "text": "So a single sample may give only part of the picture."
+  },
+  {
+   "text": "That is why one family is good, and two different branches of that family can be even better."
+  },
+  {
+   "text": "When the bones, the teeth, the history, and the DNA point to one man, and only one man, he gets his name back."
+  },
+  {
+   "text": "Don't expect them all at once. With remains like these, the work is likely to take years."
+  },
+  {
+   "text": "Some men may be identified quickly. Some may wait a long time. Some may never be named at all."
+  },
+  {
+   "text": "And remember the more than nine hundred still inside the ship. These disinterments do not touch them. The wreck remains a war grave."
+  },
+  {
+   "text": "What changes is the fate of the men on that hillside."
+  },
+  {
+   "text": "If someone in your family served on the Arizona and was never recovered or identified, you may be able to help."
+  },
+  {
+   "text": "The Navy's casualty office works with families who want to give a reference sample. The test is a simple cheek swab."
+  },
+  {
+   "text": "Even a distant cousin can sometimes be the missing link, so it's worth asking the oldest person in your family."
+  },
+  {
+   "text": "As for Robert Kline, his family's effort did something larger than a search for one man."
+  },
+  {
+   "text": "It helped open the ground for all of them. Whether he is there, only the evidence can say."
+  },
+  {
+   "text": "So why did it take eighty-five years? Because the science arrived late, the rule demanded families, and finding those families took people who refused to quit."
+  },
+  {
+   "text": "Out in the harbor, the Arizona is still releasing her oil, drop by drop."
+  },
+  {
+   "text": "On the hill above, men who lost their names are finally being asked who they are."
+  },
+  {
+   "text": "Subscribe for the next true story, and if you have a family link to this ship, start that conversation today."
+  }
+ ]
+}

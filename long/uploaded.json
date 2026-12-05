@@ -79,5 +79,15 @@
     "privacy": "public",
     "via": "github-actions",
     "uploaded_at": "2026-12-02T02:02:57Z"
+  },
+  {
+    "date": "2026-12-06",
+    "file": "long/2026-12-06/uss-arizona-unknowns.mp4",
+    "title": "USS Arizona Unknowns: The Fight to Get Their Names Back",
+    "video_id": null,
+    "url": null,
+    "privacy_intended": "public",
+    "made_for_kids": false,
+    "duration_s": 483.77
   }
 ]

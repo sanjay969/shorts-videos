@@ -1,0 +1,64 @@
+{
+ "file": "uss-arizona-unknowns.mp4",
+ "thumbnail": "thumbnail.jpg",
+ "title": "USS Arizona Unknowns: The Fight to Get Their Names Back",
+ "search_phrase": "uss arizona unknowns",
+ "thumbnail_text": "NAMES AT LAST?",
+ "description": "USS Arizona unknowns: 85 years after Pearl Harbor, the graves of unidentified men from the battleship are being opened. Why did it take so long, how can DNA name someone after eight decades, and how can families help?\n\nCHAPTERS\n0:00 Still Leaking\n0:36 One Name: Kline\n1:14 Eight Ten A.M.\n2:20 Buried as Unknown\n3:19 The 60 Percent Wall\n4:49 Proof From the Oklahoma\n5:39 How a Bone Gets a Name\n6:54 What Families Are Waiting For\n\nSOURCES\n- DHA / DPAA: DNA Threshold to Disinter USS Arizona Unknowns Met (Apr 2026): https://dha.mil/News/2026/04/23/12/57/Fulfilling-Our-Nations-Promise\n- Military Times: Remains of USS Arizona crew buried as unknowns to be identified: https://www.militarytimes.com/veterans/military-history/2026/04/24/remains-of-uss-arizona-crew-buried-as-unknowns-after-pearl-harbor-to-be-identified/\n- Stars and Stripes: First graves of USS Arizona unknowns exhumed (Nov 2026): https://www.stripes.com/theaters/asia_pacific/2026-11-06/uss-arizona-unknown-graves-exhumed-23379263.html\n- National WWII Museum: Disinterment of USS Arizona Unknowns Begins: https://www.nationalww2museum.org/war/articles/disinterment-uss-arizona-unknowns-begins-ahead-pearl-harbor-anniversary\n- National WWII Museum: The Fallen Crew of the USS Arizona and Operation 85: https://www.nationalww2museum.org/war/articles/fallen-crew-uss-arizona-and-operation-85\n- Operation 85: Who Is Kevin Kline?: https://ussarizona.navy/who-is-kevin-kline-the-family-story-behind-operation-85/\n- National Park Service: USS Arizona: https://www.nps.gov/valr/learn/historyculture/uss-arizona.htm\n- DPAA: USS Oklahoma disinterments: https://www.dpaa.mil/News-Stories/Our-Stories/Article/628567/uss-oklahoma-disinterments-complete/\n\nIf a relative served on the USS Arizona and was never recovered or identified, contact the U.S. Navy casualty office about giving a family DNA reference sample, or see Operation 85 (ussarizona.navy).\n\nAll visuals are original 3D illustrations and graphics made in code. People are generic figures, not likenesses; maps, grave markers and documents are illustrative, not real footage or records. Narration uses an AI voice.\n\n#USSArizona #PearlHarbor #WW2History",
+ "tags": [
+  "uss arizona unknowns",
+  "uss arizona unknowns identified",
+  "pearl harbor",
+  "uss arizona",
+  "pearl harbor 85th anniversary",
+  "operation 85",
+  "dpaa",
+  "punchbowl cemetery",
+  "uss oklahoma identification",
+  "ww2 documentary",
+  "dna identification"
+ ],
+ "hook": "This sunken battleship is still leaking.",
+ "duration_s": 483.77,
+ "voice": "Kokoro af_heart x1.05",
+ "topic": "USS Arizona unknowns: disinterment and DNA identification, 2026",
+ "sources": [
+  "https://dha.mil/News/2026/04/23/12/57/Fulfilling-Our-Nations-Promise",
+  "https://www.militarytimes.com/veterans/military-history/2026/04/24/remains-of-uss-arizona-crew-buried-as-unknowns-after-pearl-harbor-to-be-identified/",
+  "https://www.stripes.com/theaters/asia_pacific/2026-11-06/uss-arizona-unknown-graves-exhumed-23379263.html",
+  "https://www.nationalww2museum.org/war/articles/disinterment-uss-arizona-unknowns-begins-ahead-pearl-harbor-anniversary",
+  "https://www.nationalww2museum.org/war/articles/fallen-crew-uss-arizona-and-operation-85",
+  "https://ussarizona.navy/who-is-kevin-kline-the-family-story-behind-operation-85/",
+  "https://www.nps.gov/valr/learn/historyculture/uss-arizona.htm",
+  "https://www.dpaa.mil/News-Stories/Our-Stories/Article/628567/uss-oklahoma-disinterments-complete/"
+ ],
+ "variety": {
+  "cold_open": "quiet dawn harbor, oil sheen, one object fact, no scenario",
+  "structure": "one family's story first, then the ship, the graves, the 60% rule, Oklahoma proof, the science, what families can do",
+  "chapters": "centered navy band with gold roman numerals, Caladea",
+  "palette_grade": "dawn gold + navy blue",
+  "sets": "memorial harbor, 1941 Battleship Row, underwater wreck, crater cemetery, lab, family kitchen",
+  "music": "new solemn string ensemble, 56 BPM (mix.py 'strings')",
+  "lower_thirds_maps_dates": "serif name over navy fade with gold rule; simplified Oahu map; gold timeline",
+  "captions": "white Inter with gold underline sweep, no plate",
+  "transitions": "straight cuts with constant drift; drone dives",
+  "thumbnail": "dawn memorial + tilted grave-marker inset, 3 words across top; no ring, no figure",
+  "length": "8:04",
+  "narration": "af_heart x1.05"
+ },
+ "self_review": {
+  "script": "1 pass",
+  "qa": "contact sheet (151 frames) + frame checks; fixed hidden lab actors, oil sheen shape, timeline/family-tree layout, static graphic cards",
+  "final": "motion_check: 7 stretches of 1.1-1.2 s (74.8, 88.5, 90.0, 120.4, 132.8, 442.4, 444.4 s), not re-rendered"
+ },
+ "note": "Facts checked via search-result headlines + established history; full source pages could not be opened in this run.",
+ "file_info": {
+  "codec": "HEVC 2-pass (finish.sh long) + AAC",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "frames": 14513,
+  "size_bytes": 94681253,
+  "loudness": "-14.0 LUFS, peak -1.0 dBFS",
+  "render": "res 0.75, MBLUR 1"
+ }
+}

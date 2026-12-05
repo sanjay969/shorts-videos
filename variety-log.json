@@ -79,6 +79,24 @@
     "length": "9:03",
     "narration": "af_heart x1.05, calmer and more intimate (Shaffer x1.07 was brisker)"
    }
+  },
+  {
+   "date": "2026-12-06",
+   "title": "USS Arizona Unknowns: The Fight to Get Their Names Back",
+   "variety": {
+    "cold_open": "quiet dawn harbor, oil sheen, one object fact, no scenario",
+    "structure": "one family's story first, then the ship, the graves, the 60% rule, Oklahoma proof, the science, what families can do",
+    "chapters": "centered navy band with gold roman numerals, Caladea",
+    "palette_grade": "dawn gold + navy blue",
+    "sets": "memorial harbor, 1941 Battleship Row, underwater wreck, crater cemetery, lab, family kitchen",
+    "music": "new solemn string ensemble, 56 BPM (mix.py 'strings')",
+    "lower_thirds_maps_dates": "serif name over navy fade with gold rule; simplified Oahu map; gold timeline",
+    "captions": "white Inter with gold underline sweep, no plate",
+    "transitions": "straight cuts with constant drift; drone dives",
+    "thumbnail": "dawn memorial + tilted grave-marker inset, 3 words across top; no ring, no figure",
+    "length": "8:04",
+    "narration": "af_heart x1.05"
+   }
   }
  ]
 }

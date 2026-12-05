@@ -64,3 +64,4 @@
 - 2026-12-05 (lean build) | queue/2026-12-03 has the potato + molasses MP4s but no meta.json, so scripts/yt_upload.py skips that day (neither title found in analytics/latest.json); no queue/2026-12-04 folder at all; crate Part 1 never pushed | git tree, yt_upload.py pending() | not changed by this run (owner to decide whether to add meta.json) | open
 - 2026-12-05 (lean build) | No page-reading tool without subagents: Jean Hilliard sources checked by search result titles/links only | WebSearch | owner can spot-check the MPR link | open
 - 2026-12-05 (lean build) | Whisper model still blocked (proxy); captions timed from voice line times | setup.sh | same as 29 Nov | open
+- 2026-12-06 (long job, USS Arizona) | no page-reading without subagents: facts checked via search-result headlines + established history | meta.json note, source links in description | open: owner can spot-check; 7 motion stretches of 1.1-1.2 s left in final

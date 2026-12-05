@@ -1,0 +1,1 @@
+USS Arizona unknowns long (16:9, 8:04), 6 Dec 2026. Landscape setup as long-flight19; az.js = memorial harbor, 1941 Battleship Row, underwater wreck, crater cemetery, lab, kitchen (sculpted Actor figures); ov3.js = navy/gold graphics. Render QS '&res=0.75&aa=0&shadow=1024&nobokeh=1' in 2 chunks ~45 min. mix.py 'strings' score.
