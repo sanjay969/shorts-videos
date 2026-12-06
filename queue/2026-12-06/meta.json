@@ -1,0 +1,59 @@
+[
+ {
+  "file": "1-welch-taylor-tuxedo.mp4",
+  "cover": "1-welch-taylor-tuxedo.cover.jpg",
+  "slot": "true story",
+  "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
+  "cover_text": "TUXEDO PANTS",
+  "hook": "Kenneth Taylor fought at Pearl Harbor in his tuxedo pants.",
+  "description": "December 7, 1941, Oahu: Army pilots Kenneth Taylor and George Welch left an all-night party, raced to Haleiwa airfield, took off in P-40 fighters and shot down about six Japanese planes. Both received the Distinguished Service Cross. Would you have gone up in your tuxedo pants? #pearlharbor #ww2 #truestory #history #shorts",
+  "tags": [
+   "pearl harbor",
+   "george welch",
+   "kenneth taylor",
+   "ww2",
+   "true story",
+   "history",
+   "p-40"
+  ],
+  "take": "Nobody was ready that morning. These two just showed up.",
+  "source_tag": "Source: History.com, U.S. Army",
+  "long_video_id": "cE6IPX_fSTk",
+  "variety": {
+   "hook_type": "object close-up (tuxedo trousers on a chair, engine hum) with a fact sentence",
+   "structure": "timeline from the party night to dawn attack, then tally, medals and verdict",
+   "opening_shot": "close on satin-striped tuxedo trousers draped over a wooden chair, lamp-lit",
+   "palette": "warm lamp-lit amber room cutting to bright Hawaii morning blue/green",
+   "set": "1941 officers club room + Haleiwa airstrip with palms, smoke on the horizon",
+   "music": "new 'swing' bed: brushed snare shuffle + walking bass, kick and backbeat join at 7 s",
+   "captions": "white Inter Black, coral highlight, y 1300, slide",
+   "transitions": "hard cuts between 3D and navy graphic cards, zoom-blur on take-off and loop",
+   "length_s": 26.77,
+   "cover_layout": "object only (trousers on chair), two-line text TUXEDO / PANTS bottom-left, no figure, no circle",
+   "delivery": "af_heart x1.12"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.1,
+    "type": "animated date card (Dec 7 1941)",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 14.65,
+    "type": "plane tally stamps (about 6)",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 17.5,
+    "type": "medal card (Distinguished Service Cross)",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Script checked once vs listed sources. Caveats: sources could not be opened in this run (network blocked), so facts rest on well-known figures: Taylor/Welch, Haleiwa, P-40s, ~6 planes (Welch 4, Taylor 2), Taylor wounded, both DSC; 'about six' hedged. Contact sheet 2 passes: fixed black-trousers cover framing, smoke pillars to soft puffs, chip/caption overlaps, medal dead stretch (motion_check clean). Weak spots: stylised fighter plane shape, third figure clipping at edge in subscribe shot."
+ }
+]

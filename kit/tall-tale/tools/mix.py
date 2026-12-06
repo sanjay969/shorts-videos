@@ -337,6 +337,32 @@ def load_audio(f):
 
 
 mix = np.zeros((N, 2))
+def music_swing():
+    """1940s swing: brushed snare shuffle + walking upright bass, kick and backbeat snare join after 7 s, 132 BPM (script.json "music": "swing")"""
+    x = np.zeros(N); beat = 60 / 132; sw = beat * 2 / 3
+    def hit(i, y, g):
+        n = min(len(y), N - i)
+        if n > 0 and i >= 0: x[i:i + n] += y[:n] * g
+    brush = bp(noise(0.16), 2500, 7500) * env(int(0.16 * SR), 0.004, 9)
+    snare = (bp(noise(0.2), 1200, 6000) * env(int(0.2 * SR), 0.001, 16) + np.sin(2 * np.pi * 190 * tt(0.2)) * env(int(0.2 * SR), 0.001, 22) * 0.5)
+    kt = tt(0.3); kick = np.sin(2 * np.pi * (48 * kt + 40 * (1 - np.exp(-kt * 30)) / 30)) * np.exp(-kt * 14)
+    walk = [130.8, 146.8, 164.8, 196.0, 220.0, 196.0, 164.8, 146.8]
+    def bass(f, d=0.34):
+        n = int(d * SR); tb = np.arange(n) / SR; return (np.sin(2 * np.pi * f * tb) + 0.4 * np.sin(4 * np.pi * f * tb)) * np.exp(-tb * 7) * np.minimum(1, tb / 0.004)
+    nb = int(DUR / beat) + 2; drums_on = 7.0
+    for b in range(nb):
+        t0 = b * beat; i = int(t0 * SR)
+        hit(i, bass(walk[b % 8] / 2, 0.4), 0.35)
+        hit(i, brush, 0.10)                                              # ride-ish brush on the beat
+        hit(int((t0 + sw) * SR), brush, 0.07)                            # swung upbeat
+        if t0 >= drums_on:
+            if b % 2 == 0: hit(i, kick, 0.55)
+            else: hit(i, snare, 0.38)
+            hit(int((t0 + sw) * SR), snare, 0.10) if b % 4 == 3 else None
+    x = lp(x, 6000)
+    fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.15 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 # voice
 vf = P / 'data/narration.wav'
 voice = None
@@ -347,7 +373,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
+    m = music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_swing() if mus == 'swing' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)
