@@ -221,6 +221,9 @@ if __name__ == '__main__':
     if os.path.exists(os.path.join(ROOT, 'UPLOAD_LOCKED')) and not DRY: print('::warning::UPLOAD_LOCKED exists - skipping'); sys.exit(0)
     now = dt.datetime.now(ET); print('now ET', now.strftime('%Y-%m-%d %H:%M'))
     reconcile(now, channel_feed())
+    qd = os.path.join(ROOT, 'queue', now.strftime('%Y-%m-%d'))   # 6 Dec 2026: MP4s without meta.json were skipped silently (3 Dec)
+    if os.path.isdir(qd) and any(f.endswith('.mp4') for f in os.listdir(qd)) and not os.path.exists(os.path.join(qd, 'meta.json')):
+        print(f'::warning::{os.path.relpath(qd, ROOT)} has MP4s but no meta.json - nothing from it will upload')
     # A pending long video gets the last upload of the day: if only one upload is left in today's budget, Shorts wait
     # (they move to tomorrow's backlog slots) so the long video still goes out at 8:15 PM ET.
     long_wait = any(not e.get('video_id') and os.path.exists(os.path.join(ROOT, e['file'])) for e in load(os.path.join(ROOT, 'long', 'uploaded.json'), []))

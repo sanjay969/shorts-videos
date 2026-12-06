@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "op": "playlist_add",
+  "playlist_title": "What Happens If You…",
+  "video_ids": [
+   "y1G5DlpuqOw"
+  ]
+ },
+ {
+  "op": "playlist_add",
+  "playlist_title": "Strange True History",
+  "video_ids": [
+   "cE6IPX_fSTk"
+  ]
+ },
+ {
+  "op": "update_title",
+  "video_id": "aKttDFRpuCg",
+  "title": "D.B. Cooper Jumped With $200,000. Where Did He Go?"
+ },
+ {
+  "op": "update_title",
+  "video_id": "9Jwr3x4zOfc",
+  "title": "Flight 19: How 5 Navy Bombers Got Lost and Never Returned"
+ }
+]

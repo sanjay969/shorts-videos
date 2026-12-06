@@ -65,3 +65,6 @@
 - 2026-12-05 (lean build) | No page-reading tool without subagents: Jean Hilliard sources checked by search result titles/links only | WebSearch | owner can spot-check the MPR link | open
 - 2026-12-05 (lean build) | Whisper model still blocked (proxy); captions timed from voice line times | setup.sh | same as 29 Nov | open
 - 2026-12-06 (long job, USS Arizona) | no page-reading without subagents: facts checked via search-result headlines + established history | meta.json note, source links in description | open: owner can spot-check; 7 motion stretches of 1.1-1.2 s left in final
+- 2026-12-06 am | uploader skipped queue/2026-12-03 (MP4s, no meta.json) with no signal | git tree, yt_upload.py pending() | added ::warning:: for today's queue with MP4s but no meta.json; plan fix_rule | pending
+- 2026-12-06 am | no Short went out ET 3 Dec (no meta.json) or ET 4 Dec (no queue) | queue/, uploaded.json | not force-uploaded; owner decides on potato + molasses MP4s | open
+- 2026-12-06 am | USS Arizona long pushed ~6:57 PM ET, uploaded 10:31 PM ET: only GitHub schedule ran after the 6 PM ET dispatch | upload run list | needs external trigger ~8:20 PM ET on long days (owner) | open

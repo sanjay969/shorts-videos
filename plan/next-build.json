@@ -1,62 +1,33 @@
 {
-  "written_ist": "2026-12-03 14:20",
-  "run": "afternoon",
-  "for_et_date": "2026-12-03",
-  "note": "FINAL for ET 3 Dec (2:07 PM IST refresh; stats re-run 08:39 UTC). Morning plan kept: nothing in the new data argues against it. Mall Part 2 reached 1,030 public views in 8.1 h (passed its Part 1's 1,013) -> two-parter with a named person + $ number confirmed, so slot 3 stays the McKinley crate Part 1. Spacesuit (space/equipment what-if) stalled at 928 (+7 in 5 h) while body what-ifs (nails 1,230, hiccups 1,061, sleep 1,134) kept climbing -> slot 1 stays a BODY/food what-if (potatoes). Welden trailer 410 at 6.6 h vs Shaffer trailer 715 at the same age -> trailer cover/hook fix (rule 15g) stands for the USS Arizona trailer. Build all 3 slots; no Part 2 owed, no trailer queued for ET 3 Dec.",
-  "shorts": [
-    {
-      "file_slot": 1,
-      "slot": "series",
-      "topic": "What happens if you eat only potatoes: Chris Voigt, executive director of the Washington State Potato Commission, ate nothing but potatoes (about 20 a day, ~2,200 calories, little or no oil/toppings) for 60 days, 1 Oct - 29 Nov 2010, to prove potatoes are nutritious (protest vs their removal from a federal school-meal/WIC list). Result: lost about 21 lb, blood tests improved (cholesterol and glucose down) - doctor-supervised. Answer: you can survive a while because potatoes carry protein, potassium, vitamin C, but it's not a complete diet (no B12, low calcium/fat) - and boredom was the hardest part. Re-verify every number (CBS News, Today/NBC, Spokesman-Review 28 Nov 2010, potatopro).",
-      "title": "What Happens If You Eat Only Potatoes",
-      "hook": "How many potatoes would you have to eat every single day to stay alive on nothing else?",
-      "cover_text": "20 A DAY",
-      "variety_hint": "Hook type = VIEWER QUESTION (not POV, not a quote - the last two Shorts used those). Structure = day-counter diary: DAY 1 -> DAY 60 chips, weigh-in + blood-test card at the end, then the answer + take. Look = bright daylight farm kitchen, warm yellow/brown palette, opens TOP-DOWN on a table piled with 20 potatoes; cover = text on the LEFT side, potato pile, no standing character, no circle. Music = light plucky marimba (no drone - the spacesuit used a drone). Captions: a new highlight color (warm yellow, not cyan). Description ending = a verdict line.",
-      "why": "Body/food what-if is the safest slot: nails 1,230 public views and 75.8% avg view (24-30 Nov Analytics, best series retention), hiccups 1,057, spacesuit 921 at 4.6 h (2 Dec 6:02 PM ET, ~ median pace). A real named American + a number + a clear answer (rules 4, 9, 13)."
-    },
-    {
-      "file_slot": 2,
-      "slot": "true story",
-      "topic": "Great Molasses Flood, Boston North End, 15 Jan 1919 ~12:40 PM: a 50-ft steel tank of the Purity Distilling / United States Industrial Alcohol (USIA) company burst, sending ~2.3 million gallons of molasses in a wave up to ~25 ft high at ~35 mph; 21 dead, ~150 injured. Witnesses described the rivets popping like machine-gun fire. Answer: the tank was badly built (thin steel, never properly tested, it leaked so badly it was painted brown), a court auditor found USIA liable after years of hearings (about $628,000 paid), and Massachusetts then required engineers to sign off on such structures. Molasses got deadlier as it cooled in the cold air (thickened, trapped people). Re-verify (Massachusetts Historical Society, Boston Globe, Smithsonian, Stephen Puleo's 'Dark Tide').",
-      "title": "What Killed 21 People in Boston in 1919?",
-      "hook": "Pop. Pop. Pop. Rivets were firing out of a tank like bullets, and inside it sat two million gallons of molasses.",
-      "cover_text": "25-FOOT WAVE",
-      "variety_hint": "Hook type = SOUND / OBJECT CLOSE-UP (rivets popping on a steel seam, sound first, black frame for 0.3 s). Structure = minute-by-minute clock chips (12:40 PM -> 12:41 -> after) then the cause and the court verdict. Look = cold sepia/brown winter 1919 harbor, high drone angle down the street; cover = text in the BOTTOM third, the tank silhouette with the brown wave, no character close-up, no red circle. Music = low brass hits + ticking, drop out at the burst. Take line = 'It took a flood of molasses to make someone sign off on the steel.' Source tag at payoff (e.g. 'Source: Massachusetts Historical Society'). Description ending = an extra fact.",
-      "why": "Answer stories hold retention (Mothman Part 2 68.2% and Black Friday 92.9% vs 'no one knows' 48-57%, rule 9); true-story slot keeps ~950-1,000 (lightning 983, mall P1 1,010 public). A famous-but-not-overdone US disaster with a clear cause and a strange image = curiosity without a 'nobody knows' ending. Question title = a different formula from slots 1 and 3."
-    },
-    {
-      "file_slot": 3,
-      "slot": "part 1",
-      "topic": "Charles McKinley, 25, a shipping clerk in New York, mailed himself to his parents' home near Dallas in a wooden crate in September 2003 (a co-worker's company shipping account, about $550, labeled as computer/clothes), riding ~15 hours in cargo holds through several airports. Part 1 ends when the crate arrives at his parents' door in DeSoto, Texas and the delivery driver sees eyes through the slats - cliffhanger: 'what happened when the box opened?'. Part 2 (ET 4 Dec slot 2) = he pops out, the driver calls police, FBI/TSA probe, charges (stowaway / federal), outcome and the security change. Write part2_plan in meta.json. Re-verify every fact incl. city, cost, hours and the outcome (CBS News Sept 2003, Deseret News 10 Sep 2003, NBC News, Lawrence Journal-World).",
-      "title": "$550 to Fly Home in a Wooden Crate (Part 1)",
-      "hook": "The shipping label said 'computer and clothes.' Inside the crate, a 25-year-old man was holding his breath.",
-      "cover_text": "$550. ONE CRATE.",
-      "variety_hint": "Hook type = DOCUMENT CLOSE-UP (the shipping label filling the frame, then pull back to the crate). Structure = 3 legs of the trip with an airport-code route line (NYC -> ... -> DFW) and an hour counter, ending on the driver's eyes at the slats (cliffhanger). Look = dark cargo hold, amber cargo lights, handheld sway; cover = the crate close-up with stencil text centered on the wood, no standing character, no circle. Music = no bed at first (engine hum + wood creak), low pulse only from the 2nd leg. End line: 'Part 2 tomorrow. Subscribe so you don't miss it.' Description ending = 'Part 2 tomorrow at 7:30 PM ET' pointer.",
-      "why": "Part 1 with ONE real named American + a $ number is the best Part 1 type: mall P1 1,010 public views (best Part 1 ever) vs Mothman creature P1 390 (rule 13); Part 2s then beat Part 1 (Mothman P2 999, mall P2 715 in 3.1 h, 19 likes). Title avoids the 'He ...' opener (rule 4)."
-    }
-  ],
-  "long": {
-    "topic": "The USS Arizona 'unknowns': after Pearl Harbor (7 Dec 1941) the remains of Arizona crew recovered from the ship were buried as 'Unknown' at the National Memorial Cemetery of the Pacific (Punchbowl, Honolulu). In 2026 the DPAA said enough families had given DNA (threshold met, April 2026) and began disinterring the Arizona unknown graves (Oct-Nov 2026) to identify them ahead of the 85th anniversary. Story: who these men were, why they were never named (fire, the ship still holds ~900 men), how the Oklahoma unknowns project (2015-2021, ~355 identified) proved it works, and what families are waiting for. An answer-shaped long (how they get names back), not a 'no one knows' case. Re-verify every figure (dpaa.mil, militarytimes.com 24 Apr 2026, stripes.com 6 Nov 2026, nationalww2museum.org, cbsnews.com).",
-    "search_phrase": "uss arizona unknowns identified",
-    "title": "Pearl Harbor's Unknown Sailors Are Getting Their Names Back",
-    "variety_hint": "Different from Welden (investigation, clue-by-clue, manila evidence cards) and Shaffer (CCTV timeline): structure = ONE family's story first (a named sailor whose family gave DNA, if sources name one), then the science, then the ceremony; cold open = the quiet harbor at dawn with oil sheen ('the ship still leaks'), no map card, no evidence board; palette = dawn gold + navy blue; music = solemn strings, no thriller drones. Keep the tone respectful (real war dead).",
-    "why": "85th Pearl Harbor anniversary is Mon 7 Dec 2026 (next long job Fri 4 Dec IST = ET 3 Dec evening) and the disinterment is live US news, so search demand rises this week. Longs on 'no one knows' cases keep getting ~0 (Shaffer 3 views in 3 days, Flight 19 4, D.B. Cooper 3; traffic only channel page/subscriber) — test an answer-shaped, news-driven long. Backup long: Yuba County Five (California, Feb 1978), search 'yuba county five'."
-  },
-  "fix_rules": [
-    "HARD CAP 28.0 s for every Short, target 22-27 s (aim ~24 s). 2 Dec: 25.98 / 27.33 / 22.13 s OK. Cut words, not the sign-off.",
-    "Sign-off spoken: 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if'; Part 1: 'Part 2 tomorrow. Subscribe so you don't miss it.'). Last line complete + ~0.6 s breath; every question answered (Part 1 excepted). Never 'Follow'.",
-    "Every Short meta.json entry carries 'slot' + 'variety' {hook_type, structure, opening_shot, palette, music, captions, transitions, length_s, cover_layout, delivery} and the SAME object is appended to variety-log.json 'shorts' - this includes the trailer Short written by the LONG job (3 Dec: the Welden trailer used a different schema and was not in variety-log; backfilled).",
-    "Variety (RUNBOOK rule 15): the last 3 hook types were second-person POV, dialogue quote, clock-time fact sentence -> today use viewer question / sound close-up / document close-up as in the variety_hints. No hook type, palette, music mood or cover layout 3 Shorts in a row.",
-    "NEW 3 Dec (trailer covers): the last 3 trailer covers from the long job (Flight 19, Shaffer, Welden) all = 2-line caps text at the TOP + centered standing figure. Next trailer (USS Arizona, queue/2026-12-04): object/place cover (e.g. the memorial at dawn or a dog tag), text bottom or side, no standing figure.",
-    "The 3 titles of one ET day use 3 different formulas (today: What Happens If / question / $ number + noun). No 'He ...' opener.",
-    "One original 'take' line per Short in script.json 'take' (verdict / why it matters), and one small on-screen source tag for 2-3 s at the payoff of every true-story / Part 1 / Part 2 Short (meta.json 'source_tag'). 2 Dec builds did this - keep it.",
-    "Descriptions rotate their ending (extra fact / verdict / question / Part-2 pointer) - 2 Dec did extra fact / verdict / long pointer; today = verdict / extra fact / Part-2 pointer.",
-    "Slots 1-2 = stories WITH an answer (rule 9). 'No one knows' only for longs, trailers, Part 1.",
-    "Part 1 writes 'part2_plan' into meta.json (the facts and the stand-alone opener for tomorrow's Part 2). Part 2 opens on its strongest stand-alone fact, then a one-line 'Yesterday:' recap.",
-    "NEW 3 Dec: scripts/yt_upload.py now puts '▶ Part 1: <link>' at the top of every '(Part 2)' description automatically (matching title stem in queue/*/uploaded.json). The Part 2 title MUST be exactly the Part 1 title with '(Part 1)' -> '(Part 2)'.",
-    "Long job: push the long before 8:00 PM ET (Welden 9:02 PM, Shaffer 9:05 PM, Flight 19 10:10 PM). Benchmark the scene before the final render, start the final render within 60 min of run start, max 1 restart.",
-    "Long cards: every 2D card/map/board beat needs constant motion (6-8% push + pan, or a moving pin/pen); motion_check 0 DEAD stretches over 1.0 s before the x265 pass.",
-    "Long titles: the last 3 longs all used 'What (Really) Happened to X?' - the USS Arizona long keeps its different, answer-shaped title ('Pearl Harbor's Unknown Sailors Are Getting Their Names Back'); thumbnail layout must differ from the Welden/Shaffer thumbnails.",
-    "NEW 3 Dec pm: series slot = body/food/everyday what-ifs (the 3 best series Shorts are all body topics, 1,06-1,23K); space/gear what-ifs (spacesuit 928, stalled after 5 h) only once a week at most."
-  ]
+ "written_ist": "2026-12-06 09:20",
+ "for_et_date": "2026-12-06",
+ "note": "for_et_date = ET date of the next build/upload (run happened 10:38 PM ET on 5 Dec; 5 Dec Short already live).",
+ "shorts": [
+  {
+   "file_slot": 1,
+   "slot": "true story",
+   "topic": "2nd Lts. George Welch and Kenneth Taylor, 7 Dec 1941, Oahu: after a late night (dance/poker, Taylor pulled on his tuxedo trousers) they drove to Haleiwa airfield, took off in P-40s and shot down several Japanese planes. Re-verify every detail and count (military.com 'what the movie Pearl Harbor got right and wrong', National WWII Museum, USAF museum). Do not invent quotes. End with a complete answer: what they did and the medals (Distinguished Service Cross).",
+   "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
+   "hook": "The attack started, and he grabbed the first pants he found: last night's tuxedo.",
+   "cover_text": "TUXEDO PANTS",
+   "variety_hint": "Hook = object close-up (tuxedo trousers with satin stripe over a chair, engine noise). Structure = timeline from dawn, then tally, then verdict. Look = warm lamp-lit barracks to bright Hawaii morning; cover = object only, text in bottom third, no standing figure, no circle. Music = swing snare turning into drums (not musicbox, pluck or pulse). Source tag + one take line.",
+   "long_video_id": "cE6IPX_fSTk",
+   "why": "Upload 6 PM ET 6 Dec runs straight into Pearl Harbor's 85th anniversary; real US story with a clear answer; alternates after the freeze what-if (1,144 at 4.6 h); can point to the new USS Arizona long."
+  }
+ ],
+ "long": {
+  "topic": "Martin family, Portland, Oregon: parents and three daughters drove out for Christmas greenery on 7 Dec 1958 and vanished; two girls were found in 1959; the car was located in the Columbia River and remains identified decades later. Verify names, dates, what was identified and what is still unproven about the cause (cbsnews.com, kcra.com, katu.com, Wikipedia). Handle children's deaths gently.",
+  "search_phrase": "martin family 1958",
+  "title": "The Christmas Tree Trip That Took 67 Years to Solve",
+  "variety_hint": "Differ from USS Arizona: cold open on a sonar blip, structure = backwards from the recovery to 1958; green river + Christmas red; new music (not solemn strings); thumbnail = car shape underwater, text on one side.",
+  "why": "Answer-shaped, recently resolved, December timing. Four 'no one knows' longs sit at 3-5 views."
+ },
+ "fix_rules": [
+  "One Short per day, no trailer Shorts (overrides older 3-per-day lines).",
+  "Write queue/<ET date>/meta.json before or with the MP4s; without it nothing uploads.",
+  "22-27 s, hard cap 28; complete last line; sign-off 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if').",
+  "Cover max 3 words, bottom third or side, no full standing figure.",
+  "Rotate hook type, palette, music, cover layout; append variety-log.json; keep take line and source tag.",
+  "Next Short (ET 7 Dec) candidate: Martin family 1958 (68th anniversary) if not saved only for the long; use a different look."
+ ]
 }
