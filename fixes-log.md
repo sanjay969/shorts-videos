@@ -70,3 +70,5 @@
 - 2026-12-06 am | USS Arizona long pushed ~6:57 PM ET, uploaded 10:31 PM ET: only GitHub schedule ran after the 6 PM ET dispatch | upload run list | needs external trigger ~8:20 PM ET on long days (owner) | open
 
 - 2026-12-06 (build): run had no web access for page reads (WebSearch gave titles only; proxy 403), so Welch/Taylor facts were not re-read from the sources; wording hedged ("about six"). Whisper model download blocked: caption word times are spread evenly inside exact line times. Added music_swing to kit/tall-tale/tools/mix.py.
+
+- 2026-12-07 (lean build): Whisper still blocked (proxy), captions timed from voice line times; facts not page-read (no web), hedged wording | setup.sh | open

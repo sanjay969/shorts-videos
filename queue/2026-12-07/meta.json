@@ -1,0 +1,68 @@
+[
+ {
+  "file": "1-gage-rod.mp4",
+  "cover": "1-gage-rod.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If a Rod Goes Through Your Head",
+  "cover_text": "ROD THROUGH HEAD",
+  "hook": "An iron rod went through his skull, and he sat up talking.",
+  "description": "Vermont, 1848: railroad foreman Phineas Gage survived an iron rod through his head, lived almost 12 more years and later drove stagecoaches in Chile. The legend says far more than the records do. Would you have believed it? #phineasgage #history #truestory #whathappensif #shorts",
+  "tags": [
+   "phineas gage",
+   "what happens if",
+   "true story",
+   "history",
+   "brain",
+   "vermont 1848",
+   "strange history"
+  ],
+  "take": "The brain can take more than the legend says.",
+  "source_tag": "Source: Harvard Warren Museum, Wikipedia",
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title + head diagram",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.0,
+    "type": "date card SEP 13 1848",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9.4,
+    "type": "rod path diagram",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 12.3,
+    "type": "80 FEET counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 15.0,
+    "type": "1848-1860 timeline counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 16.3,
+    "type": "legend card + EXAGGERATED stamp",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Script checked once vs Harvard Warren Museum/Wikipedia facts (sources not page-read: no web access, wording hedged: 'almost twelve years', 'eighty feet'). Question 'what happens if a rod goes through your head' answered in last line. QA sheet 2 passes; fixed: oversized face in outro, stamp/source tag placement, horses off-frame, 4 DEAD stretches (motion_check now clean). Loudness -14.6 LUFS.",
+  "variety": {
+   "hook_type": "myth-vs-truth shock fact (iron rod through the head, he sat up talking)",
+   "structure": "shock fact, date card, step-by-step accident, rod path diagram, landing + walking, 12-year timeline, legend stamped EXAGGERATED, real later life, sign-off, loop to cover",
+   "opening_shot": "cartoon head diagram with an iron rod through it, big stacked words, sparks",
+   "palette": "navy + rust orange + steel grey, violet-pink sunset meadow",
+   "set": "sunset-violet meadow work site with boulders, 2D diagram and stagecoach cards",
+   "music": "new 'marimba' bed",
+   "captions": "white Inter Black, amber highlight, y 1300, slide",
+   "transitions": "hard cuts between 3D and 2D cards, smear whip on landing, zoom-blur on loop",
+   "length_s": 26.4,
+   "cover_layout": "left-aligned 3-line stack ROD / THROUGH / HEAD at top, head diagram with rod below, no figure",
+   "delivery": "af_heart x1.1"
+  }
+ }
+]
