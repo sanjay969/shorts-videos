@@ -72,3 +72,5 @@
 - 2026-12-06 (build): run had no web access for page reads (WebSearch gave titles only; proxy 403), so Welch/Taylor facts were not re-read from the sources; wording hedged ("about six"). Whisper model download blocked: caption word times are spread evenly inside exact line times. Added music_swing to kit/tall-tale/tools/mix.py.
 
 - 2026-12-07 (lean build): Whisper still blocked (proxy), captions timed from voice line times; facts not page-read (no web), hedged wording | setup.sh | open
+
+- 2026-12-08 build: article pages could not be opened (permission denied), so 1904 marathon facts were not page-verified; Whisper model download blocked (ProxyError), caption word timings estimated from line times.

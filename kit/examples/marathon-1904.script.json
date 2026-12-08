@@ -1,0 +1,58 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lead": 0.15,
+ "outro": 0.6,
+ "gap": 0.1,
+ "music": "ragtime",
+ "title": "He Won the 1904 Marathon on Rat Poison",
+ "take": "And none of it broke a single rule.",
+ "sources": [
+  "Smithsonian Magazine: The 1904 Olympic Marathon May Have Been the Strangest Ever",
+  "Wikipedia: Athletics at the 1904 Summer Olympics - Men's marathon",
+  "Popular Science: Olympic runner rat poison Thomas Hicks"
+ ],
+ "capStyle": {
+  "y": 1360,
+  "size": 88,
+  "hi": "#FFD43B",
+  "anim": "bounce",
+  "plate": "rgba(36,22,12,0.82)",
+  "fill": "#FFF6E0",
+  "stroke": "#1A0F06"
+ },
+ "lines": [
+  {
+   "text": "Your trainer hands you rat poison, in the middle of an Olympic race.",
+   "caps": "Your | trainer | hands | you | *rat | *poison, | in the | middle | of an | *Olympic | race."
+  },
+  {
+   "text": "Saint Louis, 1904. Ninety degrees, thick dust, and barely any water.",
+   "caps": "Saint | Louis, | *1904. | *90\u00b0~Ninety | degrees, | thick | *dust, | and | barely | any | *water."
+  },
+  {
+   "text": "One runner rides eleven miles in a car, jogs in first, and gets busted.",
+   "caps": "One | runner | rides | *11~eleven | miles | in a | *car, | jogs in | *first, | and gets | *busted."
+  },
+  {
+   "text": "So the gold goes to Thomas Hicks.",
+   "caps": "So the | *gold | goes to | Thomas | Hicks."
+  },
+  {
+   "text": "His trainers fed him strychnine twice, with egg whites and brandy.",
+   "caps": "His | trainers | fed him | *strychnine | *twice, | with | egg | whites | and | *brandy."
+  },
+  {
+   "text": "Seeing things, he was practically carried over the line.",
+   "caps": "Seeing | *things, | he was | practically | *carried | over the | line."
+  },
+  {
+   "text": "And none of it broke a single rule.",
+   "caps": "And | *none | of it | broke a | single | *rule."
+  },
+  {
+   "text": "Subscribe for one strange true story every night.",
+   "caps": "*Subscribe | for one | strange | true | story | every | night."
+  }
+ ]
+}

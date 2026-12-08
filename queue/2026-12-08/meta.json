@@ -1,0 +1,68 @@
+[
+ {
+  "file": "1-marathon-rat-poison.mp4",
+  "cover": "1-marathon-rat-poison.cover.jpg",
+  "slot": "true story",
+  "title": "He Won the 1904 Marathon on Rat Poison",
+  "cover_text": "RAT POISON",
+  "hook": "Your trainer hands you rat poison, in the middle of an Olympic race.",
+  "description": "St. Louis, 1904: Thomas Hicks won the Olympic marathon after his trainers dosed him with strychnine, egg whites and brandy. The first man across the line had ridden part of the way in a car. #1904olympics #marathon #truestory #history #shorts",
+  "tags": [
+   "1904 olympics",
+   "marathon",
+   "thomas hicks",
+   "fred lorz",
+   "strange history",
+   "true story",
+   "st louis"
+  ],
+  "take": "And none of it broke a single rule.",
+  "source_tag": "Source: Smithsonian, Wikipedia",
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.7,
+    "type": "US map pin + date",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 5.1,
+    "type": "thermometer counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9.3,
+    "type": "mile counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 15.6,
+    "type": "dose stamps",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 20.9,
+    "type": "rule-book collage + stamp",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Script checked once. Facts from background knowledge, corroborated only by search result titles (article pages not read). QA sheet 2 passes; fixed small figures, bottle over trainer's face, chip placement. motion_check clean, -13.7 LUFS. Caption word timings estimated (Whisper unavailable).",
+  "variety": {
+   "hook_type": "second-person scene (your trainer hands you rat poison)",
+   "structure": "second-person shock, race conditions, the cheat who rode a car, the real winner's dosing, carried over the line, rule-book verdict, sign-off, loop",
+   "opening_shot": "dizzy runner and trainer holding out a spoon on a dirt road, poison bottle floating top right",
+   "palette": "hot ochre/yellow dust road + teal cards",
+   "set": "1904 dirt country road with fences, poles, open car, FINISH banner",
+   "music": "new 'ragtime' stride piano bed",
+   "captions": "cream Inter Black on dark brown plate, y 1360, bounce",
+   "transitions": "hard cuts between 3D and sunburst cards, smear on race, zoom-blur on loop",
+   "length_s": 25.9,
+   "cover_layout": "one-line yellow 'RAT POISON' across lower third, two waist-up-to-full figures, bottle top right",
+   "delivery": "af_heart x1.1"
+  }
+ }
+]

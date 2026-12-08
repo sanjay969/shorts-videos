@@ -363,6 +363,27 @@ def music_swing():
     fade = np.ones(N); fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.15 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_ragtime():
+    """1904 saloon ragtime: stride left hand + syncopated right-hand tack piano, 104 BPM (script.json "music": "ragtime")"""
+    x = np.zeros(N); beat = 60 / 104
+    def note(f, d, g, at):
+        n = int(d * SR); tb = np.arange(n) / SR
+        y = (np.sin(2*np.pi*f*tb) + 0.5*np.sin(2*np.pi*f*2.004*tb) + 0.22*np.sin(2*np.pi*f*3.01*tb)) * np.exp(-tb*6.5) * np.minimum(1, tb/0.003)
+        i = int(at*SR); k = min(n, N-i)
+        if k > 0: x[i:i+k] += y[:k]*g
+    prog = [(65.4,[261.6,329.6,392]), (87.3,[261.6,349.2,440]), (73.4,[246.9,293.7,392]), (65.4,[261.6,329.6,392])]
+    mel = [659.3,784,880,784,659.3,587.3,523.3,587.3, 698.5,880,1046.5,880,698.5,659.3,587.3,523.3]
+    for b in range(int(DUR/beat)+2):
+        bass, ch = prog[(b//4) % 4]; t0 = b*beat
+        if b % 2 == 0: note(bass*(1.5 if b % 4 == 2 else 1), 0.45, 0.8, t0)
+        else:
+            for f in ch: note(f, 0.28, 0.22, t0)
+        for j, off in enumerate([0, 0.75, 1.5]):
+            if b % 2 == 0: note(mel[(b//2*3+j) % 16], 0.3, 0.2, t0+off*beat/1.0)
+    x = lp(x, 4500)
+    fade = np.ones(N); fo = int(1.0*SR); fade[-fo:] = np.linspace(1,0,fo)
+    return x / (np.abs(x).max()+1e-9) * fade
+
 # voice
 vf = P / 'data/narration.wav'
 voice = None
@@ -373,7 +394,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_swing() if mus == 'swing' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
+    m = music_ragtime() if mus == 'ragtime' else music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_swing() if mus == 'swing' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)
