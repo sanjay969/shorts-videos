@@ -1,0 +1,61 @@
+[
+ {
+  "file": "1-mike-headless-chicken.mp4",
+  "cover": "1-mike-headless-chicken.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If a Chicken Loses Its Head",
+  "cover_text": "STILL ALIVE?",
+  "hook": "Would your dinner get up and walk around? One did, for eighteen months.",
+  "description": "Fruita, Colorado, 1945: Mike the chicken lived about 18 months after the axe missed his brain stem, fed with an eyedropper. Would you have gone to see him? #mikethechicken #truestory #strangehistory #whathappensif #shorts",
+  "tags": [
+   "mike the headless chicken",
+   "fruita colorado",
+   "what happens if",
+   "strange true story",
+   "1945",
+   "chicken",
+   "brain stem"
+  ],
+  "take": "His brain stem was still on duty, and that was enough for eighteen months.",
+  "source_tag": "Source: Guinness World Records, Britannica",
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.5,
+    "type": "Colorado map pin + date",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 11,
+    "type": "brain-stem diagram",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 17,
+    "type": "sideshow poster + 18-month counter",
+    "engine": "kit-dom"
+   }
+  ],
+  "variety": {
+   "hook_type": "viewer question (would your dinner get up and walk around?)",
+   "structure": "question, date/map card, farm yard, the morning surprise, brain-stem diagram, eyedropper, sideshow + 18-month counter, why, sign-off, festival, loop to cover",
+   "opening_shot": "cartoon headless chicken strutting past a red barn with a '?' bubble, text stacked left",
+   "palette": "1940s barn red + night farm green + lantern amber",
+   "set": "night barnyard, barn, lantern, sideshow stage, bunting festival",
+   "music": "new 'banjo' bluegrass roll bed, 124 BPM",
+   "captions": "white Inter Black, gold keyword highlight, y 1400, pop",
+   "transitions": "hard cuts between yard scenes and cards, camera drifts, zoom-blur on loop",
+   "length_s": 26.35,
+   "cover_layout": "two stacked left-aligned words STILL / ALIVE?, chicken with ? bubble on the right, no circle",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-09",
+   "file": "1-mike-headless-chicken.mp4",
+   "title": "What Happens If a Chicken Loses Its Head"
+  },
+  "self_review": "Script checked once vs Guinness/Britannica; every question answered (dinner->walked 18 months, why->brain stem). 2 QA sheet passes: fixed cover crop, dropper target, empty WHY frames, 2.1 s dead brain card (motion_check now clean). Loudness -15.4 LUFS. Whisper download blocked, caption timing estimated inside exact voice lines. No gore."
+ }
+]

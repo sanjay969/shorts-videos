@@ -76,3 +76,4 @@
 - 2026-12-08 build: article pages could not be opened (permission denied), so 1904 marathon facts were not page-verified; Whisper model download blocked (ProxyError), caption word timings estimated from line times.
 
 - 2026-12-09 am | Actions scan since 5 Dec: all upload/stats/edit runs success; Shorts uploaded ET 5-8 Dec in slot | actions runs, uploaded.json | nothing to fix; 3 new Shorts queued for playlists | see channel-edit run
+- 2026-12-09 build: Whisper model download blocked by proxy, word timings estimated within exact TTS line windows; HyperFrames/Lemo not used (lean run, kit-DOM graphics).
