@@ -1,33 +1,32 @@
 {
- "written_ist": "2026-12-06 09:20",
- "for_et_date": "2026-12-06",
- "note": "for_et_date = ET date of the next build/upload (run happened 10:38 PM ET on 5 Dec; 5 Dec Short already live).",
+ "written_ist": "2026-12-09 09:15",
+ "for_et_date": "2026-12-09",
+ "note": "for_et_date = ET date of the next build/upload (run happened 10:39 PM ET on 8 Dec; 8 Dec Short already live).",
  "shorts": [
   {
    "file_slot": 1,
-   "slot": "true story",
-   "topic": "2nd Lts. George Welch and Kenneth Taylor, 7 Dec 1941, Oahu: after a late night (dance/poker, Taylor pulled on his tuxedo trousers) they drove to Haleiwa airfield, took off in P-40s and shot down several Japanese planes. Re-verify every detail and count (military.com 'what the movie Pearl Harbor got right and wrong', National WWII Museum, USAF museum). Do not invent quotes. End with a complete answer: what they did and the medals (Distinguished Service Cross).",
-   "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
-   "hook": "The attack started, and he grabbed the first pants he found: last night's tuxedo.",
-   "cover_text": "TUXEDO PANTS",
-   "variety_hint": "Hook = object close-up (tuxedo trousers with satin stripe over a chair, engine noise). Structure = timeline from dawn, then tally, then verdict. Look = warm lamp-lit barracks to bright Hawaii morning; cover = object only, text in bottom third, no standing figure, no circle. Music = swing snare turning into drums (not musicbox, pluck or pulse). Source tag + one take line.",
-   "long_video_id": "cE6IPX_fSTk",
-   "why": "Upload 6 PM ET 6 Dec runs straight into Pearl Harbor's 85th anniversary; real US story with a clear answer; alternates after the freeze what-if (1,144 at 4.6 h); can point to the new USS Arizona long."
+   "slot": "series",
+   "topic": "Mike the Headless Chicken, Fruita, Colorado: farmer Lloyd Olsen, September 1945; the bird lived about 18 months because most of the brain stem was left, and was fed and watered with a dropper; died 1947; the town still holds a festival. Verify with Guinness World Records, Britannica, miketheheadlesschicken.org. No blood, no beheading shown: cut away before the axe.",
+   "title": "What Happens If a Chicken Loses Its Head",
+   "hook": "Would your dinner get up and walk around? One did, for eighteen months.",
+   "cover_text": "STILL ALIVE?",
+   "variety_hint": "Hook = viewer question. Cover = split or side layout: cartoon chicken on the right with a '?' bubble where the head would be, text stacked left; no gore. Look = 1940s barnyard green + barn red (not ochre, navy or ice blue). Music = banjo/bluegrass bed. Structure = question, farm night, the morning surprise, why (brain stem diagram), road show, verdict. Source tag: Guinness World Records.",
+   "why": "Series slot after a true story; living-creature what-if with a clear science answer. Freeze (1,295, 72%) beat the injury story rod (826)."
   }
  ],
  "long": {
-  "topic": "Martin family, Portland, Oregon: parents and three daughters drove out for Christmas greenery on 7 Dec 1958 and vanished; two girls were found in 1959; the car was located in the Columbia River and remains identified decades later. Verify names, dates, what was identified and what is still unproven about the cause (cbsnews.com, kcra.com, katu.com, Wikipedia). Handle children's deaths gently.",
+  "topic": "Martin family, Portland, Oregon: parents and three daughters drove out for Christmas greenery on 7 Dec 1958 and vanished; two girls were found in 1959; the car was located in the Columbia River and remains were identified by DNA in 2026. Verify who exactly was identified and what remains unproven about the cause (nbcnews.com, kcra.com, katu.com, Wikipedia). Handle children's deaths gently.",
   "search_phrase": "martin family 1958",
   "title": "The Christmas Tree Trip That Took 67 Years to Solve",
   "variety_hint": "Differ from USS Arizona: cold open on a sonar blip, structure = backwards from the recovery to 1958; green river + Christmas red; new music (not solemn strings); thumbnail = car shape underwater, text on one side.",
-  "why": "Answer-shaped, recently resolved, December timing. Four 'no one knows' longs sit at 3-5 views."
+  "why": "Answer-shaped, recently resolved, December timing. Open-ended mystery longs sit at 3-13 views."
  },
  "fix_rules": [
-  "One Short per day, no trailer Shorts (overrides older 3-per-day lines).",
+  "One Short per day, no trailer Shorts (overrides older 3-per-day lines). Do not skip a day: 3-4 Dec without uploads fell to 285 and 133 views.",
   "Write queue/<ET date>/meta.json before or with the MP4s; without it nothing uploads.",
   "22-27 s, hard cap 28; complete last line; sign-off 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if').",
-  "Cover max 3 words, bottom third or side, no full standing figure.",
-  "Rotate hook type, palette, music, cover layout; append variety-log.json; keep take line and source tag.",
-  "Next Short (ET 7 Dec) candidate: Martin family 1958 (68th anniversary) if not saved only for the long; use a different look."
+  "Cover max 3 words with a clear living character mid-situation; split or side layout this time; no object-only cover.",
+  "First 2 s: movement plus the impossible fact; date and place after.",
+  "Rotate hook type, palette, music, cover layout, delivery pace; append variety-log.json; keep take line and source tag."
  ]
 }

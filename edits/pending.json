@@ -1,1 +1,4 @@
-[]
+[
+ {"op": "playlist_add", "playlist_title": "What Happens If You…", "video_ids": ["K23NTWkeYSk"]},
+ {"op": "playlist_add", "playlist_title": "Strange True History", "video_ids": ["NJcYyoaXbUI", "2BYfnNTtXo8"]}
+]
