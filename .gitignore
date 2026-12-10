@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+kit/tall-tale/data/
+kit/tall-tale/renders/
+kit/tall-tale/review/
