@@ -77,3 +77,5 @@
 
 - 2026-12-09 am | Actions scan since 5 Dec: all upload/stats/edit runs success; Shorts uploaded ET 5-8 Dec in slot | actions runs, uploaded.json | nothing to fix; 3 new Shorts queued for playlists | see channel-edit run
 - 2026-12-09 build: Whisper model download blocked by proxy, word timings estimated within exact TTS line windows; HyperFrames/Lemo not used (lean run, kit-DOM graphics).
+
+- 2026-12-10 build: page reading blocked, so May Pierstorff details (48.5 lb, chick rate, Feb 19, mom's cousin) were not checked on a source page. Whisper model download blocked again; caption timing estimated.

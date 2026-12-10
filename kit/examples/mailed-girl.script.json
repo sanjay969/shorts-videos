@@ -1,0 +1,63 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lead": 0.1,
+ "outro": 0.6,
+ "gap": 0.08,
+ "music": "waltz",
+ "title": "She Was Mailed to Grandma for 53 Cents",
+ "take": "Really, it was just a very cheap train ticket.",
+ "sources": [
+  "Smithsonian National Postal Museum: Very Special Deliveries / Precious Packages",
+  "Wikipedia: Charlotte May Pierstorff",
+  "Lewiston Tribune: getting daughter from Grangeville to Lewiston in 1914"
+ ],
+ "capStyle": {
+  "y": 1390,
+  "size": 86,
+  "hi": "#C8231B",
+  "anim": "slide",
+  "plate": "rgba(255,242,214,0.96)",
+  "fill": "#2A1C12",
+  "stroke": "#FFF2D6",
+  "x": 530
+ },
+ "lines": [
+  {
+   "text": "Fifty-three cents. That's what it cost to mail this little girl.",
+   "caps": "*53~Fifty | *cents. | That's | what it | cost | to *mail~to | this | little | *girl."
+  },
+  {
+   "text": "Idaho, nineteen fourteen. May Pierstorff, almost six, wants to see Grandma.",
+   "caps": "*Idaho, | *1914~nineteen | May | Pierstorff, | almost | *six, | wants | to see | *Grandma."
+  },
+  {
+   "text": "Her parents spot a loophole in the new parcel post.",
+   "caps": "Her | parents | spot a | *loophole | in the | new | *parcel | post."
+  },
+  {
+   "text": "May is just under the fifty pound limit.",
+   "caps": "May is | just | under | the | *50~fifty | pound | *limit."
+  },
+  {
+   "text": "So the stamps go on her coat, at the baby chicken rate.",
+   "caps": "So the | *stamps | go on | her | *coat, | at the | baby | *chicken | rate."
+  },
+  {
+   "text": "No box. She rides the mail car, with a relative who works there.",
+   "caps": "*No | *box. | She | rides | the | *mail | car, | with a | *relative | who | works | there."
+  },
+  {
+   "text": "Really, it was just a very cheap train ticket.",
+   "caps": "Really, | it was | just a | very | *cheap | train | *ticket."
+  },
+  {
+   "text": "Soon after, the Post Office said no more mailing people.",
+   "caps": "Soon | after, | the | Post | Office | said | *no | *more | mailing | *people."
+  },
+  {
+   "text": "Subscribe for one strange true story every night.",
+   "caps": "*Subscribe | for one | strange | true | story | every | night."
+  }
+ ]
+}

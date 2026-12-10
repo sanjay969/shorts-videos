@@ -1,420 +1,165 @@
-// D.B. COOPER (Nov 24, 1971): the shot list (Tall Tale 3D, normal brightness, mystery tone).
-// The hijacker is drawn as a generic cartoon man in a dark suit (no real likeness).
+// SHE WAS MAILED TO GRANDMA FOR 53 CENTS — May Pierstorff, Idaho, 19 Feb 1914. Snowy post office, mail train, waltz.
 import * as THREE from 'three';
-import { ctx, clamp, lerp, seg, eo, eio, eob } from './core/lib.js';
-import { L, Le, Wd, T } from './core/timing.js';
-import { camera } from './core/engine.js';
+import { ctx, clamp, lerp, eo, eio, eob, rnd } from './core/lib.js';
+import { L, Wd } from './core/timing.js';
+import { Toon, INK } from './core/toon.js';
 import * as WD from './core/world.js';
-import * as PR from './core/props.js';
-import * as TW from './core/town.js';
-import * as W from './core/winter.js';
-import * as SK from './core/sky.js';
-import { Toon, PROPS } from './core/toon.js';
+import { V3, blink, talk, makeShoot } from './jh.js';
+import { followBtn, zoomBlur, smear } from './f19.js';
+import { chip, tornPaper } from './hic.js';
+import { sourceTag } from './vac.js';
 
-const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
-const mix = (a, b, k) => a.clone().lerp(b, k);
-const talk = (t, on = 1) => (on ? 0.25 + 0.75 * Math.abs(Math.sin(t * 13)) * (0.6 + 0.4 * Math.sin(t * 5.3)) : 0);
-const blink = (t, off = 0) => (((t + off) % 3.3) < 0.12 ? 1 : 0);
-const G = TW.gesture;
-const INK = '#1F1C33';
-const NT = '#A8B4D4';
-
-const LOOK = {
-  cooper: { body: '#2A2638', hat: 'none', neck: 'tie', neckCol: '#111018', extra: ['glasses'] },
-  fa: { body: '#3C6FB6', hat: 'bun', hatCol: '#5A3A24', neck: 'scarf', neckCol: '#D8343F' },
-  clerk: { body: '#B5372E', hat: 'visor', hatCol: '#2E4E8A', neck: 'tie', neckCol: '#F2E6CF' },
-  agent: { body: '#4A4560', hat: 'bowler', hatCol: '#2A2638', neck: 'tie', neckCol: '#B5372E', extra: ['glasses'] },
-  agent2: { body: '#5A6A7A', hat: 'none', neck: 'tie', neckCol: '#2E4E8A', extra: ['mustache'] },
-  boy: { body: '#E8734A', hat: 'cap', hatCol: '#2E4E8A', kid: true, extra: ['freckles'] },
-  dad: { body: '#7FA36A', hat: 'cap', hatCol: '#6B4A2A', extra: ['mustache'] },
-  mom: { body: '#B98ACF', hat: 'bun', hatCol: '#7A4A2E' },
-};
-const person = (k, opts) => new Toon({ ...LOOK[k], extra: [...(LOOK[k].extra || [])] }, opts);
-const P2 = {
-  case: (g, x, y) => { g.save(); g.translate(x, y + 10); g.strokeStyle = INK; g.lineWidth = 6; g.fillStyle = '#4A2E1E'; g.beginPath(); g.roundRect(-70, -50, 140, 100, 10); g.fill(); g.stroke(); g.fillStyle = '#C9A13B'; g.fillRect(-12, -62, 24, 14); g.restore(); },
-  caseOpen: (g, x, y) => { g.save(); g.translate(x, y + 10); g.strokeStyle = INK; g.lineWidth = 6; g.fillStyle = '#4A2E1E'; g.beginPath(); g.roundRect(-80, -20, 160, 70, 10); g.fill(); g.stroke(); g.fillStyle = '#6A4A34'; g.beginPath(); g.roundRect(-80, -110, 160, 80, 10); g.fill(); g.stroke();
-    [-40, -14, 12].forEach((dx) => { g.fillStyle = '#D8343F'; g.fillRect(dx, -12, 20, 52); g.strokeRect(dx, -12, 20, 52); }); g.fillStyle = '#2A2E36'; g.fillRect(40, 0, 30, 36); g.strokeStyle = '#F2C230'; g.lineWidth = 4; g.beginPath(); g.moveTo(-30, -12); g.bezierCurveTo(-10, -40, 30, -30, 55, 0); g.stroke(); g.strokeStyle = '#3C9FD8'; g.beginPath(); g.moveTo(0, -12); g.bezierCurveTo(10, -36, 40, -40, 60, 0); g.stroke(); g.restore(); },
-  note: (g, x, y) => { g.save(); g.translate(x, y - 30); g.rotate(-0.2); g.strokeStyle = INK; g.lineWidth = 5; g.fillStyle = '#FFFDF4'; g.beginPath(); g.rect(-50, -36, 100, 72); g.fill(); g.stroke(); g.strokeStyle = '#7A7A8A'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-36, -18 + i * 13); g.lineTo(36, -18 + i * 13); g.stroke(); } g.restore(); },
-  cash: (g, x, y) => { g.save(); g.translate(x, y - 20); g.strokeStyle = INK; g.lineWidth = 5; g.fillStyle = '#8FD08A'; g.beginPath(); g.roundRect(-46, -22, 92, 44, 5); g.fill(); g.stroke(); g.fillStyle = '#2F5E33'; g.font = '900 30px Inter'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('$', 0, 2); g.restore(); },
-  bag: (g, x, y) => { g.save(); g.translate(x, y + 20); g.strokeStyle = INK; g.lineWidth = 6; g.fillStyle = '#C9B48A'; g.beginPath(); g.moveTo(-50, -40); g.quadraticCurveTo(-70, 60, 0, 70); g.quadraticCurveTo(70, 60, 50, -40); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#8A6A3A'; g.fillRect(-30, -56, 60, 18); g.fillStyle = '#2F5E33'; g.font = '900 54px Inter'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('$', 0, 18); g.restore(); },
-  pack: (g, x, y) => { g.save(); g.translate(x, y - 10); g.strokeStyle = INK; g.lineWidth = 6; g.fillStyle = '#5A6A3A'; g.beginPath(); g.roundRect(-55, -45, 110, 90, 14); g.fill(); g.stroke(); g.strokeStyle = '#C9B48A'; g.lineWidth = 8; g.beginPath(); g.moveTo(-40, -45); g.lineTo(-40, 45); g.moveTo(40, -45); g.lineTo(40, 45); g.stroke(); g.restore(); },
-  stick: (g, x, y) => { g.save(); g.translate(x, y); g.rotate(0.6); g.strokeStyle = INK; g.lineWidth = 5; g.fillStyle = '#8A6A43'; g.beginPath(); g.roundRect(-6, -20, 12, 150, 5); g.fill(); g.stroke(); g.restore(); },
-  bundles: (g, x, y) => { g.save(); g.translate(x, y - 20); g.strokeStyle = INK; g.lineWidth = 5; [[-38, 0], [0, -14], [38, 0]].forEach(([dx, dy]) => { g.fillStyle = '#9FB88A'; g.beginPath(); g.roundRect(dx - 30, dy - 18, 60, 36, 6); g.fill(); g.stroke(); g.fillStyle = '#6A7A5A'; g.fillRect(dx - 4, dy - 18, 8, 36); }); g.restore(); },
-};
-
-// ── overlays (all above the caption zone) ──
-function ribbon(text, k, y = 380, size = 84) {
-  if (k <= 0) return; const a = eob(clamp(k)); ctx.save(); ctx.translate(540, y); ctx.rotate(-0.03); ctx.scale(a, a); ctx.font = `900 ${size}px Inter`; const w = ctx.measureText(text).width + 90;
-  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(-w / 2 + 12, -62, w, 140); ctx.fillStyle = '#F2C230'; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.rect(-w / 2, -70, w, 140); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 6); ctx.restore();
-}
-function pill(text, k, y = 250, bg = 'rgba(31,28,51,0.88)', size = 50) {
-  if (k <= 0) return; ctx.save(); ctx.globalAlpha = clamp(k * 1.5); ctx.translate(540, y + (1 - eo(clamp(k))) * 30); ctx.font = `900 ${size}px Inter`; const w = ctx.measureText(text).width + 70;
-  ctx.fillStyle = bg; ctx.beginPath(); ctx.roundRect(-w / 2, -size * 0.85, w, size * 1.7, size * 0.85); ctx.fill(); ctx.strokeStyle = '#F2C230'; ctx.lineWidth = 5; ctx.stroke();
-  ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 4); ctx.restore();
-}
-function counter(n, k, label, y = 330, w = 560) {
-  if (k <= 0) return; ctx.save(); ctx.globalAlpha = clamp(k * 2); ctx.translate(540, y); ctx.fillStyle = 'rgba(16,22,40,0.86)'; ctx.beginPath(); ctx.roundRect(-w / 2, -110, w, 220, 30); ctx.fill(); ctx.strokeStyle = '#F2C230'; ctx.lineWidth = 6; ctx.stroke();
-  ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '900 110px Inter'; ctx.fillText(String(n), 0, -14); ctx.font = '800 36px Inter'; ctx.fillStyle = '#F2C230'; ctx.fillText(label, 0, 72); ctx.restore();
-}
-function stamp(lines, p, { x = 540, y = 520, rot = -0.08, col = '#2F7A3A', size = 84, fill = 'rgba(240,255,235,0.94)' } = {}) {
-  if (p <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); const s = lerp(2.3, 1, eo(clamp(p))); ctx.scale(s, s); ctx.globalAlpha = Math.min(1, p * 1.6);
-  ctx.font = `900 ${size}px Inter`; const w = Math.max(...lines.map((l) => ctx.measureText(l).width)) + 80, h = lines.length * size * 1.08 + 50;
-  ctx.fillStyle = fill; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 22); ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 12; ctx.stroke();
-  ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; lines.forEach((l, i) => ctx.fillText(l, 0, (i - (lines.length - 1) / 2) * size * 1.08 + 4)); ctx.restore();
-}
-function noteCard(k, y = 520) {
-  if (k <= 0) return; const a = eob(clamp(k)); ctx.save(); ctx.translate(540, y); ctx.rotate(-0.05); ctx.scale(a, a);
-  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(-330, -170, 680, 360); ctx.fillStyle = '#FFFDF4'; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.rect(-340, -180, 680, 360); ctx.fill(); ctx.stroke();
-  ctx.strokeStyle = '#9CC7E4'; ctx.lineWidth = 3; for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(-310, -110 + i * 52); ctx.lineTo(310, -110 + i * 52); ctx.stroke(); }
-  ctx.fillStyle = '#1F2A5A'; ctx.font = 'italic 800 64px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('I have a bomb', 0, -60); ctx.fillText('in my briefcase.', 0, 30);
-  ctx.restore();
-}
-function ticket(k, y = 500) {
-  if (k <= 0) return; const a = eob(clamp(k)); ctx.save(); ctx.translate(540, y); ctx.rotate(0.04); ctx.scale(a, a);
-  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(-370, -150, 760, 320); ctx.fillStyle = '#F4EFE4'; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-380, -160, 760, 320, 18); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = '#B5372E'; ctx.fillRect(-380, -160, 760, 70); ctx.fillStyle = '#FFFFFF'; ctx.font = '900 40px Inter'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText('FLIGHT 305 · PORTLAND → SEATTLE', -350, -124);
-  ctx.fillStyle = INK; ctx.font = '800 34px Inter'; ctx.fillText('PASSENGER', -350, -40); ctx.font = '900 80px Inter'; ctx.fillText('DAN COOPER', -350, 30); ctx.font = '800 34px Inter'; ctx.fillText('ONE WAY · PAID CASH', -350, 110);
-  ctx.setLineDash([12, 10]); ctx.beginPath(); ctx.moveTo(210, -90); ctx.lineTo(210, 160); ctx.stroke(); ctx.setLineDash([]); ctx.font = '900 70px Inter'; ctx.textAlign = 'center'; ctx.fillText('18C', 295, 40); ctx.restore();
-}
-function chutes(n, k, y = 330) {
-  if (k <= 0) return; ctx.save(); ctx.translate(540, y); ctx.globalAlpha = clamp(k * 2); ctx.fillStyle = 'rgba(16,22,40,0.86)'; ctx.beginPath(); ctx.roundRect(-420, -120, 840, 240, 30); ctx.fill(); ctx.strokeStyle = '#F2C230'; ctx.lineWidth = 6; ctx.stroke();
-  for (let i = 0; i < 4; i++) { const p = eob(clamp((k * 4 - i) * 1.2)); if (p <= 0) continue; ctx.save(); ctx.translate(-300 + i * 200, -10); ctx.scale(p, p);
-    ctx.fillStyle = i % 2 ? '#F2E6CF' : '#D8584A'; ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(0, -10, 70, Math.PI, 0); ctx.closePath(); ctx.fill(); ctx.stroke();
-    ctx.strokeStyle = '#D8D8D8'; ctx.lineWidth = 3; [-60, -20, 20, 60].forEach((dx) => { ctx.beginPath(); ctx.moveTo(dx, -10); ctx.lineTo(0, 80); ctx.stroke(); }); ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(0, 86, 10, 0, 7); ctx.fill(); ctx.restore(); }
-  ctx.restore();
-}
-function routeMap(k, d, y = 470) {
-  if (k <= 0) return; const a = eo(clamp(k * 2)); ctx.save(); ctx.translate(540, y); ctx.scale(a, a);
-  ctx.fillStyle = '#F4E3C0'; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-330, -360, 660, 700, 26); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = '#9CC7E4'; ctx.fillRect(-306, -336, 612, 652);
-  ctx.fillStyle = '#E9D7A5'; ctx.strokeStyle = '#B08A5A'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-200, -336); ctx.lineTo(306, -336); ctx.lineTo(306, 316); ctx.lineTo(60, 316); ctx.lineTo(40, 220); ctx.lineTo(-30, 150); ctx.lineTo(-110, 60); ctx.lineTo(-160, -60); ctx.lineTo(-190, -200); ctx.closePath(); ctx.fill(); ctx.stroke();
-  const A = [-150, -260], P = [-165, -175], M = [80, 270]; ctx.fillStyle = INK; [A, P, M].forEach(([x, yy]) => { ctx.beginPath(); ctx.arc(x, yy, 12, 0, 7); ctx.fill(); });
-  ctx.font = '900 32px Inter'; ctx.textAlign = 'left'; ctx.fillText('SEATTLE', A[0] + 22, A[1] + 4); ctx.fillText('PORTLAND', P[0] + 22, P[1] + 10); ctx.fillText('MEXICO', M[0] + 22, M[1] + 4);
-  const e = [lerp(A[0], M[0], clamp(d)), lerp(A[1], M[1], clamp(d))]; ctx.strokeStyle = '#D8343F'; ctx.lineWidth = 10; ctx.setLineDash([24, 16]); ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(e[0], e[1]); ctx.stroke(); ctx.setLineDash([]);
-  ctx.restore();
-}
-function suspects(k, t, y = 470) {
-  if (k <= 0) return; ctx.save(); ctx.translate(540, y); const n = Math.floor(clamp(k) * 35);
-  for (let i = 0; i < n; i++) { const c = i % 7, r = Math.floor(i / 7); const x = -390 + c * 130, yy = -300 + r * 150; ctx.save(); ctx.translate(x, yy); ctx.rotate((Math.sin(i * 7.3)) * 0.08);
-    ctx.fillStyle = '#F4EFE4'; ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.fillRect(-52, -64, 104, 128); ctx.strokeRect(-52, -64, 104, 128); ctx.fillStyle = ['#5A6A8A', '#6A5A4A', '#4A5A4A', '#7A5A6A'][i % 4]; ctx.beginPath(); ctx.arc(0, -16, 24, 0, 7); ctx.fill(); ctx.beginPath(); ctx.ellipse(0, 44, 38, 30, 0, Math.PI, 0); ctx.fill();
-    if (i % 3 === 0) { ctx.strokeStyle = '#D8343F'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(-40, -50); ctx.lineTo(40, 50); ctx.moveTo(40, -50); ctx.lineTo(-40, 50); ctx.stroke(); } ctx.restore(); }
-  ctx.restore();
-}
-function bigQ(k, y = 470) { const q = eob(clamp(k)); if (q <= 0) return; ctx.save(); ctx.translate(540, y); ctx.scale(q, q); ctx.font = '900 300px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 16; ctx.strokeStyle = INK; ctx.strokeText('?', 0, 0); ctx.fillStyle = '#F2C230'; ctx.fillText('?', 0, 0); ctx.restore(); }
-const fade = (a) => { if (a <= 0) return; ctx.save(); ctx.globalAlpha = clamp(a); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1080, 1920); ctx.restore(); };
+const LK = { bloom: 0.08, bloomThreshold: 1.08, aperture: 0, warm: 0.04, sat: 1.06, vignette: 0.24, exposure: 1.0, grain: 0.012 };
+const KRAFT = '#C9995C', CREAM = '#FFF2D6', RED = '#C8231B', BLUE = '#274C7A', BROWN = '#3A2412', SNOW = '#EEF4FA';
 
 export function buildShots(E) {
-  const S = [], CUES = [], add = (o) => (S.push(o), o), cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
-  const cut = (i) => (i === 0 ? 0 : L(i) - 0.06);
-  const cam = camera(36);
-  const LK = { day: { bloom: 0.12, bloomThreshold: 1.08, aperture: 0.00015, maxblur: 0.003 }, night: { bloom: 0.12, bloomThreshold: 1.08, aperture: 0.0001, maxblur: 0.002 } };
-  let T_now = 0; const ups = [];
-  const shoot = (scene, people, from, to, at, at2, k, look, focus) => {
-    if (cam.fov !== (look.fov || 36)) { cam.fov = look.fov || 36; cam.updateProjectionMatrix(); }
-    cam.position.copy(mix(from, to, k)); cam.lookAt(at2 ? mix(at, at2, k) : at);
-    people.forEach((p) => p.face(cam)); ups.forEach((u) => { if (u.scene === scene) u.update(T_now, cam); });
-    E.render(scene, cam, { ...look, focus: focus ?? cam.position.distanceTo(at2 ? mix(at, at2, k) : at) });
-  };
-  const wrap = (o) => { const d0 = o.draw; o.draw = (lt, d, t, blit) => { T_now = t; d0(lt, d, t, blit); }; return add(o); };
+  const S = [], CUES = [], add = (at, id, draw) => S.push({ id, at, note: id, draw }), cue = (t, type, o = {}) => CUES.push({ t: +Math.max(0, t).toFixed(3), type, ...o });
+  const { shoot } = makeShoot(E);
+  const box = (w, h, d, col, x, y, z, par) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), WD.mat({ color: col })); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; par.add(m); return m; };
 
-  // ═════ TARMAC (day, for the terminal window view) ═════
-  const TM = WD.meadow(E, { fenceOn: false, flowers: false });
-  { const ap = new THREE.Mesh(new THREE.PlaneGeometry(200, 60), WD.mat({ color: '#7A7E88' })); ap.rotation.x = -Math.PI / 2; ap.position.set(0, 0.05, -18); TM.scene.add(ap); const j = SK.jet727(); j.position.set(0, 2.4, -18); j.rotation.y = 0.15; TM.scene.add(j); }
-  const tview = (() => { const c = new THREE.PerspectiveCamera(40, 4 / 3, 0.1, 800); c.position.set(0, 4, 14); c.lookAt(0, 3, -18); const t = WD.snapshot(E, TM.scene, c); t.wrapS = THREE.RepeatWrapping; return t; })();
+  // ── set 1: post office ──
+  const po = WD.interior(E, { wall: '#4F7286', motif: '#5E8398', floor: '#8F5E34', ceiling: '#2C4254', signText: null, picture: false, counterOn: false, litter: false, bulbs: false });
+  const sb = WD.signBoard('U.S. POST OFFICE', { w: 3.0, h: 0.5, bg: '#7A1F18', fg: CREAM }); sb.position.set(0, 3.45, -po.depth + 0.28); po.scene.add(sb);
+  const counter = new THREE.Group(); po.scene.add(counter); counter.position.set(1.9, 0, -2.2); box(1.5, 1.0, 0.7, '#7A4A26', 0, 0.5, 0, counter); box(1.62, 0.08, 0.82, '#C9995C', 0, 1.04, 0, counter);
+  [[-3.1, 0.35, -4.6], [-2.4, 0.3, -5.4], [3.0, 0.32, -5.2]].forEach(([x, r, z], i) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r + 0.1, 14, 10), WD.mat({ color: '#B7A27A' })); m.scale.set(1, 1.25, 1); m.position.set(x, r + 0.1, z); m.castShadow = true; po.scene.add(m); });
+  const scale = new THREE.Group(); po.scene.add(scale); box(1.1, 0.16, 0.8, '#3B3F46', 0, 0.08, 0, scale); box(1.0, 0.05, 0.72, '#8C939C', 0, 0.185, 0, scale);
 
-  // ═════ TERMINAL ═════
-  const TR = WD.interior(E, { w: 8, depth: 6, h: 3.6, wall: '#C9B48A', motif: '#D4C098', floor: '#8A8A90', ceiling: '#3A4A5A', signText: 'TICKETS · FLIGHT 305', picture: false, counterOn: true, litter: false, view: tview });
-  const tClerk = person('clerk'), tCoop = person('cooper'); [tClerk, tCoop].forEach((p) => TR.scene.add(p.group));
-  const tExtras = WD.extras(TR.scene, [[-2.6, -3.4, 0], [-1.4, -4.2, 1], [-3.2, -1.6, 2]]);
+  // ── set 2: snowy Idaho outdoors + rail ──
+  const sn = new THREE.Scene(); sn.fog = new THREE.Fog('#D5E4F2', 35, 130);
+  WD.sky(sn, { top: '#5F8FC4', horizon: '#E3EEF8', ground: '#E3EEF8' });
+  WD.sunlight(sn, E, { col: '#FFF1DA', i: 2.0, pos: [8, 12, 8], box: 16, sky: '#DCEBFF', ground: '#B7C6D8' });
+  const gp = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), WD.mat({ color: SNOW })); gp.rotation.x = -Math.PI / 2; gp.receiveShadow = true; sn.add(gp);
+  WD.hills(sn, { col: '#B9CBDD', z: -75 }); WD.clouds(sn, [[-30, 36, -90, 9], [28, 44, -100, 12]], '#FFFFFF');
+  const pine = (x, z, s) => { const g = new THREE.Group(); box(0.22 * s, 0.8 * s, 0.22 * s, '#6B4A30', 0, 0.4 * s, 0, g); [[1.1, 1.3, 1.2], [0.85, 1.15, 1.95], [0.6, 1.0, 2.65]].forEach(([r, h, y], i) => { const c = new THREE.Mesh(new THREE.ConeGeometry(r * s, h * s, 9), WD.mat({ color: i === 2 ? '#7FA394' : '#2F5C4C' })); c.position.y = y * s; c.castShadow = true; g.add(c); }); g.position.set(x, 0, z); sn.add(g); };
+  for (let i = 0; i < 60; i++) { const side = i % 2 ? 1 : -1; pine(side * (6 + rnd(i * 3) * 18), 14 - i * 1.5 - (side > 0 && i < 14 ? 10 : 0), 0.8 + rnd(i) * 0.9); }
+  const house = new THREE.Group(); box(3.2, 2.2, 2.4, '#A84B3A', 0, 1.1, 0, house); const roof = new THREE.Mesh(new THREE.ConeGeometry(2.6, 1.3, 4), WD.mat({ color: '#F4F8FC' })); roof.position.y = 2.85; roof.rotation.y = Math.PI / 4; house.add(roof); box(0.8, 1.3, 0.08, '#5A3320', 0, 0.65, 1.22, house); [-1.05, 1.05].forEach((x) => box(0.6, 0.6, 0.08, '#FFD98A', x, 1.25, 1.22, house)); house.position.set(1.6, 0, -4.5); sn.add(house);
+  const rail = new THREE.Group(); sn.add(rail); for (let i = 0; i < 90; i++) box(0.4, 0.06, 1.6, '#6B4A30', -60 + i * 1.35, 0.03, -3.2, rail); [-3.75, -2.65].forEach((z) => box(130, 0.1, 0.1, '#4A4E57', 0, 0.11, z, rail));
+  const train = new THREE.Group(); sn.add(train);
+  const wheel = (x) => [-3.75, -2.65].forEach((z) => { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.14, 16), WD.mat({ color: '#22252C' })); w.rotation.x = Math.PI / 2; w.position.set(x, 0.5, z); train.add(w); });
+  // mail car
+  box(4.4, 1.9, 1.7, '#8E2A22', 0, 1.7, -3.2, train); box(4.6, 0.2, 1.85, '#3A2A28', 0, 2.75, -3.2, train); [-1.6, 1.6].forEach((x) => box(0.55, 0.6, 0.05, '#FFD98A', x, 2.05, -2.33, train));
+  const ms = WD.signBoard('U.S. MAIL', { w: 2.0, h: 0.5, bg: '#8E2A22', fg: '#FFE7A8' }); ms.position.set(0, 1.6, -2.3); train.add(ms); [-1.7, -0.9, 0.9, 1.7].forEach(wheel);
+  // locomotive (in front, +x)
+  const boiler = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 2.6, 18), WD.mat({ color: '#262A33' })); boiler.rotation.z = Math.PI / 2; boiler.position.set(5.0, 1.6, -3.2); boiler.castShadow = true; train.add(boiler);
+  box(1.5, 2.0, 1.6, '#262A33', 3.2, 1.8, -3.2, train); box(1.7, 0.2, 1.8, '#8E2A22', 3.2, 2.9, -3.2, train); box(0.4, 0.9, 0.4, '#262A33', 5.7, 2.6, -3.2, train); box(0.4, 0.8, 1.7, '#8E2A22', 6.4, 0.9, -3.2, train); [3.2, 4.4, 5.4].forEach(wheel);
 
-  // ═════ CABIN ═════
-  const CB = SK.cabin(E);
-  const cCoop = person('cooper'), cFA = person('fa'); [cCoop, cFA].forEach((p) => CB.scene.add(p.group));
-  const pax = WD.extras(CB.scene, [[-0.75, -1.6, 0], [1.35, -3.2, 1], [-1.35, -4.8, 2], [0.75, -6.4, 3], [-0.75, -8.0, 4], [1.35, -9.6, 5]]); pax.forEach((p) => (p.group.position.y = -0.35));
-  const seatC = V3(-0.75, 0, 1.0);                                  // Cooper's rear aisle seat
+  // ── set 3: inside the mail car ──
+  const mc = new THREE.Scene(); mc.background = new THREE.Color('#2A1A12');
+  mc.add(new THREE.HemisphereLight('#FFE9C8', '#4A2E1E', 1.6)); const ml = new THREE.DirectionalLight('#FFDCA8', 1.8); ml.position.set(2, 5, 5); mc.add(ml);
+  box(12, 0.2, 8, '#7A4E2C', 0, -0.1, -2, mc); box(12, 4.5, 0.2, '#8E5A34', 0, 2.25, -3.2, mc);
+  for (let i = -5; i <= 5; i++) box(0.06, 4.5, 0.05, '#6B3F22', i * 0.85, 2.25, -3.07, mc);
+  const win = box(2.0, 1.2, 0.05, '#BFD8F0', 0, 2.35, -3.04, mc); win.material = new THREE.MeshBasicMaterial({ color: '#BFD8F0', toneMapped: false }); [-1.05, 0, 1.05].forEach((x) => box(0.1, 1.3, 0.1, '#3A2412', x, 2.35, -3.0, mc)); [1.72, 2.98].forEach((y) => box(2.2, 0.1, 0.1, '#3A2412', 0, y, -3.0, mc));
+  const passing = []; for (let i = 0; i < 4; i++) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.55, 8), new THREE.MeshBasicMaterial({ color: '#41705E' })); c.position.set(0, 2.05, -3.01); c.scale.z = 0.05; mc.add(c); passing.push(c); }
+  [[-1.9, -2.2], [-2.5, -1.2], [1.9, -2.3], [2.5, -1.3], [-1.2, -2.6]].forEach(([x, z], i) => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.42 + rnd(i) * 0.12, 16, 12), WD.mat({ color: i % 2 ? '#B7A27A' : '#A89270' })); m.scale.y = 1.2; m.position.set(x, 0.45, z); mc.add(m); const k = box(0.14, 0.16, 0.14, '#5A4128', x, 1.0, z, mc); k.rotation.y = i; });
 
-  // ═════ NIGHT (rain over forest; a Seattle apron near the origin) ═════
-  const NR = SK.nightRain(E); ups.push(NR);
-  const jet = SK.jet727(); NR.scene.add(jet);
-  const apron = new THREE.Group(); NR.scene.add(apron);
-  { const ap = new THREE.Mesh(new THREE.PlaneGeometry(160, 60), WD.mat({ color: '#3A3E48' })); ap.rotation.x = -Math.PI / 2; ap.position.y = 0.05; apron.add(ap);
-    for (let i = 0; i < 26; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.15, 8, 6), new THREE.MeshBasicMaterial({ color: new THREE.Color(i % 2 ? '#FFD27A' : '#7AB8FF'), toneMapped: false })); l.position.set(-60 + i * 4.8, 0.2, 12); apron.add(l); }
-    const tw = new THREE.Mesh(new THREE.BoxGeometry(4, 16, 4), WD.mat({ color: '#6A6E78' })); tw.position.set(-30, 8, -24); apron.add(tw); const cab = new THREE.Mesh(new THREE.BoxGeometry(6, 3, 6), WD.mat({ color: '#2A3446' })); cab.position.set(-30, 17, -24); apron.add(cab);
-    const fl = new THREE.PointLight('#FFE2B0', 40, 60, 1.2); fl.position.set(0, 14, 14); apron.add(fl); }
-  const nCoop = person('cooper'), nFA = person('fa'); [nCoop, nFA].forEach((p) => { p.tint(NT); NR.scene.add(p.group); });
-  const leavers = WD.extras(NR.scene, Array.from({ length: 8 }, (_, i) => [0, 0, i])); leavers.forEach((p) => p.tint(NT));
-  const chute = SK.parachute(); NR.scene.add(chute);
-  const treeChute = SK.parachute('#E8E2D4', '#B5553C'); NR.scene.add(treeChute); treeChute.position.set(221.5, 7, 161); treeChute.rotation.set(0.3, 0, 0.4);
-  { const pn = W.pine(14, 4); pn.position.set(222, 0, 160); NR.scene.add(pn); }
-  const parkJet = () => { jet.position.set(0, 2.6, 0); jet.rotation.set(0, 0, 0); };
-  const flyJet = (x, y, z, ry = 0) => { jet.position.set(x, y, z); jet.rotation.set(0, ry, -0.02); };
+  // ── cast ──
+  const MAY = { body: '#C8231B', kid: true, hat: 'bow', hatCol: '#274C7A', hairCol: '#8A5A2E', stamps: 8 };
+  const mk = (sc, look, h = 1.75) => { const p = new Toon(look, { height: h }); sc.add(p.group); return p; };
+  const may = mk(po.scene, { ...MAY }, 1.55), dad = mk(po.scene, { body: '#5A4A3A', pattern: 'vest', patCol: '#3A2E22', hat: 'cap', hatCol: '#4A3A2A', extra: ['mustache'] }), mom = mk(po.scene, { body: '#3E6A5A', hat: 'bun', hatCol: '#6B4A3A', neck: 'collar', neckCol: CREAM }), clerk = mk(po.scene, { body: '#274C7A', hat: 'mailcap', hatCol: '#1E3556', neck: 'tie', neckCol: RED, extra: ['glasses'] });
+  const may2 = mk(sn, { ...MAY }, 1.55), gran = mk(sn, { body: '#7A5A8A', hat: 'bun', hatCol: '#D8D8DE', neck: 'scarf', neckCol: '#E9B44C', extra: ['glasses'] }, 1.7);
+  const may3 = mk(mc, { ...MAY }, 1.55), rel = mk(mc, { body: '#274C7A', pattern: 'vest', patCol: '#1E3556', hat: 'mailcap', hatCol: '#1E3556', extra: ['mustache'] });
+  const all = [may, dad, mom, clerk, may2, gran, may3, rel];
+  const reset = () => { sb.visible = true; all.forEach((p) => { p.group.visible = false; }); scale.visible = false; counter.visible = false; house.visible = false; train.visible = false; };
+  const put = (p, x, y, z, st) => { p.group.visible = true; p.at(x, y, z); p.set(st); };
+  const mst = (n) => { [may, may2, may3].forEach((p) => { if (p.look.stamps !== n) p.restyle({ stamps: n }); }); };
 
-  // ═════ FBI ═════
-  const FB = WD.interior(E, { w: 7, depth: 5, h: 3.4, wall: '#4A5A6A', motif: '#566878', floor: '#6B5A4A', ceiling: '#2A3038', signText: null, picture: false, counterOn: false, litter: false });
-  if (FB.window) { FB.window.visible = false; }
-  { const wp = PR.poster(['WANTED', 'HIJACKER', 'AIR PIRACY', 'NOV 24, 1971'], { w: 1.3, h: 1.8, bg: '#F4EFE4' }); wp.position.set(-1.6, 2.0, -2.45); FB.scene.add(wp);
-    const map = new THREE.Mesh(new THREE.PlaneGeometry(2.0, 1.4), WD.mat({ map: WD.canvasTex('searchmap', 512, 360, (c) => { c.fillStyle = '#C9D8A8'; c.fillRect(0, 0, 512, 360); c.strokeStyle = '#3C7AB0'; c.lineWidth = 16; c.beginPath(); c.moveTo(0, 280); c.bezierCurveTo(160, 240, 300, 330, 512, 260); c.stroke(); c.fillStyle = 'rgba(216,52,63,0.3)'; c.beginPath(); c.ellipse(280, 150, 140, 80, -0.3, 0, 7); c.fill(); c.strokeStyle = '#D8343F'; c.lineWidth = 5; c.stroke(); c.fillStyle = '#D8343F'; for (let i = 0; i < 12; i++) { c.beginPath(); c.arc(180 + Math.sin(i * 4.1) * 110, 150 + Math.cos(i * 2.3) * 60, 7, 0, 7); c.fill(); } c.strokeStyle = '#1F1C33'; c.lineWidth = 10; c.strokeRect(5, 5, 502, 350); }) }));
-    map.position.set(1.0, 2.0, -2.46); FB.scene.add(map); const dk = PR.desk(2.2); dk.position.set(0, 0, -0.6); FB.scene.add(dk); }
-  const fA1 = person('agent'), fA2 = person('agent2'); [fA1, fA2].forEach((p) => FB.scene.add(p.group));
+  // ── 2D helpers ──
+  const snow = (t, a = 1) => { ctx.save(); ctx.fillStyle = `rgba(255,255,255,${0.85 * a})`; for (let i = 0; i < 70; i++) { const y = (rnd(i * 3) * 1920 + t * (90 + rnd(i) * 160)) % 1920, x = (rnd(i * 7) * 1080 + Math.sin(t + i) * 30); ctx.beginPath(); ctx.arc(x, y, 3 + rnd(i * 11) * 6, 0, 7); ctx.fill(); } ctx.restore(); };
+  const paper = (t, c0 = '#E2B87C', c1 = '#9A6B38') => { const g = ctx.createRadialGradient(540, 760, 80, 540, 820, 1300); g.addColorStop(0, c0); g.addColorStop(1, c1); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920); ctx.save(); ctx.fillStyle = 'rgba(58,36,18,0.12)'; for (let i = 0; i < 500; i++) ctx.fillRect(rnd(i) * 1080, rnd(i * 5) * 1920, 3, 3); ctx.strokeStyle = 'rgba(255,242,214,0.10)'; ctx.lineWidth = 26; for (let i = -4; i < 12; i++) { ctx.beginPath(); ctx.moveTo(i * 220 + (t * 40) % 220, 0); ctx.lineTo(i * 220 + (t * 40) % 220 - 700, 1920); ctx.stroke(); } ctx.restore(); };
+  const zoom = (lt, d, f, a = 0.09, cy = 760) => { const z = 0.98 + eio(clamp(lt / d)) * a; ctx.save(); ctx.translate(540, cy); ctx.scale(z, z); ctx.translate(-540, -cy); f(); ctx.restore(); };
+  const word = (txt, x, y, size, col, k = 1, line = BROWN) => { const q = eob(clamp(k)); if (q <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(q, q); ctx.font = `900 ${size}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillText(txt, 7, 12); ctx.lineWidth = size * 0.19; ctx.strokeStyle = line; ctx.strokeText(txt, 0, 0); ctx.fillStyle = col; ctx.fillText(txt, 0, 0); ctx.restore(); };
+  const slam = (txt, x, y, k, size = 110, col = RED) => { if (k <= 0) return; const s = lerp(2.2, 1, eo(clamp(k))); ctx.save(); ctx.translate(x, y); ctx.rotate(-0.12); ctx.scale(s, s); ctx.globalAlpha = clamp(k * 2); ctx.font = `900 ${size}px Inter`; const w = ctx.measureText(txt).width + 60; ctx.fillStyle = 'rgba(255,242,214,0.95)'; ctx.fillRect(-w / 2, -size * 0.75, w, size * 1.5); ctx.strokeStyle = col; ctx.lineWidth = 14; ctx.strokeRect(-w / 2, -size * 0.75, w, size * 1.5); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 6); ctx.restore(); };
+  const postage = (x, y, s, rot, val, col = RED) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(-168, -208, 360, 440); ctx.fillStyle = '#FFFDF4'; ctx.fillRect(-180, -220, 360, 440); ctx.fillStyle = KRAFT; for (let i = 0; i <= 9; i++) { [[-180 + i * 40, -220], [-180 + i * 40, 220]].forEach(([a, b]) => { ctx.beginPath(); ctx.arc(a, b, 13, 0, 7); ctx.fill(); }); } for (let i = 0; i <= 11; i++) { [[-180, -220 + i * 40], [180, -220 + i * 40]].forEach(([a, b]) => { ctx.beginPath(); ctx.arc(a, b, 13, 0, 7); ctx.fill(); }); } ctx.fillStyle = col; ctx.fillRect(-145, -185, 290, 370); ctx.fillStyle = CREAM; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '900 29px Inter'; ctx.fillText('U.S. PARCEL POST', 0, -140); ctx.font = '900 170px Inter'; ctx.fillText(val, 0, 15); ctx.font = '900 44px Inter'; ctx.fillText('1914', 0, 145); ctx.restore(); };
+  const postmark = (x, y, k) => { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(-0.25); const s = lerp(1.8, 1, eo(clamp(k))); ctx.scale(s, s); ctx.globalAlpha = clamp(k * 2) * 0.9; ctx.strokeStyle = BROWN; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(0, 0, 130, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.arc(0, 0, 100, 0, 7); ctx.stroke(); ctx.fillStyle = BROWN; ctx.font = '900 40px Inter'; ctx.textAlign = 'center'; ctx.fillText('IDAHO', 0, -14); ctx.fillText('1914', 0, 40); for (let i = 0; i < 4; i++) { ctx.beginPath(); for (let j = 0; j <= 20; j++) { const px = 140 + j * 12, py = -60 + i * 40 + Math.sin(j) * 10; j ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke(); } ctx.restore(); };
+  const tag = (x, y, t, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.rotate(0.14 + Math.sin(t * 3.2) * 0.07); ctx.scale(s, s); ctx.strokeStyle = BROWN; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-30, -90, 10, -170); ctx.stroke(); ctx.fillStyle = KRAFT; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-60, -20); ctx.lineTo(60, -20); ctx.lineTo(165, 70); ctx.lineTo(165, 300); ctx.lineTo(-165, 300); ctx.lineTo(-165, 70); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.fillStyle = CREAM; ctx.beginPath(); ctx.arc(0, 18, 22, 0, 7); ctx.fill(); ctx.stroke(); ctx.fillStyle = RED; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '900 150px Inter'; ctx.fillText('53¢', 0, 175); ctx.restore(); };
 
-  // ═════ RIVER (Feb 1980) ═════
-  const RV = SK.riverBar(E); ups.push(RV);
-  const rBoy = person('boy', { height: 1.3 }), rDad = person('dad'), rMom = person('mom'); [rBoy, rDad, rMom].forEach((p) => RV.scene.add(p.group));
-  const fire = TW.flames(5, 0.5, 2); fire.position.set(2.6, 0.05, 3.2); RV.scene.add(fire);
-  const hole = new THREE.Mesh(new THREE.CircleGeometry(0.45, 20), WD.mat({ color: '#8A7450' })); hole.rotation.x = -Math.PI / 2; hole.position.set(0.2, 0.06, 2.4); RV.scene.add(hole);
-  const blanket = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 1.6), WD.mat({ map: WD.canvasTex('picnic', 256, 192, (c) => { for (let y = 0; y < 6; y++) for (let x = 0; x < 8; x++) { c.fillStyle = (x + y) % 2 ? '#D8343F' : '#F4EFE4'; c.fillRect(x * 32, y * 32, 32, 32); } }) })); blanket.rotation.x = -Math.PI / 2; blanket.position.set(-2.6, 0.06, 3.0); RV.scene.add(blanket);
+  // cover framing (also the loop)
+  const cover = (t, k, blit, q = 1) => { reset(); sb.visible = false; mst(8); scale.visible = true; scale.position.set(0, 0, -0.6); put(may, -0.05, 0.2, -0.6, { mood: 'happy', armL: [40, -20], armR: [125 + Math.sin(t * 7) * 18, -20], blink: blink(t, 1) }); 
+    shoot(po.scene, [may], V3(lerp(0.55, 0.2, k), lerp(1.2, 1.1, k), lerp(3.2, 2.75, k)), null, V3(0.22, 1.1, -0.6), null, 0, { ...LK, fov: 42 }); blit(); tag(865, 660, t, 0.9); word('MAILED?', 540, 330, 220, CREAM, q, '#7A1F18'); };
 
-  const nightReset = () => { chute.visible = false; nCoop.group.visible = false; nFA.group.visible = false; leavers.forEach((p) => (p.group.visible = false)); apron.visible = false; };
+  // ═ SHOTS ═
+  add(0, 'COVER', (lt, d, t, blit) => cover(t, eio(clamp(lt / d)), blit));
+  cue(0, 'boom', { gain: 0.45 }); cue(0.05, 'stamp', { gain: 0.7 });
 
-  // ═════════════ SHOTS ═════════════
-  // 1a · "In November 1971," the airport terminal, a jet waiting outside the window
-  { const st = cut(0), wy = Wd('1971', 0);
-    wrap({ id: 'S01', at: st, note: 'the airport terminal, a 727 waiting outside the big window; ribbon NOV 24, 1971', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); tCoop.group.visible = false; tClerk.at(3.4, 0, -1.6); tClerk.set({ mood: 'happy', armL: [20, 10], armR: [20, 10], blink: blink(t) });
-      shoot(TR.scene, [tClerk, ...tExtras], V3(-2.6, 2.0, 2.6), V3(-1.6, 1.9, 1.8), V3(0, 1.8, -6), null, k, { ...LK.day, fov: 52 });
-      blit(); ribbon('NOV 24, 1971', (t - wy + 0.1) / 0.3); pill('PORTLAND, OREGON', (t - st - 0.4) / 0.3, 560);
-    } });
-    cue(0.05, 'whoosh', { gain: 0.3 }); cue(Wd('1971', 0), 'stamp', { gain: 0.6 }); }
-  // 1b · "a calm man in a suit" Cooper walks in with his briefcase
-  { const st = Wd('calm', 0) - 0.2;
-    wrap({ id: 'S01b', at: st, note: 'a calm man in a dark suit and dark glasses walks in, briefcase in hand', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); tClerk.at(3.4, 0, -1.6); tCoop.group.visible = true; tCoop.at(lerp(-2.4, 1.6, eio(k)), 0, -1.0);
-      tCoop.set({ mood: 'neutral', legs: k < 0.95 ? 'walk' : 'stand', phase: t * 6, armR: [20, 10], holdR: P2.case, armL: [20, 10], v: 'c', look: [0.6, 0] });
-      shoot(TR.scene, [tCoop, tClerk, ...tExtras], V3(-0.4, 1.5, 2.6), V3(0.6, 1.5, 2.2), V3(-1.0, 1.3, -1.0), V3(1.4, 1.3, -1.0), eio(k), { ...LK.day, fov: 48 });
-      blit(); pill('CALM · DARK SUIT · BRIEFCASE', (t - st - 0.2) / 0.3, 250, 'rgba(31,28,51,0.88)', 42);
-    } });
-    cue(st, 'tock', { gain: 0.3 }); cue(st + 0.5, 'tock', { gain: 0.3 }); }
-  // 1c · "bought a plane ticket for eighteen dollars," cash slides across the counter
-  { const st = Wd('bought', 0) - 0.15, we = Wd('eighteen', 0);
-    wrap({ id: 'S01c', at: st, note: 'at the counter he slides cash across; the clerk hands back a ticket; pill $18 · CASH', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); tClerk.at(3.4, 0, -1.6); tCoop.group.visible = true; tCoop.at(2.0, 0, -1.6);
-      tCoop.set({ mood: 'neutral', legs: 'stand', armR: [80, -30], holdR: t < we ? P2.cash : null, armL: [20, 10], holdL: P2.case, v: 'k' + (t < we), look: [0.8, 0] }); tClerk.set({ mood: 'happy', armL: [80, -30], holdL: t > we ? P2.note : null, v: 'cl' + (t > we), talk: talk(t), look: [-0.8, 0] });
-      shoot(TR.scene, [tCoop, tClerk], V3(0.0, 1.8, 1.4), V3(0.2, 1.75, 1.0), V3(2.7, 1.4, -1.6), null, k, { ...LK.day, fov: 60 }, 3.5);
-      blit(); pill('$18 TICKET · PAID CASH', (t - we + 0.1) / 0.3);
-    } });
-    cue(Wd('eighteen', 0), 'ding', { gain: 0.5 }); }
+  const s1 = Wd("that's", 0) - 0.06;
+  add(s1, 'STAMP53', (lt, d, t) => { paper(t); zoom(lt, d, () => { postage(540, 700 - (1 - eob(clamp(lt / 0.25))) * 300, 1.45, -0.07, '53¢'); postmark(660, 1000, (lt - 0.45) / 0.18); }, 0.12); word('THE PRICE', 540, 240, 110, CREAM, (lt - 0.05) / 0.25); });
+  cue(s1, 'slam', { gain: 0.5 }); cue(s1 + 0.45, 'stamp', { gain: 0.8 });
 
-  // 2 · "under the name Dan Cooper." the ticket card
-  { const st = cut(1);
-    wrap({ id: 'S02', at: st, note: 'the ticket card pops up: PASSENGER DAN COOPER · ONE WAY · PAID CASH; he smiles, sly', draw(lt, d, t, blit) {
-      tClerk.at(3.4, 0, -1.6); const k = eio(clamp(lt / d)); tCoop.at(2.0, 0, -1.6); tCoop.set({ mood: 'sly', armR: [20, 10], holdR: null, armL: [20, 10], holdL: P2.case, v: 's', look: [-0.3, 0] });
-      shoot(TR.scene, [tCoop, tClerk], V3(1.2, 1.65, 0.6), V3(1.4, 1.62, 0.1), V3(2.0, 1.5, -1.6), null, k, { ...LK.day, fov: 46 }, 2);
-      blit(); ticket((t - st) / 0.3, 560);
-    } });
-    cue(st + 0.05, 'pop', { gain: 0.6 }); }
+  const s2 = Wd('this', 0) - 0.06;
+  add(s2, 'COAT', (lt, d, t, blit) => { reset(); mst(8); const k = eio(clamp(lt / d)); put(may, 0, 0, -0.6, { mood: 'proud', armL: [55, -10], armR: [55, -10], blink: blink(t), look: [0, 0] });
+    shoot(po.scene, [may], V3(lerp(-0.5, 0.35, k), lerp(0.75, 1.0, k), lerp(2.6, 2.9, k)), null, V3(0, 0.82, -0.6), null, 0, { ...LK, fov: 40 }); blit(); chip('A REAL PACKAGE?', 540, 280, (lt - 0.1) / 0.25, { size: 64, bg: CREAM }); });
+  cue(s2, 'whoosh', { gain: 0.5 });
 
-  // 3a · "Right after takeoff," the jet climbs into the rain
-  { const st = cut(2);
-    wrap({ id: 'S03', at: st, note: 'dusk rain: the jet climbs away from the runway lights', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); apron.visible = true; jet.stair(0); flyJet(-20 + k * 40, 6 + k * 14, 0, 0); jet.rotation.z = 0.16;
-      shoot(NR.scene, [], V3(10, 4, 75), V3(14, 6, 72), V3(jet.position.x, jet.position.y, 0), null, 0, { ...LK.night, fov: 44 }, 70);
-      blit(); pill('FLIGHT 305 · 2:50 PM', (t - st - 0.2) / 0.3, 250);
-    } });
-    cue(st, 'whoosh', { dur: 1.4, gain: 0.7 }); }
-  // 3b · "he handed the flight attendant a note:" cabin, rear row
-  { const st = Wd('handed', 2) - 0.2;
-    wrap({ id: 'S03b', at: st, note: 'cabin, last row: Cooper hands a folded note to the flight attendant', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); cCoop.at(seatC.x, -0.35, seatC.z); cFA.at(0.15, 0, 0.0);
-      cCoop.set({ mood: 'neutral', armR: [80, -20], holdR: P2.note, armL: [20, 10], v: 'n', look: [0.6, -0.2], blink: blink(t) }); cFA.set({ mood: 'happy', armL: [70, -20], armR: [20, 10], look: [-0.6, 0.2] });
-      shoot(CB.scene, [cCoop, cFA, ...pax], V3(0.5, 1.6, -2.8), V3(0.4, 1.55, -2.2), V3(-0.3, 1.1, 0.6), null, k, { ...LK.day, fov: 50 }, 3);
-      blit();
-    } });
-    cue(st + 0.3, 'pop', { gain: 0.4 }); }
+  add(L(1) - 0.05, 'MAP', (lt, d, t) => { paper(t, '#6C93B8', '#1F3A57'); zoom(lt, d, () => {
+      ctx.fillStyle = CREAM; ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.beginPath(); [[420, 330], [520, 330], [520, 480], [580, 560], [560, 620], [640, 700], [660, 780], [720, 800], [700, 860], [780, 850], [860, 880], [860, 1150], [330, 1150], [340, 870], [390, 800], [370, 760], [420, 680]].forEach((p, i) => (i ? ctx.lineTo(...p) : ctx.moveTo(...p))); ctx.closePath(); ctx.fill(); ctx.stroke();
+      const a = [500, 850], b = [405, 700], q = eio(clamp((lt - 0.35) / 0.8)); ctx.strokeStyle = RED; ctx.lineWidth = 12; ctx.setLineDash([22, 16]); ctx.beginPath(); ctx.moveTo(...a); ctx.quadraticCurveTo(520, 760, lerp(a[0], b[0], q), lerp(a[1], b[1], q)); ctx.stroke(); ctx.setLineDash([]);
+      [[a, 'GRANGEVILLE', 640, 910, 0.1], [b, 'LEWISTON', 590, 675, 1.0]].forEach(([p, n, tx, ty, dl]) => { const k = eob(clamp((lt - dl) / 0.3)); if (k <= 0) return; ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(p[0], p[1], 24 * k, 0, 7); ctx.fill(); ctx.fillStyle = INK; ctx.font = '900 46px Inter'; ctx.textAlign = 'center'; ctx.fillText(n, tx, ty); }); { const u = eio(clamp((lt - 0.35) / (d - 0.45))), x = (1 - u) * (1 - u) * a[0] + 2 * (1 - u) * u * 520 + u * u * b[0], y = (1 - u) * (1 - u) * a[1] + 2 * (1 - u) * u * 760 + u * u * b[1]; ctx.save(); ctx.translate(x - 90, y - 20 + Math.sin(t * 14) * 7); ctx.rotate(Math.sin(t * 9) * 0.1); ctx.fillStyle = RED; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-85, -50, 170, 100, 14); ctx.fill(); ctx.stroke(); ctx.fillStyle = CREAM; ctx.font = '900 42px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('MAIL', 0, 3); ctx.fillStyle = INK; [-48, 48].forEach((w) => { ctx.beginPath(); ctx.arc(w, 56, 22, 0, 7); ctx.fill(); }); ctx.restore(); } }, 0.3);
+    snow(t, 0.7); word('IDAHO, 1914', 540, 240, 120, CREAM, lt / 0.25); chip('FEBRUARY 19', 540, 1230, (lt - 1.35) / 0.25, { size: 60 }); });
+  cue(L(1), 'slide', { dur: 0.4, gain: 0.5 }); cue(L(1) + 1.0, 'pop', { gain: 0.5 }); cue(L(1) + 1.35, 'pop', { gain: 0.45 });
 
-  // 4 · "I have a bomb in my briefcase." the note card
-  { const st = cut(3);
-    wrap({ id: 'S04', at: st, note: 'the note fills the screen in neat handwriting: "I have a bomb in my briefcase."; behind it the case opens', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); cCoop.at(seatC.x, -0.35, seatC.z); cFA.at(0.15, 0, 0.0); cFA.set({ mood: 'shock', ...G('head', t), sweat: 1 }); cCoop.set({ mood: 'neutral', armR: [20, 10], holdR: null, armL: [70, -60], holdL: P2.caseOpen, v: 'o' });
-      shoot(CB.scene, [cCoop, cFA, ...pax], V3(0.6, 1.5, -1.8), V3(0.5, 1.5, -1.4), V3(-0.3, 1.1, 0.6), null, k, { ...LK.day, fov: 48 }, 2.4);
-      blit(); noteCard((t - st) / 0.25, 470);
-    } });
-    cue(st + 0.05, 'stamp', { gain: 0.5 }); cue(Wd('bomb', 3), 'heartbeat', { gain: 0.7 }); }
+  const s4 = Wd('may', 1) - 0.08;
+  add(s4, 'MAYSNOW', (lt, d, t, blit) => { reset(); mst(0); const k = eio(clamp(lt / d)), x = -0.9 + lt * 0.35; put(may2, x, 0, 0, { mood: 'happy', legs: 'walk', phase: t * 8, armL: [35 + Math.sin(t * 8) * 25, -20], armR: [35 - Math.sin(t * 8) * 25, -20], blink: blink(t) });
+    shoot(sn, [may2], V3(lerp(0.9, -0.1, k), lerp(0.8, 1.1, k), lerp(4.6, 3.7, k)), null, V3(x * 0.6, 0.95, 0), null, 0, { ...LK, fov: 42 }); blit(); snow(t); chip('MAY PIERSTORFF', 540, 290, (lt - 0.1) / 0.25, { size: 66 }); chip('ALMOST 6', 540, 420, (t - Wd('almost', 1)) / 0.25, { size: 56, bg: CREAM }); });
+  cue(s4, 'whoosh', { gain: 0.45 }); cue(Wd('six', 1), 'pop', { gain: 0.5 });
 
-  // 5 · "He wanted two hundred thousand dollars,"
-  { const st = cut(4), wt = Wd('two', 4);
-    wrap({ id: 'S05', at: st, note: 'close on Cooper, calm, explaining with his hands; stamp $200,000 IN $20 BILLS', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); cCoop.at(seatC.x, -0.35, seatC.z); cCoop.set({ mood: 'smug', holdL: null, ...G('explain', t), talk: talk(t), look: [0.4, 0] });
-      shoot(CB.scene, [cCoop, cFA, ...pax], V3(0.2, 1.3, -1.0), V3(0.1, 1.3, -0.6), V3(-0.75, 1.0, 1.0), null, k, { ...LK.day, fov: 46 }, 1.8);
-      blit(); stamp(['$200,000', 'IN $20 BILLS'], (t - wt) / 0.25, { y: 460, size: 90 });
-    } });
-    cue(Wd('two', 4), 'stamp', { gain: 0.8 }); }
+  const s5 = Wd('wants', 1) - 0.08;
+  add(s5, 'GRANDMA', (lt, d, t, blit) => { reset(); const k = eio(clamp(lt / d)); house.visible = true; put(gran, -0.35, 0, -1.4, { mood: 'happy', armL: [10, 10], armR: [135 + Math.sin(t * 8) * 22, -15], blink: blink(t) });
+    shoot(sn, [gran], V3(lerp(-1.2, 0.2, k), lerp(2.0, 1.4, k), lerp(5.8, 4.2, k)), null, V3(0.2, 1.2, -1.6), null, 0, { ...LK, fov: 46, warm: 0.12 }); blit(); snow(t); chip("TO SEE GRANDMA", 540, 290, (lt - 0.1) / 0.25, { size: 52, bg: CREAM }); });
+  cue(s5, 'sparkle', { dur: 0.7, gain: 0.4 });
 
-  // 6 · "and four parachutes."
-  { const st = cut(5), wf = Wd('four', 5);
-    wrap({ id: 'S06', at: st, note: 'the flight attendant writes fast on her pad; four parachute icons pop in a row', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); cFA.at(0.15, 0, 0.0); cFA.set({ mood: 'worried', armL: [70, -60], holdL: P2.note, armR: [60, -60], v: 'w', sweat: 1, look: [0, 0.5] });
-      shoot(CB.scene, [cCoop, cFA, ...pax], V3(1.0, 1.6, -1.8), V3(0.8, 1.6, -1.4), V3(0.15, 1.4, 0), null, k, { ...LK.day, fov: 48 }, 2);
-      blit(); chutes(4, (t - wf + 0.1) / 0.6, 330);
-    } });
-    for (let i = 0; i < 4; i++) cue(Wd('four', 5) + i * 0.15, 'pop', { gain: 0.45 }); }
+  add(L(2) - 0.05, 'PARENTS', (lt, d, t, blit) => { reset(); mst(0); const k = eio(clamp(lt / d)); counter.visible = true; put(dad, -0.75, 0, -1.2, { mood: 'sly', armR: [80, -100], look: [1, 0], blink: blink(t) }); put(mom, 0.55, 0, -1.5, { mood: 'happy', armL: [60, -110], talk: talk(t), look: [-1, 0], blink: blink(t, 1) }); put(may, -0.05, 0, -0.2, { mood: 'neutral', look: [0, -1], blink: blink(t, 2) });
+    shoot(po.scene, [dad, mom, may], V3(lerp(-1.1, 0.4, k), lerp(1.7, 1.4, k), lerp(5.4, 4.7, k)), null, V3(0, 1.1, -1), null, 0, { ...LK, fov: 44 }); blit(); word('?', 300, 380, 190, '#FFD43B', (lt - 0.1) / 0.25); word('!', 760, 380, 190, '#FFD43B', (lt - 0.5) / 0.25); });
+  cue(L(2), 'whoosh', { gain: 0.45 });
 
-  // 7 · "In Seattle, he got them,"
-  { const st = cut(6);
-    wrap({ id: 'S07', at: st, note: 'Seattle, night rain: the jet parked under floodlights, aft stairs down; the attendant carries a money bag over', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); nightReset(); apron.visible = true; parkJet(); jet.stair(1); nFA.group.visible = true;
-      nFA.at(lerp(-24, -19, eo(k)), 0, 2.0); nFA.set({ mood: 'worried', legs: k < 0.9 ? 'walk' : 'stand', phase: t * 6, armL: [60, -80], armR: [60, -80], holdR: P2.bag, v: 'b' });
-      shoot(NR.scene, [nFA], V3(-12, 2.6, 11), V3(-13, 2.5, 9.5), V3(-18, 1.6, 1.5), null, k, { ...LK.night, fov: 52 }, 9);
-      blit(); pill('SEATTLE · RANSOM DELIVERED', (t - st - 0.2) / 0.3, 250, 'rgba(31,28,51,0.88)', 44);
-    } });
-    cue(st, 'whoosh', { gain: 0.3 }); }
+  const s7 = Wd('loophole', 2) - 0.08;
+  add(s7, 'LOOPHOLE', (lt, d, t) => { paper(t); zoom(lt, d, () => tornPaper(540, 700, 800, 620, lt / 0.2 + 0.3, ['Started: 1913', '', 'Packages up to', '50 pounds', ''], { head: 'PARCEL POST', size: 66, seed: 7 }), 0.1); slam('LOOPHOLE', 540, 1090, (lt - 0.15) / 0.18, 130); });
+  cue(s7, 'slide', { dur: 0.35, gain: 0.45 }); cue(s7 + 0.15, 'stamp', { gain: 0.7 });
 
-  // 8 · "let all thirty-six passengers go,"
-  { const st = cut(7), wt = Wd('thirty', 7);
-    wrap({ id: 'S08', at: st, note: 'passengers walk off across the wet apron; counter 36 PASSENGERS FREED', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); apron.visible = true; parkJet(); jet.stair(1);
-      leavers.forEach((p, i) => { p.group.visible = true; const a = clamp(k * 1.4 - i * 0.08); p.at(-19 - a * 8 - (i % 2) * 0.8, 0, 2 + a * 8 + (i % 3) * 0.7); p.set({ mood: 'happy', legs: 'walk', phase: t * 7 + i }); });
-      shoot(NR.scene, leavers, V3(-15, 2.4, 15), V3(-16, 2.4, 14), V3(-23, 1.2, 5), null, eio(k), { ...LK.night, fov: 52 }, 10);
-      blit(); counter(Math.round(lerp(1, 36, eo(clamp((t - wt + 0.2) / 0.8)))), (t - st) / 0.3, 'PASSENGERS FREED');
-    } });
-    for (let i = 0; i < 5; i++) cue(Wd('thirty', 7) - 0.2 + i * 0.16, 'tock', { gain: 0.35 }); }
+  add(L(3) - 0.05, 'WEIGH', (lt, d, t, blit) => { reset(); mst(0); const k = eio(clamp(lt / d)), land = clamp(lt / 0.35); scale.visible = true; scale.position.set(0, 0, -0.6); put(may, 0, 0.2 + (1 - eo(land)) * 0.5, -0.6, { mood: lt < 0.8 ? 'worried' : 'proud', armL: [75, -10], armR: [75, -10], squash: lt > 0.35 && lt < 0.55 ? -0.08 : 0, blink: blink(t) });
+    shoot(po.scene, [may], V3(lerp(0.8, -0.2, k), lerp(1.3, 0.95, k), lerp(4.6, 4.0, k)), null, V3(0, 1.05, -0.6), null, 0, { ...LK, fov: 42 }); blit();
+    const w = 48.5 * eo(clamp(lt / 1.1)); ctx.save(); ctx.translate(540, 410); ctx.fillStyle = CREAM; ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.beginPath(); ctx.arc(0, 0, 215, 0, 7); ctx.fill(); ctx.stroke(); for (let i = 0; i <= 12; i++) { const a = Math.PI * (0.8 + 1.4 * i / 12); ctx.lineWidth = i === 10 ? 18 : 8; ctx.strokeStyle = i === 10 ? RED : INK; ctx.beginPath(); ctx.moveTo(Math.cos(a) * 165, Math.sin(a) * 165); ctx.lineTo(Math.cos(a) * 200, Math.sin(a) * 200); ctx.stroke(); } const a = Math.PI * (0.8 + 1.4 * w / 60); ctx.strokeStyle = RED; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a) * 160, Math.sin(a) * 160); ctx.stroke(); ctx.fillStyle = INK; ctx.font = '900 74px Inter'; ctx.textAlign = 'center'; ctx.fillText(w.toFixed(1) + ' LB', 0, 110); ctx.restore();
+    chip('LIMIT: 50 LB', 540, 690, (t - Wd('fifty', 3)) / 0.25, { size: 54 }); });
+  cue(L(3) + 0.3, 'thud', { gain: 0.7 }); cue(L(3) + 0.4, 'riser', { dur: 0.8, gain: 0.3 }); cue(Wd('limit', 3), 'ding', { gain: 0.5 });
 
-  // 9 · "and told the pilots to fly to Mexico."
-  { const st = cut(8);
-    wrap({ id: 'S09', at: st, note: 'the jet roars off into the rain; a map: dashed route SEATTLE → MEXICO', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); apron.visible = true; jet.stair(0); flyJet(-10 + k * 50, 3 + k * 20, 0, 0); jet.rotation.z = 0.18;
-      shoot(NR.scene, [], V3(20, 4, 80), V3(24, 6, 76), V3(jet.position.x, jet.position.y, 0), null, 0, { ...LK.night, fov: 44 }, 75);
-      blit(); routeMap((t - st) / 0.3, (t - st - 0.3) / (d - 0.4), 560);
-    } });
-    cue(st, 'whoosh', { dur: 1.6, gain: 0.7 }); }
+  const s9 = L(4) - 0.04;
+  add(s9, 'STICK', (lt, d, t, blit) => { reset(); const k = eio(clamp(lt / d)), n = Math.min(8, Math.floor(lt / 0.16)); mst(n); counter.visible = true; put(may, -0.15, 0, -0.9, { mood: 'happy', armL: [45, -10], armR: [45, -10], blink: blink(t) }); put(clerk, 0.95, 0, -1.4, { mood: 'happy', armL: [88 + Math.sin(t * 12) * 12, -6], look: [-1, 0], blink: blink(t, 1) });
+    shoot(po.scene, [may, clerk], V3(lerp(-0.8, 0.1, k), lerp(1.2, 1.05, k), lerp(4.3, 3.6, k)), null, V3(0.2, 0.98, -0.9), null, 0, { ...LK, fov: 42 }); blit(); word('53¢ IN STAMPS', 540, 540, 96, CREAM, (lt - 0.15) / 0.25); });
+  cue(s9, 'whoosh', { gain: 0.4 }); [0.2, 0.55, 0.9].forEach((o) => cue(s9 + o, 'pop', { gain: 0.5 }));
 
-  // 10a · "But somewhere over the dark, rainy forests"
-  { const st = cut(9);
-    wrap({ id: 'S10', at: st, note: 'high over an endless black pine forest in the storm; the jet slides past, lightning flickers', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); jet.stair(0); flyJet(-40 + k * 30, 120, 0, 0);
-      shoot(NR.scene, [], V3(10, 132, 46), V3(16, 128, 40), V3(jet.position.x, 116, 0), null, 0, { ...LK.night, fov: 46 }, 40);
-      blit(); pill('OVER WASHINGTON · 8 PM', (t - st - 0.3) / 0.3, 250);
-    } });
-    cue(st, 'chug', { dur: 2.4, gain: 0.3 }); }
-  // 10b · "of Washington," Cooper straps on a parachute
-  { const st = Wd('washington', 9) - 0.35;
-    wrap({ id: 'S10b', at: st, note: 'the dim empty cabin: Cooper straps on a parachute pack', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); pax.forEach((p) => (p.group.visible = false)); cFA.group.visible = false; cCoop.at(0, 0, 0.6);
-      cCoop.set({ mood: 'smug', armL: [60, -80], armR: [60, -80], holdR: P2.pack, holdL: null, v: 'p', look: [0, 0] });
-      const ki = CB.key.intensity; CB.key.intensity = ki * 0.5; shoot(CB.scene, [cCoop], V3(0, 1.5, -2.6), V3(0, 1.45, -2.0), V3(0, 1.2, 0.6), null, k, { ...LK.day, fov: 48 }, 3); CB.key.intensity = ki;
-      blit(); pax.forEach((p) => (p.group.visible = true)); cFA.group.visible = true;
-    } });
-    cue(st, 'zip', { gain: 0.5 }); }
+  const s10 = Wd('at', 4) - 0.06;
+  add(s10, 'CHICK', (lt, d, t) => { paper(t, '#F5D36A', '#B9792C'); zoom(lt, d, () => { const hop = Math.abs(Math.sin(t * 7)) * 40; ctx.save(); ctx.translate(540, 820 - hop); const q = eob(clamp(lt / 0.25)); ctx.scale(q, q); ctx.strokeStyle = INK; ctx.lineWidth = 12;
+      ctx.strokeStyle = '#E8861E'; [-70, 70].forEach((x) => { ctx.beginPath(); ctx.moveTo(x, 170); ctx.lineTo(x, 255); ctx.lineTo(x - 45, 275); ctx.moveTo(x, 255); ctx.lineTo(x + 45, 275); ctx.stroke(); }); ctx.strokeStyle = INK; ctx.fillStyle = '#FFE14D'; ctx.beginPath(); ctx.arc(0, 40, 210, 0, 7); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.arc(0, -190, 150, 0, 7); ctx.fill(); ctx.stroke(); ctx.fillStyle = INK; [-60, 60].forEach((x) => { ctx.beginPath(); ctx.arc(x, -215, 20, 0, 7); ctx.fill(); }); ctx.fillStyle = '#F08A1E'; ctx.beginPath(); ctx.moveTo(-45, -170); ctx.lineTo(45, -170); ctx.lineTo(0, -110); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#FFD21E'; ctx.beginPath(); ctx.ellipse(-180, 40, 60, 110, 0.5 + Math.sin(t * 12) * 0.2, 0, 7); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.ellipse(180, 40, 60, 110, -0.5 - Math.sin(t * 12) * 0.2, 0, 7); ctx.fill(); ctx.stroke(); ctx.restore(); }, 0.08);
+    slam('BABY CHICK RATE', 540, 300, (t - Wd('chicken', 4) + 0.15) / 0.2, 92); });
+  cue(s10, 'boing', { gain: 0.5 }); cue(Wd('chicken', 4), 'chirp', { dur: 0.7, gain: 0.6 });
 
-  // 11 · "he lowered the back stairs of the jet,"
-  { const st = cut(10), ws = Wd('stairs', 10);
-    wrap({ id: 'S11', at: st, note: 'close under the tail in the rain: the aft airstair swings down, light spilling out', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); nightReset(); flyJet(0, 120, 0, 0); jet.stair(eo(clamp((t - st - 0.2) / (ws - st + 0.4))));
-      shoot(NR.scene, [], V3(-24, 114, 10), V3(-23, 114.5, 9), V3(-15, 118, 0), null, k, { ...LK.night, fov: 50 }, 12);
-      blit(); pill('THE BACK STAIRS', (t - ws) / 0.3, 250);
-    } });
-    cue(st + 0.2, 'slide', { dur: 1.2, gain: 0.6 }); cue(Wd('stairs', 10), 'thud', { gain: 0.5 }); }
+  add(L(5) - 0.04, 'NOBOX', (lt, d, t) => { paper(t, '#6C93B8', '#1F3A57'); zoom(lt, d, () => { ctx.save(); ctx.translate(540, 740); const q = eob(clamp(lt / 0.2)); ctx.scale(q, q); ctx.fillStyle = KRAFT; ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.beginPath(); ctx.rect(-270, -220, 540, 460); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#B07A42'; ctx.fillRect(-60, -214, 120, 448); ctx.beginPath(); ctx.moveTo(-270, -220); ctx.lineTo(-190, -320); ctx.lineTo(350, -320); ctx.lineTo(270, -220); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore(); const x = eo(clamp((lt - 0.2) / 0.2)); ctx.strokeStyle = RED; ctx.lineWidth = 60; ctx.lineCap = 'round'; if (x > 0) { ctx.beginPath(); ctx.moveTo(220, 420); ctx.lineTo(220 + 640 * x, 420 + 640 * x); ctx.moveTo(860, 420); ctx.lineTo(860 - 640 * x, 420 + 640 * x); ctx.stroke(); } }, 0.1); word('NO BOX', 540, 240, 150, CREAM, lt / 0.2); });
+  cue(L(5), 'thud', { gain: 0.6 }); cue(L(5) + 0.2, 'slam', { gain: 0.6 });
 
-  // 12 · "and jumped out into the night."
-  { const st = cut(11), wj = Wd('jumped', 11); const tip = V3();
-    wrap({ id: 'S12', at: st, note: 'Cooper at the end of the lowered stair in the rain; on "jumped" he drops away into the dark', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); nightReset(); flyJet(0, 120, 0, 0); jet.stair(1); jet.updateMatrixWorld(true); nCoop.group.visible = true;
-      jet.hinge.localToWorld(tip.set(-3.6, 0.1, 0));
-      const fall = Math.max(0, t - wj); nCoop.at(tip.x - fall * 2, tip.y - fall * fall * 9, 0);
-      nCoop.set({ mood: fall > 0 ? 'happy' : 'smug', armL: fall > 0 ? [160, 10] : [60, -80], armR: fall > 0 ? [160, 10] : [60, -80], holdR: fall > 0 ? null : P2.bag, v: 'j' + (fall > 0) });
-      shoot(NR.scene, [nCoop], V3(tip.x - 4, tip.y + 0.4, 9), V3(tip.x - 4, tip.y + 0.1, 8.4), V3(tip.x + 0.5, tip.y, 0), null, k, { ...LK.night, fov: 50 }, 9);
-      blit();
-    } });
-    cue(Wd('jumped', 11), 'whoosh', { gain: 0.9 }); }
+  const s12 = Wd('she', 5) - 0.08;
+  add(s12, 'TRAIN', (lt, d, t, blit) => { reset(); const k = eio(clamp(lt / d)); train.visible = true; train.position.x = -3.5 + lt * 3.0; const cx = train.position.x + 1.6;
+    shoot(sn, [], V3(cx + lerp(8.5, 4.0, k), lerp(1.6, 3.4, k), lerp(11.5, 13.5, k)), null, V3(cx + 0.2, 1.5, -3.2), null, 0, { ...LK, fov: 52 }); blit(); for (let i = 0; i < 7; i++) { const p = (t * 1.3 + i / 7) % 1; ctx.fillStyle = `rgba(245,248,252,${0.7 * (1 - p)})`; ctx.beginPath(); ctx.arc(760 - p * 520, 560 - p * 260, 30 + p * 80, 0, 7); ctx.fill(); } snow(t); smear(document.getElementById('gl'), (1 - clamp(lt / 0.2)) * 0.7); chip('MAIL TRAIN', 540, 260, (t - Wd('mail', 5) + 0.2) / 0.25, { size: 66 }); });
+  cue(s12, 'chug', { dur: 1.4, gain: 0.7 }); cue(s12, 'whoosh', { gain: 0.4 });
 
-  // 13 · "He was never seen again."
-  { const st = cut(12), wn = Wd('never', 12);
-    wrap({ id: 'S13', at: st, note: 'far below: a tiny parachute drifts down into the black forest in the rain; pill NEVER SEEN AGAIN', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); flyJet(0, -500, 0, 0); chute.visible = true; chute.position.set(-30 + k * 3, lerp(60, 14, eio(k)), 10); chute.rotation.z = Math.sin(t * 2) * 0.1;
-      shoot(NR.scene, [], V3(-10, 70, 60), V3(-14, 50, 56), V3(-30, 50, 10), V3(-28, 14, 10), eio(k), { ...LK.night, fov: 48 }, 50);
-      blit(); pill('NEVER SEEN AGAIN', (t - wn + 0.1) / 0.3, 250, 'rgba(140,25,35,0.92)');
-    } });
-    cue(st + 0.2, 'heartbeat', { gain: 0.8 }); }
+  const s13 = Wd('with', 5) - 0.08;
+  add(s13, 'MAILCAR', (lt, d, t, blit) => { reset(); mst(8); const k = eio(clamp(lt / d)), sway = Math.sin(t * 8) * 0.012; passing.forEach((c, i) => { c.position.x = 0.85 - ((t * 1.4 + i * 0.43) % 1.7); }); put(may3, -0.5, sway, -0.4, { mood: 'happy', armL: [25, -30], armR: [110, -30], blink: blink(t), look: [1, 0], lean: Math.sin(t * 8) * 1.5 }); put(rel, 0.75, 0, -1.0, { mood: 'happy', armL: [60, -100], look: [-1, 0], talk: talk(t), blink: blink(t, 1), lean: Math.sin(t * 8) * 1.2 });
+    shoot(mc, [may3, rel], V3(lerp(0.9, -0.3, k), lerp(1.5, 1.2, k), lerp(4.6, 3.9, k)), null, V3(0.1, 1.15, -0.8), null, 0, { ...LK, fov: 42 }); blit(); chip("HER MOM'S COUSIN, A MAIL CLERK", 540, 290, (lt - 0.15) / 0.25, { size: 46, bg: CREAM }); });
+  cue(s13, 'whoosh', { gain: 0.4 }); cue(s13 + 0.2, 'chug', { dur: 1.2, gain: 0.35 });
 
-  // 14 · "The FBI searched for forty-five years,"
-  { const st = cut(13);
-    wrap({ id: 'S14', at: st, note: 'FBI office: WANTED poster, a search map full of pins; two agents point and argue; counter 1971 → 2016', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fA1.at(-0.7, 0, -1.4); fA2.at(0.7, 0, -1.4); fA1.set({ mood: 'angry', ...G('pointR', t), talk: talk(t) }); fA2.set({ mood: 'worried', ...G('explain', t, 1), look: [-0.6, 0] });
-      shoot(FB.scene, [fA1, fA2], V3(0, 1.8, 2.2), V3(0.2, 1.9, 1.4), V3(0, 1.6, -2.4), null, k, { ...LK.day, fov: 56 });
-      blit(); counter(Math.round(lerp(1971, 2016, eio(clamp((t - st) / (d * 0.9))))), (t - st) / 0.3, 'YEARS OF SEARCHING');
-    } });
-    for (let i = 0; i < 6; i++) cue(cut(13) + 0.1 + i * 0.35, 'tock', { gain: 0.35 }); }
-  // 15 · "checked hundreds of suspects,"
-  { const st = cut(14);
-    wrap({ id: 'S15', at: st, note: 'a wall of suspect cards fills up fast, many crossed out in red; agent holds his head', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fA1.set({ mood: 'tired', ...G('head', t) });
-      shoot(FB.scene, [fA1, fA2], V3(-0.3, 1.7, 1.6), V3(-0.5, 1.7, 1.0), V3(-0.7, 1.4, -1.4), null, k, { ...LK.day, fov: 50 });
-      blit(); suspects((t - st) / (d * 0.8), t, 470);
-    } });
-    for (let i = 0; i < 8; i++) cue(cut(14) + 0.1 + i * 0.2, 'pop', { gain: 0.3 }); }
-  // 16 · "and found almost nothing, except one thing:"
-  { const st = cut(15), we = Wd('except', 16) - 0.05;
-    wrap({ id: 'S16', at: st, note: 'both agents shrug ... then one raises a finger on "except one thing"', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); const one = t > we;
-      fA1.set({ mood: one ? 'sly' : 'sad', ...(one ? G('pointUp', t) : G('shrug', t)) }); fA2.set({ mood: one ? 'shock' : 'sad', ...G('shrug', t, 1) });
-      shoot(FB.scene, [fA1, fA2], V3(0, 1.6, 1.8), V3(0, 1.6, 1.2), V3(0, 1.3, -1.4), null, k, { ...LK.day, fov: 50 });
-      blit(); pill(one ? 'EXCEPT ONE THING...' : 'ALMOST NOTHING', one ? (t - we) / 0.2 : (t - st) / 0.3, 250);
-    } });
-    cue(Wd('except', 16), 'ding', { gain: 0.5 }); }
+  add(L(6) - 0.04, 'TICKET', (lt, d, t) => { paper(t); zoom(lt, d, () => { const f = eio(clamp((t - Wd('cheap', 6) + 0.35) / 0.4)); if (f < 0.5) { ctx.save(); ctx.translate(540, 700); ctx.scale(1 - f * 2, 1); ctx.translate(-540, -700); postage(540, 700, 1.35, 0.05, '53¢'); ctx.restore(); } else { ctx.save(); ctx.translate(540, 700); ctx.rotate(-0.08); ctx.scale((f - 0.5) * 2, 1); ctx.fillStyle = CREAM; ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.beginPath(); ctx.roundRect(-440, -240, 880, 480, 30); ctx.fill(); ctx.stroke(); ctx.setLineDash([20, 18]); ctx.beginPath(); ctx.moveTo(220, -240); ctx.lineTo(220, 240); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = BLUE; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '900 80px Inter'; ctx.fillText('TRAIN TICKET', -110, -130); ctx.fillStyle = RED; ctx.font = '900 220px Inter'; ctx.fillText('53¢', -110, 70); ctx.save(); ctx.translate(330, 0); ctx.rotate(-Math.PI / 2); ctx.fillStyle = BLUE; ctx.font = '900 70px Inter'; ctx.fillText('1 CHILD', 0, 0); ctx.restore(); ctx.restore(); } }, 0.12);
+    word('REALLY...', 540, 260, 130, CREAM, lt / 0.25); });
+  cue(L(6), 'slide', { dur: 0.35, gain: 0.45 }); cue(Wd('cheap', 6) - 0.1, 'sparkle', { dur: 0.7, gain: 0.5 });
 
-  // 17a · "in 1980, an eight-year-old boy"
-  { const st = cut(17), wy = Wd('1980', 17);
-    wrap({ id: 'S17', at: st, note: 'a river sand bar: a family picnic, a small campfire; ribbon FEB 1980; pill COLUMBIA RIVER', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fire.update(t, 1); rBoy.at(0.8, 0, 2.2); rDad.at(2.0, 0, 2.6); rMom.at(-2.4, 0, 3.2);
-      rBoy.set({ mood: 'happy', ...G('wave', t) }); rDad.set({ mood: 'happy', ...G('explain', t), talk: talk(t) }); rMom.set({ mood: 'happy', armL: [20, 10], armR: [20, 10], blink: blink(t) });
-      shoot(RV.scene, [rBoy, rDad, rMom], V3(0, 4, 14), V3(0, 2.6, 10), V3(0, 0.8, 0), V3(0, 1.0, 2.6), k, { ...LK.day, fov: 48 });
-      blit(); ribbon('FEB 1980', (t - wy + 0.1) / 0.3); pill('COLUMBIA RIVER', (t - st - 0.5) / 0.3, 560);
-    } });
-    cue(st, 'whoosh', { gain: 0.3 }); }
-  // 17b · "digging by a river"
-  { const st = Wd('digging', 17) - 0.15;
-    wrap({ id: 'S17b', at: st, note: 'close: the boy digs in the sand with a stick', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fire.update(t, 1); rBoy.at(0.6, 0, 2.6); rBoy.set({ mood: 'happy', ...G('dig', t), holdR: P2.stick, v: 'd', look: [0, 0.8] });
-      shoot(RV.scene, [rBoy, rDad, rMom], V3(1.4, 1.2, 5.6), V3(1.2, 1.1, 5.0), V3(0.4, 0.5, 2.4), null, k, { ...LK.day, fov: 48 }, 3);
-      blit(); pill('8-YEAR-OLD BRIAN', (t - st - 0.2) / 0.3, 250);
-    } });
-    cue(st + 0.1, 'thud', { gain: 0.3 }); cue(st + 0.5, 'thud', { gain: 0.3 }); }
+  add(L(7) - 0.04, 'BAN', (lt, d, t) => { paper(t, '#6C93B8', '#1F3A57'); zoom(lt, d, () => tornPaper(540, 700, 800, 640, lt / 0.2 + 0.3, ['', 'Mailing people:', '', '', ''], { head: 'POST OFFICE, 1914', size: 62, seed: 3 }), 0.12); { const q = eob(clamp((lt - 0.55) / 0.3)); if (q > 0) { ctx.save(); ctx.translate(540, 810); ctx.scale(q, q); ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(0, -80 + Math.sin(t * 6) * 5, 42, 0, 7); ctx.fill(); ctx.beginPath(); ctx.roundRect(-55, -30, 110, 140, 40); ctx.fill(); ctx.strokeStyle = RED; ctx.lineWidth = 24; ctx.beginPath(); ctx.arc(0, 0, 150, 0, 7); ctx.moveTo(-105, -105); ctx.lineTo(105, 105); ctx.stroke(); ctx.restore(); } } slam('NOT ALLOWED', 540, 1040, (t - Wd('no', 7)) / 0.18, 108); sourceTag('Source: Smithsonian National Postal Museum', clamp(lt / d) * 0.9 + 0.05, { y: 1180 }); });
+  cue(L(7), 'slide', { dur: 0.4, gain: 0.45 }); cue(Wd('no', 7) + 0.05, 'stamp', { gain: 0.9 });
 
-  // 18a · "found five thousand eight hundred dollars"
-  { const st = cut(18), wf = Wd('five', 18);
-    wrap({ id: 'S18', at: st, note: 'the boy jumps up holding three soggy bundles of $20 bills; dad gasps; counter $5,800', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fire.update(t, 1); rBoy.at(0.6, 0, 2.6); rDad.at(1.8, 0, 2.2);
-      rBoy.set({ mood: 'shock', armL: [150, -10], armR: [150, -10], holdR: P2.bundles, v: 'u', legs: Math.sin(t * 9) > 0.4 ? 'jump' : 'stand' }); rDad.set({ mood: 'shock', ...G('head', t), look: [-0.6, 0] });
-      shoot(RV.scene, [rBoy, rDad, rMom], V3(1.4, 1.5, 6.6), V3(1.2, 1.4, 5.8), V3(1.0, 1.0, 2.4), null, k, { ...LK.day, fov: 48 }, 4);
-      blit(); counter('$' + Math.round(lerp(0, 5800, eo(clamp((t - wf + 0.1) / 0.9)))).toLocaleString('en-US'), (t - st) / 0.3, 'FOUND IN THE SAND');
-    } });
-    cue(Wd('five', 18), 'ding', { gain: 0.6 }); cue(Wd('five', 18) + 0.1, 'sparkle', { gain: 0.4 }); }
-  // 18b · "of the ransom money."
-  { const st = Wd('ransom', 18) - 0.25;
-    wrap({ id: 'S18b', at: st, note: 'stamp: SERIAL NUMBERS MATCH over the bundles', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); fire.update(t, 1); rBoy.set({ mood: 'proud', armR: [100, -40], holdR: P2.bundles, armL: [20, 10], v: 'p', legs: 'stand' });
-      shoot(RV.scene, [rBoy, rDad, rMom], V3(1.0, 1.2, 4.2), V3(0.9, 1.15, 3.8), V3(0.7, 0.9, 2.6), null, k, { ...LK.day, fov: 46 }, 1.6);
-      blit(); stamp(['SERIAL NUMBERS', 'MATCH!'], (t - st - 0.05) / 0.25, { y: 400, size: 76, col: '#B5372E', fill: 'rgba(255,253,244,0.94)' });
-    } });
-    cue(st + 0.05, 'stamp', { gain: 0.7 }); }
+  const sub = L(8) - 0.05;
+  add(sub, 'SUB', (lt, d, t, blit) => { reset(); mst(8); const k = eio(clamp(lt / d)); house.visible = true; put(gran, 0.5, 0, -1.2, { mood: 'happy', armL: [85, -20], armR: [20, 20], look: [-1, 0], blink: blink(t) }); put(may2, -0.6, Math.abs(Math.sin(t * 7)) * 0.12, -0.7, { mood: 'happy', armL: [140, -15], armR: [140, -15], blink: blink(t, 1) });
+    shoot(sn, [gran, may2], V3(lerp(1.0, -0.3, k), lerp(1.2, 1.6, k), lerp(5.6, 4.8, k)), null, V3(0, 1.3, -1), null, 0, { ...LK, fov: 46, warm: 0.12 }); blit(); snow(t); followBtn((t - sub) / 0.4 + 0.2, t, 330); });
+  cue(sub, 'pop', { gain: 0.6 }); cue(sub + 0.75, 'ding', { gain: 0.5 });
 
-  // 19 · "The rest of the money? Still missing."
-  { const st = cut(19), ws = Wd('still', 19);
-    wrap({ id: 'S19', at: st, note: 'the empty dig hole on the sand bar, camera rises toward the dark hills; counter $194,200 STILL MISSING', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); [rBoy, rDad, rMom].forEach((p) => (p.group.visible = false)); fire.update(t, 0.6);
-      shoot(RV.scene, [], V3(0.4, 1.4, 5.2), V3(0.2, 3.2, 8.5), V3(0.2, 0.1, 2.4), V3(0, 2, -60), k, { ...LK.day, fov: 50 });
-      [rBoy, rDad, rMom].forEach((p) => (p.group.visible = true));
-      blit(); counter('$194,200', (t - ws + 0.1) / 0.3, 'STILL MISSING', 330, 620);
-    } });
-    cue(Wd('still', 19), 'heartbeat', { gain: 0.7 }); }
-
-  // 20 · "So did D.B. Cooper die that night,"
-  { const st = cut(20), wd = Wd('die', 20);
-    wrap({ id: 'S20', at: st, note: 'an empty parachute snagged in a tall pine in the rain, swinging slightly', draw(lt, d, t, blit) {
-      const k = eio(clamp(lt / d)); nightReset(); treeChute.rotation.z = 0.4 + Math.sin(t * 1.5) * 0.04;
-      shoot(NR.scene, [], V3(229, 6, 180), V3(228, 7, 176), V3(222.5, 9.5, 161), null, k, { ...LK.night, fov: 42 }, 18);
-      blit(); pill('DIED IN THE JUMP?', (t - wd + 0.1) / 0.3, 250);
-    } });
-    cue(st + 0.2, 'slide', { dur: 1.0, gain: 0.3 }); }
-
-  // 21 · "or get away with the perfect crime?"
-  { const st = cut(21), wp = Wd('perfect', 21);
-    wrap({ id: 'S21', at: st, note: 'a figure in a dark suit walks away into the rainy forest, money bag in hand; big question mark', draw(lt, d, t, blit) {
-      const k = clamp(lt / d); nightReset(); nCoop.group.visible = true; nCoop.at(-40, 0, 40 - lt * 1.4); nCoop.set({ mood: 'smug', legs: 'walk', phase: t * 6, armR: [20, 10], holdR: P2.bag, armL: [20, 10], v: 'w' });
-      shoot(NR.scene, [nCoop], V3(-40.4, 1.5, 43.4), V3(-40.4, 1.6, 43), V3(-40, 1.1, 38), null, eio(k), { ...LK.night, fov: 46 }, 6);
-      blit(); pill('OR GOT AWAY?', (t - st - 0.2) / 0.3, 250); bigQ((t - wp) / 0.35, 520); fade((t - Le(21) - 0.7) / 0.6);
-    } });
-    cue(Wd('perfect', 21), 'heartbeat', { gain: 0.8 }); }
+  const sl = Wd('every', 8) - 0.05;
+  add(sl, 'LOOP', (lt, d, t, blit) => { const k = eio(clamp(lt / d)); cover(t, 1 - k, blit, clamp(lt / 0.25)); zoomBlur(document.getElementById('gl'), (1 - clamp(lt / 0.2)) * 0.4); });
+  cue(sl, 'whoosh', { gain: 0.5 });
 
   return { shots: S, cues: CUES };
 }

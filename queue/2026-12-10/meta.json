@@ -1,0 +1,60 @@
+[
+ {
+  "file": "1-mailed-girl-53-cents.mp4",
+  "cover": "1-mailed-girl-53-cents.cover.jpg",
+  "slot": "true story",
+  "title": "She Was Mailed to Grandma for 53 Cents",
+  "cover_text": "MAILED?",
+  "hook": "Fifty-three cents. That's what it cost to mail this little girl.",
+  "description": "Idaho, 1914: May Pierstorff, almost six, rode the mail train to her grandma with stamps on her coat. Would you have let your kid go like this? #truestory #strangehistory #americanhistory #idaho #shorts",
+  "tags": [
+   "may pierstorff",
+   "mailed child",
+   "parcel post 1914",
+   "idaho history",
+   "strange true story",
+   "american history"
+  ],
+  "take": "Really, it was just a very cheap train ticket.",
+  "source_tag": "Source: Smithsonian National Postal Museum",
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title + price tag",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.1,
+    "type": "Idaho map route + date",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 8.4,
+    "type": "torn-paper collage + LOOPHOLE stamp",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 10,
+    "type": "weight dial counter",
+    "engine": "kit-dom"
+   }
+  ],
+  "variety": {
+   "hook_type": "price-tag statement (53 cents to mail this little girl)",
+   "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
+   "palette": "kraft-paper tan + postal red + slate and snow blue",
+   "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
+   "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
+   "captions": "dark ink on cream plate, red keyword, y 1390, slide",
+   "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
+   "length_s": 27.1,
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-10",
+   "file": "1-mailed-girl-53-cents.mp4",
+   "title": "She Was Mailed to Grandma for 53 Cents"
+  },
+  "self_review": "Script checked once; 2 QA sheet passes (fixed cover crop, stamp text, train framing, dead map shot). motion_check clean, -14.7 LUFS, 27.1 s. Caption timing estimated (Whisper download blocked). Facts: only web-search result titles could be checked (page reading was blocked); weight 48.5 lb, chick rate, Feb 19 and mom's cousin rest on background knowledge of the Smithsonian/Wikipedia account."
+ }
+]
