@@ -1,0 +1,62 @@
+{
+ "file": "martin-family-1958-solved.mp4",
+ "thumbnail": "thumbnail.jpg",
+ "title": "Martin Family 1958: Solved After 67 Years",
+ "search_phrase": "martin family 1958",
+ "thumbnail_text": "67 YEARS UNDERWATER",
+ "description": "Martin family 1958: a Portland family drove into the Columbia River Gorge for Christmas greenery and vanished. 67 years later, DNA gave the last three their names. This is the case told backwards: the identification, the crane, the diver, the search, the theories, and what still can't be proven.\n\nCHAPTERS\n0:00 Never Came Home\n0:33 2026: Three Names\n1:36 2025: The Crane\n2:31 2024: The Diver\n3:27 1959: Spring\n4:09 1958: The Search\n5:13 The Theories\n6:13 Why So Long?\n7:01 December 7, 1958\n\nSOURCES\n- US News / AP: DNA proves remains in car are of family missing since 1958 (Apr 2026): https://www.usnews.com/news/best-states/oregon/articles/2026-04-16/dna-proves-remains-in-a-car-found-in-the-columbia-river-are-of-an-oregon-family-missing-since-1958\n- CBS News: Remains identified as family who vanished in 1958: https://www.cbsnews.com/news/remains-car-oregon-river-identified-martin-family-vanished-1958/\n- KPTV: Martin family case closed: https://www.kptv.com/2026/04/18/martin-family-case-closed-after-remains-pulled-river-cascade-locks-identified/\n- KATU: Car frame and tires retrieved from Columbia River: https://katu.com/news/local/car-frame-tires-retrieved-columbia-river-missing-martin-family-cold-case-investigation-mystery-fifties-station-wagon-diver-deaths-drowning-children\n- KOIN: Diver finds remains, artifacts in Martin family car: https://www.koin.com/news/oregon/mystery-over-diver-finds-remains-artifacts-in-martin-family-car/\n- Multnomah County Sheriff: Martin family cold case: https://www.mcso.us/cold-cases/martin-family\n- Wikipedia: Martin family disappearance: https://en.wikipedia.org/wiki/Martin_family_disappearance\n\nAll visuals are original 3D illustrations and graphics made in code, not real footage, photos or documents. People are generic figures, not likenesses; the map is schematic. Theories are labelled as theories. Narration uses an AI voice.\n\n#MartinFamily #ColdCase #Oregon",
+ "tags": [
+  "martin family 1958",
+  "martin family disappearance",
+  "oregon cold case",
+  "columbia river car found",
+  "cascade locks",
+  "archer mayo diver",
+  "cold case solved",
+  "dna identification",
+  "christmas tree trip disappearance",
+  "unsolved mysteries"
+ ],
+ "hook": "A family drove out to cut Christmas greens, and never came home.",
+ "duration_s": 499.57,
+ "voice": "Kokoro af_heart x1.05",
+ "topic": "Martin family disappearance, Portland, 1958; identified 2026",
+ "sources": [
+  "https://www.usnews.com/news/best-states/oregon/articles/2026-04-16/dna-proves-remains-in-a-car-found-in-the-columbia-river-are-of-an-oregon-family-missing-since-1958",
+  "https://www.cbsnews.com/news/remains-car-oregon-river-identified-martin-family-vanished-1958/",
+  "https://www.kptv.com/2026/04/18/martin-family-case-closed-after-remains-pulled-river-cascade-locks-identified/",
+  "https://katu.com/news/local/car-frame-tires-retrieved-columbia-river-missing-martin-family-cold-case-investigation-mystery-fifties-station-wagon-diver-deaths-drowning-children",
+  "https://www.koin.com/news/oregon/mystery-over-diver-finds-remains-artifacts-in-martin-family-car/",
+  "https://www.mcso.us/cold-cases/martin-family",
+  "https://en.wikipedia.org/wiki/Martin_family_disappearance"
+ ],
+ "variety": {
+  "cold_open": "sonar contact blip + one-line fact",
+  "structure": "backwards: 2026 identification, 2025 crane, 2024 diver, 1959, 1958 search, theories, why so long, the last day, verdict",
+  "chapters": "sonar dial pill sliding in top-left",
+  "palette_grade": "green river + Christmas red + cream",
+  "sets": "river floor with upturned wagon, Gorge with crane barge and dam, snowy bluff road, 1958 home, diner, sheriff office, lab",
+  "music": "new 'river' drone + glass mallet motif + sonar ping, 60 BPM",
+  "lower_thirds_maps_dates": "pine-green lower third with amber rule; schematic Gorge river map; desk-calendar and rewind-year dial",
+  "captions": "cream Inter on pine-green tag with red edge",
+  "transitions": "straight cuts, rewind dial between eras",
+  "thumbnail": "upturned wagon underwater right, 3 words stacked left",
+  "length": "8:20",
+  "narration": "af_heart x1.05"
+ },
+ "self_review": {
+  "script": "1 pass + 1 length pass",
+  "qa": "contact sheet (135 frames) + frame checks; fixed dark bluff shot, wrong cards in foul-play board, diner sign crop",
+  "final": "contact sheet OK; motion_check: no dead stretches; full decode OK"
+ },
+ "note": "Facts rest on search-result headlines plus background knowledge; source pages could not be opened in this run (network allowlist).",
+ "file_info": {
+  "codec": "HEVC 2-pass (finish.sh long) + AAC",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "frames": 14987,
+  "size_bytes": 94762399,
+  "loudness": "-14.1 LUFS",
+  "render": "res 0.6, MBLUR 1"
+ }
+}
