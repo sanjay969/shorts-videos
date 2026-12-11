@@ -1,0 +1,2189 @@
+{
+ "generated_utc": "2026-12-11T18:18:35.090085Z",
+ "errors": [],
+ "channel": {
+  "viewCount": "53738",
+  "subscriberCount": "64",
+  "hiddenSubscriberCount": false,
+  "videoCount": "59"
+ },
+ "videos_public": [
+  {
+   "id": "nsewuA6BzeE",
+   "title": "Martin Family 1958: Solved After 67 Years",
+   "published": "2026-12-11T01:19:11Z",
+   "duration": "PT8M20S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "baDBRI6osvw",
+   "title": "She Was Mailed to Grandma for 53 Cents",
+   "published": "2026-12-10T23:02:57Z",
+   "duration": "PT28S",
+   "views": 901,
+   "likes": 17,
+   "comments": 0
+  },
+  {
+   "id": "8yGAqLYjYPI",
+   "title": "What Happens If a Chicken Loses Its Head",
+   "published": "2026-12-09T23:02:25Z",
+   "duration": "PT27S",
+   "views": 893,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "2BYfnNTtXo8",
+   "title": "He Won the 1904 Marathon on Rat Poison",
+   "published": "2026-12-08T23:02:37Z",
+   "duration": "PT26S",
+   "views": 1004,
+   "likes": 15,
+   "comments": 0
+  },
+  {
+   "id": "K23NTWkeYSk",
+   "title": "What Happens If a Rod Goes Through Your Head",
+   "published": "2026-12-07T23:02:45Z",
+   "duration": "PT27S",
+   "views": 981,
+   "likes": 17,
+   "comments": 0
+  },
+  {
+   "id": "NJcYyoaXbUI",
+   "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
+   "published": "2026-12-06T23:01:58Z",
+   "duration": "PT27S",
+   "views": 956,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "cE6IPX_fSTk",
+   "title": "USS Arizona Unknowns: The Fight to Get Their Names Back",
+   "published": "2026-12-06T03:32:14Z",
+   "duration": "PT8M4S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "y1G5DlpuqOw",
+   "title": "What Happens If You Freeze for 6 Hours",
+   "published": "2026-12-05T23:02:04Z",
+   "duration": "PT24S",
+   "views": 1298,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "NkwPRwh_YHs",
+   "title": "RedactHour is live",
+   "published": "2026-12-03T20:29:19Z",
+   "duration": "PT35S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "FMqw9Y-s1OI",
+   "title": "4 PM: She Asked How Far the Trail Went",
+   "published": "2026-12-03T02:01:50Z",
+   "duration": "PT23S",
+   "views": 740,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "SOdJ7OFiHo0",
+   "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
+   "published": "2026-12-03T00:31:59Z",
+   "duration": "PT28S",
+   "views": 1043,
+   "likes": 16,
+   "comments": 1
+  },
+  {
+   "id": "aFieeMsqMY8",
+   "title": "What Happens If Your Spacesuit Fails",
+   "published": "2026-12-02T23:02:00Z",
+   "duration": "PT27S",
+   "views": 1024,
+   "likes": 17,
+   "comments": 1
+  },
+  {
+   "id": "aN0zG80NKeA",
+   "title": "The Bennington Triangle: What Happened to Paula Welden?",
+   "published": "2026-12-02T02:03:42Z",
+   "duration": "PT9M4S",
+   "views": 13,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "6Ej0l0sWsx4",
+   "title": "He Hid an Apartment in a Mall for 4 Years (Part 1)",
+   "published": "2026-12-02T02:01:54Z",
+   "duration": "PT28S",
+   "views": 1020,
+   "likes": 11,
+   "comments": 4
+  },
+  {
+   "id": "xc2hxllvaWs",
+   "title": "Lightning Hit This Ranger 7 Times",
+   "published": "2026-12-02T00:32:27Z",
+   "duration": "PT28S",
+   "views": 1002,
+   "likes": 14,
+   "comments": 2
+  },
+  {
+   "id": "j9wlLStUrkY",
+   "title": "What Happens If You Hiccup for 68 Years",
+   "published": "2026-12-01T23:02:23Z",
+   "duration": "PT28S",
+   "views": 1070,
+   "likes": 16,
+   "comments": 1
+  },
+  {
+   "id": "4nYUfSMwpm0",
+   "title": "He Rode Up at 1:15 AM. No Camera Saw Him Leave",
+   "published": "2026-12-01T02:01:58Z",
+   "duration": "PT29S",
+   "views": 981,
+   "likes": 11,
+   "comments": 1
+  },
+  {
+   "id": "fyklEAea7ik",
+   "title": "It Chased Their Car at 100 MPH (Part 2)",
+   "published": "2026-12-01T00:32:05Z",
+   "duration": "PT28S",
+   "views": 1003,
+   "likes": 20,
+   "comments": 1
+  },
+  {
+   "id": "lfyNQvCDPT0",
+   "title": "What Happens If You Never Cut Your Nails",
+   "published": "2026-11-30T23:01:55Z",
+   "duration": "PT27S",
+   "views": 1233,
+   "likes": 16,
+   "comments": 1
+  },
+  {
+   "id": "nN6QeOTJ0Zo",
+   "title": "What Happened to Brian Shaffer? No Camera Saw Him Leave",
+   "published": "2026-11-30T02:06:12Z",
+   "duration": "PT9M24S",
+   "views": 3,
+   "likes": 0,
+   "comments": 2
+  },
+  {
+   "id": "Qy_Yd8AgIHA",
+   "title": "Flight 19: His Students Begged Him to Fly West",
+   "published": "2026-11-30T02:01:57Z",
+   "duration": "PT22S",
+   "views": 551,
+   "likes": 7,
+   "comments": 1
+  },
+  {
+   "id": "UqKZDOkpLx0",
+   "title": "It Chased Their Car at 100 MPH (Part 1)",
+   "published": "2026-11-30T00:31:59Z",
+   "duration": "PT29S",
+   "views": 391,
+   "likes": 7,
+   "comments": 1
+  },
+  {
+   "id": "N5Vb9zpFQZ0",
+   "title": "What Happens If You Don't Sleep for 11 Days",
+   "published": "2026-11-29T23:01:48Z",
+   "duration": "PT29S",
+   "views": 1136,
+   "likes": 18,
+   "comments": 2
+  },
+  {
+   "id": "9Jwr3x4zOfc",
+   "title": "Flight 19: How 5 Navy Bombers Got Lost and Never Returned",
+   "published": "2026-11-29T03:11:19Z",
+   "duration": "PT8M34S",
+   "views": 5,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "Razs_4cSFqs",
+   "title": "He Walked Into a Bar and Never Walked Out",
+   "published": "2026-11-29T02:01:32Z",
+   "duration": "PT26S",
+   "views": 960,
+   "likes": 12,
+   "comments": 1
+  },
+  {
+   "id": "rp5uMPV4gvI",
+   "title": "Why She Paid $500 for the Rock That Hit Her",
+   "published": "2026-11-29T00:31:34Z",
+   "duration": "PT23S",
+   "views": 1172,
+   "likes": 14,
+   "comments": 1
+  },
+  {
+   "id": "GXnKlS_62-w",
+   "title": "27 Men Vanished Off Florida in One Night",
+   "published": "2026-11-28T23:01:17Z",
+   "duration": "PT27S",
+   "views": 924,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "aKttDFRpuCg",
+   "title": "D.B. Cooper Jumped With $200,000. Where Did He Go?",
+   "published": "2026-11-28T02:01:48Z",
+   "duration": "PT9M44S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "GtUzds9Ox-8",
+   "title": "No One Can Read This 600-Year-Old Book",
+   "published": "2026-11-27T09:37:38Z",
+   "duration": "PT29S",
+   "views": 942,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "id": "BJDfXIyBmNE",
+   "title": "The JFK Witness No One Ever Found",
+   "published": "2026-11-27T09:36:48Z",
+   "duration": "PT29S",
+   "views": 335,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "1bThWQbjIa4",
+   "title": "Why She Built Stairs Into the Ceiling",
+   "published": "2026-11-27T09:35:48Z",
+   "duration": "PT31S",
+   "views": 1151,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "f8w64YmA2KA",
+   "title": "He Washed Dishes at Denny's. Now He Runs Nvidia",
+   "published": "2026-11-27T09:35:07Z",
+   "duration": "PT30S",
+   "views": 1015,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "id": "w8yOncZIrSw",
+   "title": "Nvidia's CEO Quit, Then Came Back in 11 Days",
+   "published": "2026-11-27T09:33:37Z",
+   "duration": "PT30S",
+   "views": 12,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "VRKBvkMlwn0",
+   "title": "Macy's Let Its Giant Balloons Fly Away",
+   "published": "2026-11-26T23:17:12Z",
+   "duration": "PT27S",
+   "views": 1050,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "gL7PGV1eOUI",
+   "title": "Black Friday Was Named by Angry Cops",
+   "published": "2026-11-26T03:46:16Z",
+   "duration": "PT30S",
+   "views": 1215,
+   "likes": 31,
+   "comments": 0
+  },
+  {
+   "id": "-wP4No1l0wc",
+   "title": "A Crying Kid Started the Turkey Pardon",
+   "published": "2026-11-26T00:00:57Z",
+   "duration": "PT25S",
+   "views": 927,
+   "likes": 15,
+   "comments": 0
+  },
+  {
+   "id": "SecdUa-ai6Y",
+   "title": "What Really Happened to the Lost Colony of Roanoke?",
+   "published": "2026-11-25T05:56:31Z",
+   "duration": "PT9M38S",
+   "views": 5,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "R-dVnvXFZhY",
+   "title": "Nvidia Gained Almost $1 Trillion in One Day",
+   "published": "2026-11-25T01:42:19Z",
+   "duration": "PT28S",
+   "views": 1238,
+   "likes": 15,
+   "comments": 1
+  },
+  {
+   "id": "uta1Ader5SM",
+   "title": "A Doctor Stole Einstein's Brain for 43 Years",
+   "published": "2026-11-24T02:00:31Z",
+   "duration": "PT29S",
+   "views": 1527,
+   "likes": 24,
+   "comments": 0
+  },
+  {
+   "id": "c5kuP38fqKU",
+   "title": "115 Colonists Vanished and Left One Word",
+   "published": "2026-11-24T00:30:31Z",
+   "duration": "PT27S",
+   "views": 1376,
+   "likes": 24,
+   "comments": 2
+  },
+  {
+   "id": "1kfidDVWTVw",
+   "title": "What Thanksgiving Dinner Really Does to You",
+   "published": "2026-11-23T23:00:31Z",
+   "duration": "PT28S",
+   "views": 3097,
+   "likes": 45,
+   "comments": 0
+  },
+  {
+   "id": "iHvBQoR0ue0",
+   "title": "Did King Tut's Curse Really Kill Carnarvon?",
+   "published": "2026-11-22T22:52:24Z",
+   "duration": "PT9M1S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "w_bAL64-n8M",
+   "title": "The Time Traveler Who Came Back for a 1975 Computer",
+   "published": "2026-11-22T13:30:56Z",
+   "duration": "PT1M1S",
+   "views": 28,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "KE_ab8u98hA",
+   "title": "The TV Dinner Was Born From 260 Tons of Leftover Turkey",
+   "published": "2026-11-22T13:30:51Z",
+   "duration": "PT1M",
+   "views": 1488,
+   "likes": 44,
+   "comments": 0
+  },
+  {
+   "id": "fYeBXgHZAxc",
+   "title": "Agatha Christie Vanished for 11 Days and Never Explained Why",
+   "published": "2026-11-22T13:30:48Z",
+   "duration": "PT1M",
+   "views": 1267,
+   "likes": 31,
+   "comments": 4
+  },
+  {
+   "id": "3pqEJ8mLsiA",
+   "title": "The Curse of King Tut Skipped the Man Who Opened the Tomb",
+   "published": "2026-11-21T13:23:53Z",
+   "duration": "PT1M",
+   "views": 1377,
+   "likes": 32,
+   "comments": 0
+  },
+  {
+   "id": "VSx7Sw84KV4",
+   "title": "The Ghost Ship Found Sailing With No One On Board",
+   "published": "2026-11-21T13:23:53Z",
+   "duration": "PT1M",
+   "views": 1238,
+   "likes": 28,
+   "comments": 0
+  },
+  {
+   "id": "jmQm80pvvx4",
+   "title": "The First Pilots in History Were a Sheep, a Duck and a Rooster",
+   "published": "2026-11-21T13:23:33Z",
+   "duration": "PT59S",
+   "views": 8,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "2oSlRLq-mcI",
+   "title": "The Man Who Jumped Out of a Plane With $200,000",
+   "published": "2026-11-20T19:28:55Z",
+   "duration": "PT1M1S",
+   "views": 1285,
+   "likes": 24,
+   "comments": 0
+  },
+  {
+   "id": "GXvDPcpOkHU",
+   "title": "The US Navy Ship That Vanished With 306 People \ud83d\udea2\u2753",
+   "published": "2026-11-20T13:34:06Z",
+   "duration": "PT57S",
+   "views": 103,
+   "likes": 2,
+   "comments": 0
+  }
+ ],
+ "by_video_7d": {
+  "cols": [
+   "video",
+   "views",
+   "engagedViews",
+   "estimatedMinutesWatched",
+   "averageViewDuration",
+   "averageViewPercentage",
+   "subscribersGained",
+   "likes",
+   "shares",
+   "comments"
+  ],
+  "rows": [
+   [
+    "y1G5DlpuqOw",
+    1296,
+    794,
+    253,
+    17,
+    71.56,
+    1,
+    11,
+    0,
+    0
+   ],
+   [
+    "2BYfnNTtXo8",
+    991,
+    534,
+    162,
+    15,
+    60.809999999999995,
+    3,
+    14,
+    0,
+    0
+   ],
+   [
+    "NJcYyoaXbUI",
+    954,
+    379,
+    116,
+    15,
+    56.00999999999999,
+    0,
+    16,
+    0,
+    0
+   ],
+   [
+    "K23NTWkeYSk",
+    837,
+    353,
+    109,
+    15,
+    55.75,
+    0,
+    11,
+    1,
+    0
+   ],
+   [
+    "FMqw9Y-s1OI",
+    126,
+    60,
+    14,
+    12,
+    53.18999999999999,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "aN0zG80NKeA",
+    9,
+    9,
+    10,
+    71,
+    13.23,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "fyklEAea7ik",
+    5,
+    2,
+    0,
+    6,
+    24.98,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "6Ej0l0sWsx4",
+    4,
+    2,
+    0,
+    11,
+    40.96,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "GXnKlS_62-w",
+    4,
+    1,
+    0,
+    5,
+    21.05,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "ObUXq52xsds",
+    4,
+    1,
+    0,
+    26,
+    48,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "SOdJ7OFiHo0",
+    4,
+    2,
+    0,
+    11,
+    40.64,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "cE6IPX_fSTk",
+    4,
+    3,
+    4,
+    78,
+    16.22,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "aFieeMsqMY8",
+    3,
+    1,
+    0,
+    12,
+    45.87,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "j9wlLStUrkY",
+    3,
+    1,
+    0,
+    18,
+    65.91,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "xc2hxllvaWs",
+    3,
+    3,
+    0,
+    7,
+    27.38,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Razs_4cSFqs",
+    2,
+    1,
+    0,
+    5,
+    20.38,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "1bThWQbjIa4",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "GtUzds9Ox-8",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "UqKZDOkpLx0",
+    1,
+    1,
+    0,
+    5,
+    17.59,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "aKttDFRpuCg",
+    1,
+    1,
+    0,
+    43,
+    7.470000000000001,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "fYeBXgHZAxc",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "lVCM2OBPApc",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "lfyNQvCDPT0",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "rp5uMPV4gvI",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "1kfidDVWTVw",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Qy_Yd8AgIHA",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "VSx7Sw84KV4",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    "c5kuP38fqKU",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "by_video_28d": {
+  "cols": [
+   "video",
+   "views",
+   "engagedViews",
+   "estimatedMinutesWatched",
+   "averageViewDuration",
+   "averageViewPercentage",
+   "subscribersGained",
+   "likes",
+   "shares",
+   "comments"
+  ],
+  "rows": [
+   [
+    "1kfidDVWTVw",
+    3097,
+    1690,
+    581,
+    18,
+    66.9,
+    3,
+    45,
+    0,
+    0
+   ],
+   [
+    "nivfleIosKk",
+    1569,
+    876,
+    395,
+    24,
+    62.43,
+    0,
+    19,
+    0,
+    0
+   ],
+   [
+    "uta1Ader5SM",
+    1527,
+    873,
+    286,
+    17,
+    61.34,
+    3,
+    24,
+    0,
+    0
+   ],
+   [
+    "KE_ab8u98hA",
+    1488,
+    738,
+    552,
+    42,
+    71.11,
+    1,
+    44,
+    0,
+    0
+   ],
+   [
+    "OhbgCXc2wB4",
+    1488,
+    799,
+    331,
+    22,
+    58.72999999999999,
+    3,
+    17,
+    0,
+    0
+   ],
+   [
+    "3pqEJ8mLsiA",
+    1377,
+    790,
+    467,
+    33,
+    55.61000000000001,
+    0,
+    32,
+    0,
+    0
+   ],
+   [
+    "c5kuP38fqKU",
+    1376,
+    801,
+    212,
+    13,
+    51.790000000000006,
+    3,
+    24,
+    0,
+    1
+   ],
+   [
+    "U5CqD3rldzc",
+    1364,
+    644,
+    315,
+    26,
+    62.419999999999995,
+    2,
+    14,
+    2,
+    0
+   ],
+   [
+    "ObUXq52xsds",
+    1340,
+    659,
+    410,
+    31,
+    57.10000000000001,
+    3,
+    21,
+    0,
+    1
+   ],
+   [
+    "y1G5DlpuqOw",
+    1296,
+    794,
+    253,
+    17,
+    71.56,
+    1,
+    11,
+    0,
+    0
+   ],
+   [
+    "2oSlRLq-mcI",
+    1285,
+    648,
+    555,
+    42,
+    70.1,
+    4,
+    24,
+    0,
+    0
+   ],
+   [
+    "fYeBXgHZAxc",
+    1267,
+    666,
+    465,
+    38,
+    64.36,
+    1,
+    31,
+    0,
+    2
+   ],
+   [
+    "olMc2awPccs",
+    1257,
+    608,
+    260,
+    22,
+    59.43999999999999,
+    3,
+    12,
+    0,
+    0
+   ],
+   [
+    "R-dVnvXFZhY",
+    1238,
+    622,
+    210,
+    18,
+    65.79,
+    2,
+    15,
+    0,
+    1
+   ],
+   [
+    "VSx7Sw84KV4",
+    1238,
+    648,
+    477,
+    38,
+    64.25,
+    2,
+    29,
+    0,
+    0
+   ],
+   [
+    "SVXTnDzmIkk",
+    1236,
+    672,
+    252,
+    21,
+    61.61,
+    2,
+    11,
+    0,
+    1
+   ],
+   [
+    "ijnKYbVsMAE",
+    1236,
+    574,
+    285,
+    26,
+    47.42,
+    4,
+    22,
+    0,
+    0
+   ],
+   [
+    "lfyNQvCDPT0",
+    1233,
+    665,
+    243,
+    20,
+    75.35,
+    4,
+    16,
+    0,
+    1
+   ],
+   [
+    "aVBDJT-Bqxw",
+    1229,
+    674,
+    365,
+    30,
+    47.68,
+    3,
+    34,
+    0,
+    1
+   ],
+   [
+    "gL7PGV1eOUI",
+    1215,
+    668,
+    325,
+    27,
+    92.98,
+    0,
+    31,
+    1,
+    0
+   ],
+   [
+    "cxbLm6ND_E8",
+    1210,
+    663,
+    266,
+    22,
+    55.85,
+    0,
+    14,
+    0,
+    0
+   ],
+   [
+    "rp5uMPV4gvI",
+    1172,
+    615,
+    174,
+    14,
+    64.06,
+    3,
+    14,
+    0,
+    1
+   ],
+   [
+    "1bThWQbjIa4",
+    1151,
+    668,
+    231,
+    18,
+    60.5,
+    2,
+    18,
+    0,
+    0
+   ],
+   [
+    "N5Vb9zpFQZ0",
+    1136,
+    642,
+    225,
+    19,
+    66.29,
+    3,
+    18,
+    0,
+    1
+   ],
+   [
+    "j9wlLStUrkY",
+    1070,
+    589,
+    190,
+    17,
+    61.85000000000001,
+    2,
+    16,
+    0,
+    1
+   ],
+   [
+    "VRKBvkMlwn0",
+    1050,
+    552,
+    186,
+    18,
+    67.55,
+    0,
+    16,
+    0,
+    0
+   ],
+   [
+    "SOdJ7OFiHo0",
+    1043,
+    526,
+    250,
+    26,
+    94.43,
+    1,
+    16,
+    0,
+    1
+   ],
+   [
+    "aFieeMsqMY8",
+    1022,
+    530,
+    217,
+    22,
+    82.41,
+    0,
+    17,
+    0,
+    1
+   ],
+   [
+    "6Ej0l0sWsx4",
+    1020,
+    602,
+    179,
+    15,
+    56.68,
+    3,
+    11,
+    0,
+    2
+   ],
+   [
+    "f8w64YmA2KA",
+    1015,
+    511,
+    141,
+    14,
+    48.67,
+    1,
+    10,
+    0,
+    0
+   ],
+   [
+    "fyklEAea7ik",
+    1003,
+    516,
+    184,
+    18,
+    67.69,
+    1,
+    20,
+    0,
+    1
+   ],
+   [
+    "xc2hxllvaWs",
+    1002,
+    508,
+    226,
+    23,
+    85.08,
+    2,
+    14,
+    1,
+    2
+   ],
+   [
+    "2BYfnNTtXo8",
+    991,
+    534,
+    162,
+    15,
+    60.809999999999995,
+    3,
+    14,
+    0,
+    0
+   ],
+   [
+    "4nYUfSMwpm0",
+    981,
+    435,
+    146,
+    17,
+    61.19,
+    2,
+    11,
+    0,
+    1
+   ],
+   [
+    "Razs_4cSFqs",
+    960,
+    348,
+    111,
+    16,
+    63.13999999999999,
+    3,
+    12,
+    0,
+    1
+   ],
+   [
+    "q0j5FGQiFP8",
+    960,
+    412,
+    163,
+    20,
+    45.37,
+    0,
+    4,
+    0,
+    0
+   ],
+   [
+    "NJcYyoaXbUI",
+    954,
+    379,
+    116,
+    15,
+    56.00999999999999,
+    0,
+    16,
+    0,
+    0
+   ],
+   [
+    "GtUzds9Ox-8",
+    942,
+    471,
+    129,
+    14,
+    50.6,
+    0,
+    12,
+    0,
+    0
+   ],
+   [
+    "-wP4No1l0wc",
+    927,
+    359,
+    154,
+    22,
+    91.56,
+    0,
+    15,
+    0,
+    0
+   ],
+   [
+    "GXnKlS_62-w",
+    924,
+    307,
+    87,
+    12,
+    47.61,
+    0,
+    5,
+    0,
+    0
+   ],
+   [
+    "lVCM2OBPApc",
+    862,
+    488,
+    544,
+    55,
+    47.79,
+    0,
+    8,
+    0,
+    1
+   ],
+   [
+    "K23NTWkeYSk",
+    837,
+    353,
+    109,
+    15,
+    55.75,
+    0,
+    11,
+    1,
+    0
+   ],
+   [
+    "FMqw9Y-s1OI",
+    740,
+    311,
+    103,
+    14,
+    64.87,
+    1,
+    2,
+    0,
+    1
+   ],
+   [
+    "Qy_Yd8AgIHA",
+    551,
+    185,
+    53,
+    13,
+    61.02000000000001,
+    1,
+    7,
+    0,
+    1
+   ],
+   [
+    "UqKZDOkpLx0",
+    391,
+    124,
+    37,
+    14,
+    51.67,
+    1,
+    7,
+    0,
+    1
+   ],
+   [
+    "BJDfXIyBmNE",
+    335,
+    116,
+    36,
+    16,
+    55.19,
+    1,
+    6,
+    0,
+    0
+   ],
+   [
+    "vojRniKdSck",
+    283,
+    117,
+    49,
+    22,
+    38.87,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    "GXvDPcpOkHU",
+    103,
+    39,
+    18,
+    25,
+    44.47,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    "w_bAL64-n8M",
+    28,
+    14,
+    8,
+    33,
+    54.66,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "daily_28d": {
+  "cols": [
+   "day",
+   "views",
+   "subscribersGained",
+   "subscribersLost"
+  ],
+  "rows": [
+   [
+    "2026-11-13",
+    0,
+    0,
+    0
+   ],
+   [
+    "2026-11-14",
+    0,
+    0,
+    0
+   ],
+   [
+    "2026-11-15",
+    2358,
+    2,
+    0
+   ],
+   [
+    "2026-11-16",
+    1206,
+    1,
+    0
+   ],
+   [
+    "2026-11-17",
+    3876,
+    6,
+    3
+   ],
+   [
+    "2026-11-18",
+    1897,
+    1,
+    0
+   ],
+   [
+    "2026-11-19",
+    2861,
+    6,
+    1
+   ],
+   [
+    "2026-11-20",
+    2787,
+    9,
+    1
+   ],
+   [
+    "2026-11-21",
+    2628,
+    2,
+    1
+   ],
+   [
+    "2026-11-22",
+    2964,
+    3,
+    2
+   ],
+   [
+    "2026-11-23",
+    5490,
+    8,
+    4
+   ],
+   [
+    "2026-11-24",
+    1580,
+    3,
+    0
+   ],
+   [
+    "2026-11-25",
+    1547,
+    0,
+    0
+   ],
+   [
+    "2026-11-26",
+    1777,
+    0,
+    0
+   ],
+   [
+    "2026-11-27",
+    3315,
+    5,
+    1
+   ],
+   [
+    "2026-11-28",
+    2148,
+    4,
+    4
+   ],
+   [
+    "2026-11-29",
+    3043,
+    8,
+    3
+   ],
+   [
+    "2026-11-30",
+    3319,
+    6,
+    0
+   ],
+   [
+    "2026-12-01",
+    3230,
+    8,
+    2
+   ],
+   [
+    "2026-12-02",
+    2592,
+    2,
+    2
+   ],
+   [
+    "2026-12-03",
+    285,
+    0,
+    0
+   ],
+   [
+    "2026-12-04",
+    133,
+    0,
+    0
+   ],
+   [
+    "2026-12-05",
+    1191,
+    1,
+    0
+   ],
+   [
+    "2026-12-06",
+    837,
+    0,
+    0
+   ],
+   [
+    "2026-12-07",
+    960,
+    0,
+    0
+   ],
+   [
+    "2026-12-08",
+    1136,
+    3,
+    3
+   ]
+  ]
+ },
+ "traffic_7d": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views"
+  ],
+  "rows": [
+   [
+    "SHORTS",
+    4087
+   ],
+   [
+    "YT_SEARCH",
+    119
+   ],
+   [
+    "YT_OTHER_PAGE",
+    25
+   ],
+   [
+    "EXT_URL",
+    7
+   ],
+   [
+    "YT_CHANNEL",
+    3
+   ],
+   [
+    "NO_LINK_OTHER",
+    2
+   ],
+   [
+    "SUBSCRIBER",
+    1
+   ],
+   [
+    "RELATED_VIDEO",
+    1
+   ]
+  ]
+ },
+ "geography_7d": {
+  "cols": [
+   "country",
+   "views"
+  ],
+  "rows": [
+   [
+    "US",
+    3078
+   ],
+   [
+    "PH",
+    215
+   ],
+   [
+    "IN",
+    86
+   ],
+   [
+    "CA",
+    78
+   ],
+   [
+    "GB",
+    58
+   ]
+  ]
+ },
+ "geography_28d": {
+  "cols": [
+   "country",
+   "views"
+  ],
+  "rows": [
+   [
+    "US",
+    27987
+   ],
+   [
+    "IN",
+    10427
+   ],
+   [
+    "PH",
+    2362
+   ],
+   [
+    "GB",
+    1137
+   ],
+   [
+    "CA",
+    836
+   ],
+   [
+    "ZA",
+    587
+   ],
+   [
+    "ID",
+    510
+   ],
+   [
+    "AU",
+    506
+   ],
+   [
+    "MY",
+    349
+   ],
+   [
+    "DE",
+    280
+   ]
+  ]
+ },
+ "long_traffic_nsewuA6BzeE": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": []
+ },
+ "long_traffic_cE6IPX_fSTk": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_SEARCH",
+    3,
+    1
+   ],
+   [
+    "YT_CHANNEL",
+    1,
+    2
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
+ },
+ "long_traffic_aN0zG80NKeA": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_SEARCH",
+    7,
+    10
+   ],
+   [
+    "NO_LINK_OTHER",
+    2,
+    0
+   ],
+   [
+    "SUBSCRIBER",
+    2,
+    0
+   ],
+   [
+    "YT_OTHER_PAGE",
+    1,
+    0
+   ],
+   [
+    "EXT_URL",
+    1,
+    9
+   ]
+  ]
+ },
+ "long_traffic_nN6QeOTJ0Zo": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_CHANNEL",
+    2,
+    10
+   ],
+   [
+    "YT_SEARCH",
+    1,
+    0
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
+ },
+ "long_traffic_9Jwr3x4zOfc": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_CHANNEL",
+    3,
+    17
+   ],
+   [
+    "NO_LINK_OTHER",
+    1,
+    0
+   ],
+   [
+    "YT_SEARCH",
+    1,
+    0
+   ]
+  ]
+ },
+ "long_traffic_aKttDFRpuCg": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "SUBSCRIBER",
+    1,
+    0
+   ],
+   [
+    "YT_CHANNEL",
+    1,
+    0
+   ],
+   [
+    "YT_SEARCH",
+    1,
+    0
+   ],
+   [
+    "EXT_URL",
+    1,
+    9
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
+ },
+ "long_traffic_SecdUa-ai6Y": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_CHANNEL",
+    3,
+    0
+   ],
+   [
+    "SUBSCRIBER",
+    2,
+    1
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
+ },
+ "long_traffic_iHvBQoR0ue0": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": [
+   [
+    "YT_SEARCH",
+    2,
+    0
+   ],
+   [
+    "SUBSCRIBER",
+    1,
+    0
+   ],
+   [
+    "EXT_URL",
+    1,
+    1
+   ],
+   [
+    "NO_LINK_OTHER",
+    0,
+    0
+   ]
+  ]
+ },
+ "retention_by_age_gender_7d": {
+  "cols": [
+   "ageGroup",
+   "gender",
+   "viewerPercentage"
+  ],
+  "rows": [
+   [
+    "age13-17",
+    "female",
+    10
+   ],
+   [
+    "age13-17",
+    "male",
+    21.3
+   ],
+   [
+    "age18-24",
+    "male",
+    6.7
+   ],
+   [
+    "age25-34",
+    "female",
+    10.8
+   ],
+   [
+    "age25-34",
+    "male",
+    17
+   ],
+   [
+    "age35-44",
+    "female",
+    11.1
+   ],
+   [
+    "age35-44",
+    "male",
+    14.2
+   ],
+   [
+    "age45-54",
+    "female",
+    4.4
+   ],
+   [
+    "age45-54",
+    "male",
+    4.4
+   ]
+  ]
+ },
+ "recent_comments": [
+  {
+   "thread_id": "UgyQg_UqwD8htQRau4V4AaABAg",
+   "video_id": "SOdJ7OFiHo0",
+   "author": "@RedactHour",
+   "text": "Four years inside a mall and nobody noticed until 2007. Honestly, the quietest neighbors Providence ever had. \ud83c\udfec",
+   "published": "2026-12-03T03:45:36Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugx9pNg27rZKiG8q7KF4AaABAg",
+   "video_id": "aFieeMsqMY8",
+   "author": "@RedactHour",
+   "text": "The chamber was back to a safe pressure in about 87 seconds, and LeBlanc walked away with no lasting injury. Guinness still lists it as a record. \ud83d\ude80",
+   "published": "2026-12-03T03:45:35Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgygiWU-sEFjDrOnf-d4AaABAg",
+   "video_id": "FMqw9Y-s1OI",
+   "author": "@RedactHour",
+   "text": "The whole 9-minute investigation, clue by clue, is up on the channel: The Bennington Triangle: What Happened to Paula Welden? \ud83c\udf32",
+   "published": "2026-12-03T03:45:35Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgzSd2-wKElwWTX15L14AaABAg",
+   "video_id": "aN0zG80NKeA",
+   "author": "@RedactHour",
+   "text": "She walked onto the Long Trail 80 years ago this week. Which theory do you believe: lost, ran away, or something else?",
+   "published": "2026-12-02T03:43:48Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgzCBwdY9RSqKwk-Jmx4AaABAg",
+   "video_id": "6Ej0l0sWsx4",
+   "author": "@RedactHour",
+   "text": "Part 2 is tomorrow at 7:30 PM ET: who knocked on that door. Would you have kept the secret for 4 years? \ud83e\udd2b",
+   "published": "2026-12-02T03:43:48Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgxrCC-p478Ctq14mRR4AaABAg",
+   "video_id": "xc2hxllvaWs",
+   "author": "@RedactHour",
+   "text": "Seven strikes in 35 years. Would you ever step outside in a storm again after the first one? \u26a1",
+   "published": "2026-12-02T03:43:47Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgwbPaT8Fh5mvQguSMt4AaABAg",
+   "video_id": "j9wlLStUrkY",
+   "author": "@RedactHour",
+   "text": "He still got married and raised a big family through all of it. Could you sleep with hiccups every single night? \ud83d\ude2e",
+   "published": "2026-12-02T03:43:47Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugw2tRTvSzBClwghKgZ4AaABAg",
+   "video_id": "6Ej0l0sWsx4",
+   "author": "@dave-the-clone-trooper",
+   "text": "Ai slop",
+   "published": "2026-12-02T02:07:49Z",
+   "replies": 2
+  },
+  {
+   "thread_id": "UgwFg0LH5H4aw-XbLpR4AaABAg",
+   "video_id": "xc2hxllvaWs",
+   "author": "@JacksonLafferty-y1s",
+   "text": "",
+   "published": "2026-12-02T02:03:26Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugz-Kg9VIWckxkx5BF94AaABAg",
+   "video_id": "4nYUfSMwpm0",
+   "author": "@RedactHour",
+   "text": "The full story, with every camera angle and the 20-year search, is on our channel: What Happened to Brian Shaffer? Where do you think he went?",
+   "published": "2026-12-01T08:42:33Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgyYr4ErqRw6cA49-Md4AaABAg",
+   "video_id": "nN6QeOTJ0Zo",
+   "author": "@jajaaaa18",
+   "text": "Hi\ud83d\ude0a\ud83d\ude0a\ud83d\ude0a",
+   "published": "2026-12-01T06:41:58Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgyNTKtiddYethKw6vh4AaABAg",
+   "video_id": "lfyNQvCDPT0",
+   "author": "@RedactHour",
+   "text": "Could you live with nails like that for even one week? \ud83d\udc85",
+   "published": "2026-12-01T03:44:00Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgyJOlqmRwKOH9gw7FV4AaABAg",
+   "video_id": "fyklEAea7ik",
+   "author": "@RedactHour",
+   "text": "Coincidence, or were the sightings connected to the bridge? What do you think? \ud83d\udc40",
+   "published": "2026-12-01T03:44:00Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugz5lW0SNwpltTt_Okx4AaABAg",
+   "video_id": "Qy_Yd8AgIHA",
+   "author": "@RedactHour",
+   "text": "The full story, with the last radio calls, is on our channel: What Really Happened to Flight 19? Do you think they should have turned west?",
+   "published": "2026-11-30T08:44:53Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgyMO5u2W_uqb8k6BLR4AaABAg",
+   "video_id": "UqKZDOkpLx0",
+   "author": "@RedactHour",
+   "text": "What do you think those two couples really saw that night? \ud83d\udc40",
+   "published": "2026-11-30T03:53:18Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgwUEKCVEmk9DlQmXkN4AaABAg",
+   "video_id": "N5Vb9zpFQZ0",
+   "author": "@vanessarichard8903",
+   "text": "First comment i liked saved and subbed",
+   "published": "2026-11-29T23:24:21Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "Ugx76iX0_VVoL-2gayN4AaABAg",
+   "video_id": "Razs_4cSFqs",
+   "author": "@RedactHour",
+   "text": "Cameras covered every exit. What do you think happened to Brian?",
+   "published": "2026-11-29T03:44:16Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgxHTM1mOvxAN7-PkXp4AaABAg",
+   "video_id": "rp5uMPV4gvI",
+   "author": "@RedactHour",
+   "text": "Who should have kept the meteorite: Ann, or the landlady who owned the house? \ud83e\udd14",
+   "published": "2026-11-29T03:44:16Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "Ugz8Ya_bIyjWfEYFNaV4AaABAg",
+   "video_id": "R-dVnvXFZhY",
+   "author": "@jebeabrigoso3669",
+   "text": "1",
+   "published": "2026-11-25T05:36:42Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgyYlV9hHEUJsQDIcZp4AaABAg",
+   "video_id": "c5kuP38fqKU",
+   "author": "@Stick-manguy123",
+   "text": "croatoan Roman letter CRO",
+   "published": "2026-11-24T01:43:15Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgxdCYKFICKDQfxhrh14AaABAg",
+   "video_id": "fYeBXgHZAxc",
+   "author": "@Thump3r118",
+   "text": "and we all know she was actually with Doctor Who those days",
+   "published": "2026-11-22T16:35:16Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "Ugy9ybySAaqqJ0JH1Ot4AaABAg",
+   "video_id": "fYeBXgHZAxc",
+   "author": "@AddisonPluto-zy8ef",
+   "text": "It\u2019s that\u2019s my real",
+   "published": "2026-11-22T15:04:38Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgynPRHnfJ4b-I7_mf94AaABAg",
+   "video_id": "aVBDJT-Bqxw",
+   "author": "@Cyberse-_-Wolf",
+   "text": "Nope!!",
+   "published": "2026-11-19T19:34:12Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgzmX2_e4iB0XZRCqwR4AaABAg",
+   "video_id": "ObUXq52xsds",
+   "author": "@Reflexo_17",
+   "text": "Yea the capten should be executet for that \ud83d\ude24",
+   "published": "2026-11-19T17:26:00Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgyKWvK1ZH8AhpYL6U94AaABAg",
+   "video_id": "lVCM2OBPApc",
+   "author": "@FloffyFalcon",
+   "text": "\u00c6",
+   "published": "2026-11-19T11:29:06Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "Ugy9kJZXoGhvkNRh7OJ4AaABAg",
+   "video_id": "SVXTnDzmIkk",
+   "author": "@jwvuw",
+   "text": "\ud83d\ude2d no I love my idol",
+   "published": "2026-11-15T17:59:11Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgzpzjkdMYadvg9kLh94AaABAg",
+   "video_id": "YUXmGQsO3ZA",
+   "author": "@SangeetaAhirwar-r1l",
+   "text": "\ud83d\ude4c\ud83d\ude4c\ud83d\ude4c\ud83d\ude4c\ud83d\ude4c",
+   "published": "2025-11-04T08:26:35Z",
+   "replies": 1
+  },
+  {
+   "thread_id": "UgzWHBgH6mxid3G-wN94AaABAg",
+   "video_id": "YUXmGQsO3ZA",
+   "author": "@RedactHour",
+   "text": "funny dance \ud83d\ude02",
+   "published": "2025-08-03T05:04:50Z",
+   "replies": 0
+  },
+  {
+   "thread_id": "UgwkLNSJTvOiwFZHw394AaABAg",
+   "video_id": "uJEekyvaf-I",
+   "author": "@RedactHour",
+   "text": "Aapke saath bhi aisa hota hai? \ud83d\ude02\ud83d\udc47",
+   "published": "2025-06-19T09:42:44Z",
+   "replies": 0
+  }
+ ]
+}

@@ -1,20 +1,38 @@
 {
- "generated_utc": "2026-12-10T16:56:53.219994Z",
+ "generated_utc": "2026-12-11T18:18:35.090085Z",
  "errors": [],
  "channel": {
-  "viewCount": "51987",
+  "viewCount": "53738",
   "subscriberCount": "64",
   "hiddenSubscriberCount": false,
-  "videoCount": "57"
+  "videoCount": "59"
  },
  "videos_public": [
+  {
+   "id": "nsewuA6BzeE",
+   "title": "Martin Family 1958: Solved After 67 Years",
+   "published": "2026-12-11T01:19:11Z",
+   "duration": "PT8M20S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "baDBRI6osvw",
+   "title": "She Was Mailed to Grandma for 53 Cents",
+   "published": "2026-12-10T23:02:57Z",
+   "duration": "PT28S",
+   "views": 901,
+   "likes": 17,
+   "comments": 0
+  },
   {
    "id": "8yGAqLYjYPI",
    "title": "What Happens If a Chicken Loses Its Head",
    "published": "2026-12-09T23:02:25Z",
    "duration": "PT27S",
-   "views": 822,
-   "likes": 5,
+   "views": 893,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -22,7 +40,7 @@
    "title": "He Won the 1904 Marathon on Rat Poison",
    "published": "2026-12-08T23:02:37Z",
    "duration": "PT26S",
-   "views": 1003,
+   "views": 1004,
    "likes": 15,
    "comments": 0
   },
@@ -31,7 +49,7 @@
    "title": "What Happens If a Rod Goes Through Your Head",
    "published": "2026-12-07T23:02:45Z",
    "duration": "PT27S",
-   "views": 982,
+   "views": 981,
    "likes": 17,
    "comments": 0
   },
@@ -40,7 +58,7 @@
    "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
    "published": "2026-12-06T23:01:58Z",
    "duration": "PT27S",
-   "views": 952,
+   "views": 956,
    "likes": 16,
    "comments": 0
   },
@@ -410,7 +428,7 @@
    "published": "2026-11-21T13:23:53Z",
    "duration": "PT1M",
    "views": 1238,
-   "likes": 29,
+   "likes": 28,
    "comments": 0
   },
   {
@@ -439,24 +457,6 @@
    "views": 103,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "ijnKYbVsMAE",
-   "title": "This Town Has Been On Fire Since 1962 \ud83d\udd25 #shorts",
-   "published": "2026-11-20T13:31:56Z",
-   "duration": "PT56S",
-   "views": 1236,
-   "likes": 22,
-   "comments": 0
-  },
-  {
-   "id": "aVBDJT-Bqxw",
-   "title": "1.5 Billion Game That Took 8 Years \ud83d\ude33",
-   "published": "2026-11-19T14:38:27Z",
-   "duration": "PT1M3S",
-   "views": 1229,
-   "likes": 34,
-   "comments": 2
   }
  ],
  "by_video_7d": {
@@ -475,119 +475,71 @@
   "rows": [
    [
     "y1G5DlpuqOw",
-    1297,
-    795,
+    1296,
+    794,
     253,
     17,
-    71.54,
+    71.56,
     1,
     11,
+    0,
+    0
+   ],
+   [
+    "2BYfnNTtXo8",
+    991,
+    534,
+    162,
+    15,
+    60.809999999999995,
+    3,
+    14,
     0,
     0
    ],
    [
     "NJcYyoaXbUI",
-    851,
-    336,
-    106,
+    954,
+    379,
+    116,
     15,
-    57.71999999999999,
+    56.00999999999999,
     0,
-    15,
+    16,
     0,
     0
    ],
    [
     "K23NTWkeYSk",
-    818,
-    347,
-    107,
-    14,
-    55.53,
+    837,
+    353,
+    109,
+    15,
+    55.75,
     0,
-    10,
+    11,
     1,
     0
    ],
    [
     "FMqw9Y-s1OI",
-    329,
-    128,
-    56,
-    18,
-    78.56,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
-    "aFieeMsqMY8",
-    32,
+    126,
+    60,
     14,
-    4,
-    16,
-    61.31999999999999,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
-    "SOdJ7OFiHo0",
-    26,
     12,
-    3,
-    17,
-    62.01,
+    53.18999999999999,
     0,
     0,
     0,
     0
    ],
    [
-    "xc2hxllvaWs",
-    11,
-    6,
-    0,
-    8,
-    29.94,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "6Ej0l0sWsx4",
-    7,
-    5,
-    1,
-    12,
-    44.74,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "GXnKlS_62-w",
-    7,
-    2,
-    0,
-    3,
-    12.04,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "j9wlLStUrkY",
-    7,
-    2,
-    0,
-    15,
-    55.1,
+    "aN0zG80NKeA",
+    9,
+    9,
+    10,
+    71,
+    13.23,
     0,
     0,
     0,
@@ -606,12 +558,48 @@
     0
    ],
    [
-    "Razs_4cSFqs",
+    "6Ej0l0sWsx4",
     4,
-    3,
+    2,
     0,
+    11,
+    40.96,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "GXnKlS_62-w",
     4,
-    18.26,
+    1,
+    0,
+    5,
+    21.05,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "ObUXq52xsds",
+    4,
+    1,
+    0,
+    26,
+    48,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "SOdJ7OFiHo0",
+    4,
+    2,
+    0,
+    11,
+    40.64,
     0,
     0,
     0,
@@ -630,48 +618,48 @@
     0
    ],
    [
-    "4nYUfSMwpm0",
+    "aFieeMsqMY8",
     3,
     1,
     0,
-    10,
-    36.83,
+    12,
+    45.87,
     0,
     0,
     0,
     0
    ],
    [
-    "aN0zG80NKeA",
+    "j9wlLStUrkY",
     3,
-    3,
+    1,
+    0,
     18,
-    372,
-    68.46,
+    65.91,
     0,
     0,
     0,
     0
    ],
    [
-    "lfyNQvCDPT0",
+    "xc2hxllvaWs",
     3,
+    3,
+    0,
+    7,
+    27.38,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Razs_4cSFqs",
     2,
+    1,
     0,
     5,
-    20.48,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "w_bAL64-n8M",
-    2,
-    1,
-    0,
-    58,
-    95.36,
+    20.38,
     0,
     0,
     0,
@@ -702,36 +690,12 @@
     0
    ],
    [
-    "Qy_Yd8AgIHA",
-    1,
-    1,
-    0,
-    1,
-    4.55,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "UqKZDOkpLx0",
     1,
     1,
     0,
     5,
     17.59,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "VRKBvkMlwn0",
-    1,
-    1,
-    0,
-    1,
-    6.3,
     0,
     0,
     0,
@@ -750,7 +714,31 @@
     0
    ],
    [
+    "fYeBXgHZAxc",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
     "lVCM2OBPApc",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "lfyNQvCDPT0",
     1,
     0,
     0,
@@ -774,14 +762,26 @@
     0
    ],
    [
-    "2oSlRLq-mcI",
+    "1kfidDVWTVw",
     0,
     0,
     0,
     0,
     0,
     0,
-    -1,
+    0,
+    0,
+    0
+   ],
+   [
+    "Qy_Yd8AgIHA",
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0
    ],
@@ -923,11 +923,11 @@
    ],
    [
     "ObUXq52xsds",
-    1336,
-    658,
-    409,
+    1340,
+    659,
+    410,
     31,
-    57.10999999999999,
+    57.10000000000001,
     3,
     21,
     0,
@@ -935,11 +935,11 @@
    ],
    [
     "y1G5DlpuqOw",
-    1297,
-    795,
+    1296,
+    794,
     253,
     17,
-    71.54,
+    71.56,
     1,
     11,
     0,
@@ -959,7 +959,7 @@
    ],
    [
     "fYeBXgHZAxc",
-    1266,
+    1267,
     666,
     465,
     38,
@@ -1139,7 +1139,7 @@
    ],
    [
     "SOdJ7OFiHo0",
-    1042,
+    1043,
     526,
     250,
     26,
@@ -1210,6 +1210,18 @@
     2
    ],
    [
+    "2BYfnNTtXo8",
+    991,
+    534,
+    162,
+    15,
+    60.809999999999995,
+    3,
+    14,
+    0,
+    0
+   ],
+   [
     "4nYUfSMwpm0",
     981,
     435,
@@ -1242,6 +1254,18 @@
     45.37,
     0,
     4,
+    0,
+    0
+   ],
+   [
+    "NJcYyoaXbUI",
+    954,
+    379,
+    116,
+    15,
+    56.00999999999999,
+    0,
+    16,
     0,
     0
    ],
@@ -1294,26 +1318,14 @@
     1
    ],
    [
-    "NJcYyoaXbUI",
-    851,
-    336,
-    106,
-    15,
-    57.71999999999999,
-    0,
-    15,
-    0,
-    0
-   ],
-   [
     "K23NTWkeYSk",
-    818,
-    347,
-    107,
-    14,
-    55.53,
+    837,
+    353,
+    109,
+    15,
+    55.75,
     0,
-    10,
+    11,
     1,
     0
    ],
@@ -1400,18 +1412,6 @@
     0,
     0,
     0
-   ],
-   [
-    "w8yOncZIrSw",
-    12,
-    4,
-    1,
-    14,
-    46.73,
-    0,
-    0,
-    0,
-    0
    ]
   ]
  },
@@ -1423,12 +1423,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-11-12",
-    0,
-    0,
-    0
-   ],
    [
     "2026-11-13",
     0,
@@ -1569,7 +1563,7 @@
    ],
    [
     "2026-12-06",
-    848,
+    837,
     0,
     0
    ],
@@ -1578,6 +1572,12 @@
     960,
     0,
     0
+   ],
+   [
+    "2026-12-08",
+    1136,
+    3,
+    3
    ]
   ]
  },
@@ -1589,35 +1589,35 @@
   "rows": [
    [
     "SHORTS",
-    3261
+    4087
    ],
    [
     "YT_SEARCH",
-    115
+    119
    ],
    [
     "YT_OTHER_PAGE",
-    17
+    25
    ],
    [
     "EXT_URL",
     7
    ],
    [
-    "SUBSCRIBER",
-    4
+    "YT_CHANNEL",
+    3
    ],
    [
-    "YT_CHANNEL",
+    "NO_LINK_OTHER",
+    2
+   ],
+   [
+    "SUBSCRIBER",
     1
    ],
    [
     "RELATED_VIDEO",
     1
-   ],
-   [
-    "NO_LINK_OTHER",
-    0
    ]
   ]
  },
@@ -1629,23 +1629,23 @@
   "rows": [
    [
     "US",
-    2262
+    3078
    ],
    [
     "PH",
-    224
+    215
+   ],
+   [
+    "IN",
+    86
    ],
    [
     "CA",
     78
    ],
    [
-    "IN",
-    61
-   ],
-   [
     "GB",
-    40
+    58
    ]
   ]
  },
@@ -1657,19 +1657,19 @@
   "rows": [
    [
     "US",
-    27083
+    27987
    ],
    [
     "IN",
-    10402
+    10427
    ],
    [
     "PH",
-    2335
+    2362
    ],
    [
     "GB",
-    1119
+    1137
    ],
    [
     "CA",
@@ -1696,6 +1696,14 @@
     280
    ]
   ]
+ },
+ "long_traffic_nsewuA6BzeE": {
+  "cols": [
+   "insightTrafficSourceType",
+   "views",
+   "estimatedMinutesWatched"
+  ],
+  "rows": []
  },
  "long_traffic_cE6IPX_fSTk": {
   "cols": [
@@ -1730,8 +1738,13 @@
   "rows": [
    [
     "YT_SEARCH",
-    3,
-    9
+    7,
+    10
+   ],
+   [
+    "NO_LINK_OTHER",
+    2,
+    0
    ],
    [
     "SUBSCRIBER",
@@ -1739,14 +1752,14 @@
     0
    ],
    [
+    "YT_OTHER_PAGE",
+    1,
+    0
+   ],
+   [
     "EXT_URL",
     1,
     9
-   ],
-   [
-    "NO_LINK_OTHER",
-    0,
-    0
    ]
   ]
  },
@@ -1900,42 +1913,42 @@
    [
     "age13-17",
     "male",
-    18.5
+    21.3
    ],
    [
     "age18-24",
     "male",
-    4.8
+    6.7
    ],
    [
     "age25-34",
     "female",
-    13.1
+    10.8
    ],
    [
     "age25-34",
     "male",
-    16.8
+    17
    ],
    [
     "age35-44",
     "female",
-    12.8
+    11.1
    ],
    [
     "age35-44",
     "male",
-    15.5
+    14.2
    ],
    [
     "age45-54",
     "female",
-    4.5
+    4.4
    ],
    [
     "age45-54",
     "male",
-    4.2
+    4.4
    ]
   ]
  },
