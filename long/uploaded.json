@@ -97,10 +97,13 @@
     "date": "2026-12-10",
     "file": "long/2026-12-10/martin-family-1958-solved.mp4",
     "title": "Martin Family 1958: Solved After 67 Years",
-    "video_id": null,
-    "url": null,
+    "video_id": "nsewuA6BzeE",
+    "url": "https://www.youtube.com/watch?v=nsewuA6BzeE",
     "privacy_intended": "public",
     "made_for_kids": false,
-    "duration_s": 499.57
+    "duration_s": 499.57,
+    "privacy": "public",
+    "via": "github-actions",
+    "uploaded_at": "2026-12-11T01:18:27Z"
   }
 ]
