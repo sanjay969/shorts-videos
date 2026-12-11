@@ -1,0 +1,63 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.07,
+ "music": "rocket",
+ "title": "What Happens If You Stop From 632 MPH",
+ "take": "The scary part was never the speed. It's the stop.",
+ "sources": [
+  "U.S. Air Force: 60 years later, earning the title 'the fastest man on earth' (af.mil)",
+  "Air Force Test Center: December 10, 1954, Dr. John Stapp (aftc.af.mil)",
+  "Smithsonian National Air and Space Museum: record-breaking rocket sled created modern safety standards",
+  "New Mexico Museum of Space History: John P. Stapp"
+ ],
+ "capStyle": {
+  "y": 1385,
+  "size": 100,
+  "hi": "#FF8A1F",
+  "anim": "pop",
+  "fill": "#FFFFFF",
+  "stroke": "#0A1F5C",
+  "x": 530
+ },
+ "lines": [
+  {
+   "text": "Stop dead from six hundred thirty-two miles an hour. This man did.",
+   "caps": "*Stop | *dead | from | *632~six | miles | an hour. | This | man *did.~man"
+  },
+  {
+   "text": "New Mexico, nineteen fifty-four. John Stapp straps to a rocket sled.",
+   "caps": "New | Mexico, | *1954.~nineteen | John | *Stapp | straps | to a | *rocket | *sled."
+  },
+  {
+   "text": "Nine rockets fire. In five seconds, he's faster than a forty-five bullet.",
+   "caps": "*9~Nine | rockets | *fire. | In *5~In | seconds, | he's | faster | than a | *.45~forty | *bullet."
+  },
+  {
+   "text": "Then water brakes stop him in under one and a half seconds.",
+   "caps": "Then | *water | *brakes | stop him | in | under | *1.5~one | seconds."
+  },
+  {
+   "text": "For a moment, his body weighs over three tons.",
+   "caps": "For a | moment, | his | body | weighs | over | *3~three | *tons."
+  },
+  {
+   "text": "He can't see. But he lives, and his sight returns.",
+   "caps": "He | *can't | *see. | But he | *lives, | and his | sight | *returns."
+  },
+  {
+   "text": "The scary part isn't the speed. It's the stop.",
+   "caps": "The | scary | part | isn't | the *speed.~the | It's | the *STOP."
+  },
+  {
+   "text": "He spent years fighting for seat belts in your car.",
+   "caps": "He | spent | *years | fighting | for | *seat | *belts | in | *your | car."
+  },
+  {
+   "text": "Subscribe for tomorrow's what-if.",
+   "caps": "*Subscribe | for | tomorrow's | *what-if."
+  }
+ ]
+}

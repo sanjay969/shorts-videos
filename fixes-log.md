@@ -79,3 +79,5 @@
 - 2026-12-09 build: Whisper model download blocked by proxy, word timings estimated within exact TTS line windows; HyperFrames/Lemo not used (lean run, kit-DOM graphics).
 
 - 2026-12-10 build: page reading blocked, so May Pierstorff details (48.5 lb, chick rate, Feb 19, mom's cousin) were not checked on a source page. Whisper model download blocked again; caption timing estimated.
+
+- 2026-12-11 build: Stapp facts checked from search listings only (no page reads in lean run); Whisper download blocked again, caption timing estimated.

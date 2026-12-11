@@ -404,6 +404,30 @@ def music_waltz():
     fade = np.ones(N); fo = int(1.0*SR); fade[-fo:] = np.linspace(1,0,fo)
     return x / (np.abs(x).max()+1e-9) * fade
 
+def music_rocket():
+    """1950s test-range surf drive: rolling floor toms, tremolo twang bass riff and a theremin lead, 150 BPM (script.json "music": "rocket")"""
+    x = np.zeros(N); beat = 60 / 150
+    def add(i, y, g):
+        k = min(len(y), N - i)
+        if k > 0 and i >= 0: x[i:i + k] += y[:k] * g
+    def tom(f):
+        tb = np.arange(int(0.22 * SR)) / SR; return np.sin(2*np.pi*(f*tb + 30*(1-np.exp(-tb*25))/25)) * np.exp(-tb*15)
+    riff = [82.4, 82.4, 98.0, 82.4, 110.0, 82.4, 123.5, 116.5]
+    for b in range(int(DUR / beat * 2) + 2):
+        at = int(b * beat / 2 * SR); tb = np.arange(int(0.19 * SR)) / SR; f = riff[b % 8] * (1.335 if (b // 16) % 4 == 2 else 1)
+        tw = (np.sin(2*np.pi*f*tb) + 0.6*np.sin(4*np.pi*f*tb) + 0.35*np.sin(6*np.pi*f*tb)) * np.exp(-tb*11) * np.minimum(1, tb/0.003) * (1 + 0.5*np.sin(2*np.pi*14*tb))
+        add(at, tw, 0.42)
+        add(at, tom(78 if b % 4 == 0 else 112), 0.55 if b % 4 == 0 else 0.22 if b % 2 else 0.34)
+    mel = [659.3, 784.0, 740.0, 587.3, 659.3, 987.8, 880.0, 784.0]
+    d = beat * 4
+    for m in range(int(DUR / d) + 1):
+        tb = np.arange(int(d * SR)) / SR; f = mel[m % 8]
+        ph = 2*np.pi*np.cumsum(f * (1 + 0.012*np.sin(2*np.pi*5.5*tb))) / SR
+        add(int(m * d * SR), np.sin(ph) * np.minimum(1, tb/0.25) * np.minimum(1, (d - tb)/0.2), 0.16)
+    x = lp(x, 4800)
+    fade = np.ones(N); fo = int(1.0*SR); fade[-fo:] = np.linspace(1, 0, fo)
+    return x / (np.abs(x).max()+1e-9) * fade
+
 # voice
 vf = P / 'data/narration.wav'
 voice = None
@@ -414,7 +438,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_waltz() if mus == 'waltz' else music_ragtime() if mus == 'ragtime' else music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_swing() if mus == 'swing' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
+    m = music_rocket() if mus == 'rocket' else music_waltz() if mus == 'waltz' else music_ragtime() if mus == 'ragtime' else music_strings() if mus == 'strings' else music_musicbox() if mus == 'musicbox' else music_bed() if mus == 'bed' else music_folk() if mus == 'folk' else music_tension() if mus == 'tension' else music_bounce() if mus == 'bounce' else music_pulse() if mus == 'pulse' else music_pluck() if mus == 'pluck' else music_swing() if mus == 'swing' else music_marimba() if mus == 'marimba' else music_brass() if mus == 'brass' else music_hum() if mus == 'hum' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     for a, b in script.get('music_mute', []):                                    # silence windows (e.g. drop out on a reveal word)

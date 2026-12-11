@@ -144,6 +144,9 @@ function drawPattern(g, L, bx, top, bot, bw) {
     spots.slice(0, n).forEach(([dx, dy, r], i) => { g.save(); g.translate(bx + dx, top + dy); g.rotate(r); const cols = ['#D8343F', '#3C6FB6', '#2E8A5A', '#E2B33C', '#8C6FC9']; g.fillStyle = '#FFFDF4'; g.strokeStyle = INK; g.lineWidth = 3;
       g.beginPath(); g.rect(-22, -27, 44, 54); g.fill(); g.stroke(); g.fillStyle = cols[i % 5]; g.fillRect(-15, -20, 30, 32); g.fillStyle = '#FFFDF4'; g.font = '900 13px Inter'; g.textAlign = 'center'; g.fillText(i % 2 ? '5¢' : '2¢', 0, 22);
       g.beginPath(); g.arc(0, -6, 8, 0, 7); g.fill(); g.restore(); });
+  } else if (L.pattern === 'harness') {
+    g.strokeStyle = L.patCol || '#2A2E36'; g.lineWidth = 24; g.beginPath(); g.moveTo(bx - 52, top - 6); g.lineTo(bx + 6, bot - 70); g.moveTo(bx + 52, top - 6); g.lineTo(bx - 6, bot - 70); g.moveTo(bx - 120, bot - 62); g.lineTo(bx + 120, bot - 62); g.stroke();
+    g.fillStyle = '#C9CED8'; g.fillRect(bx - 22, bot - 82, 44, 40);
   } else if (L.pattern === 'apron') {
     g.fillStyle = L.patCol || '#F4EFE4'; g.beginPath(); g.roundRect(bx - 70, top + 90, 140, bot - top, 18); g.fill();
     g.strokeStyle = shadeOf(L.patCol || '#F4EFE4', 0.8); g.lineWidth = 4; g.beginPath(); g.roundRect(bx - 40, top + 190, 80, 60, 8); g.stroke();

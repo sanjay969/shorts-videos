@@ -1,0 +1,60 @@
+[
+ {
+  "file": "1-stapp-632-to-zero.mp4",
+  "cover": "1-stapp-632-to-zero.cover.jpg",
+  "slot": "series",
+  "title": "What Happens If You Stop From 632 MPH",
+  "cover_text": "632 TO ZERO",
+  "hook": "Stop dead from 632 miles an hour. This man did.",
+  "description": "December 1954, New Mexico: Air Force doctor John Stapp rode a rocket sled to 632 mph and stopped in 1.4 seconds, to learn what a human body can survive. He lived to be 89. #whatif #science #americanhistory #truestory #shorts",
+  "tags": [
+   "john stapp",
+   "rocket sled",
+   "g force",
+   "what happens if",
+   "seat belt history",
+   "air force history"
+  ],
+  "take": "The scary part isn't the speed. It's the stop.",
+  "source_tag": "Source: U.S. Air Force",
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic cover title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 1.0,
+    "type": "speedometer counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.8,
+    "type": "New Mexico pin-drop + date",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 13.0,
+    "type": "1.4 s stop countdown",
+    "engine": "kit-dom"
+   }
+  ],
+  "variety": {
+   "hook_type": "imperative command (stop dead from 632 mph)",
+   "structure": "command, speedometer, the man, map/date, launch, bullet race, water brakes, 1.4 s countdown, g-force + truck, blindness then recovery, speed-vs-stop take, seat belts, sign-off, loop",
+   "opening_shot": "rocket sled with nine red rockets firing, wide-eyed rider in leather helmet, big 632 TO ZERO",
+   "palette": "white sand + cobalt blue + safety orange",
+   "set": "New Mexico desert rocket track with water trough, white dunes",
+   "music": "new 'rocket' bed: rolling toms, tremolo bass riff, theremin, 150 BPM",
+   "captions": "white Inter Black, orange keyword, navy stroke, y 1385, pop",
+   "transitions": "hard cuts between 3D and cobalt/orange cards, smear on launch, white flash, zoom-blur on loop",
+   "length_s": 27.87,
+   "cover_layout": "bottom-half two-line 632 / TO ZERO under a rider on a sled, no circle",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-11",
+   "file": "1-stapp-632-to-zero.mp4",
+   "title": "What Happens If You Stop From 632 MPH"
+  },
+  "self_review": "Script checked once; 1 QA sheet pass + spot frames (fixed cover text overlap, cut-off figures, bullet and car framing). motion_check clean, -13.7 LUFS, 27.9 s. Caption timing estimated (Whisper download blocked). Facts checked against search-result listings (af.mil, aftc.af.mil, Smithsonian) only; pages not opened (no subagents), figures rest on background knowledge of the Air Force account."
+ }
+]
