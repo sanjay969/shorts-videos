@@ -7,6 +7,15 @@
 - Short descriptions: no posting-time line, no "Full-length mystery" link.
 - Goal to check around 26 Dec: "stayed to watch" above 60% (was 52.4% on 13 Nov - 10 Dec).
 
+### FIRST 3 SECONDS (12 Dec 2026, from Studio "stayed to watch", 13 Nov - 10 Dec)
+Best: Freeze 6 hours 65%, stairs to nowhere 64%, never cut nails 63%, 115 colonists 62%. Worst: headless chicken 38%, turkey pardon 40%, rod through head 40%, Brian Shaffer 42%. About 1,000 views each, so treat these as working rules to test, not proof.
+1. First sentence: max 10 words, one physical thing the viewer can picture ("Her skin was so hard, the needle wouldn't go in."). No name, year, place or vague "Would you..." question.
+2. Frame 1: the strange thing itself, large (at least half the frame height), readable with sound off. No small or standing-still character, no crowd.
+3. The picture changes clearly by 0.7 s (the thing happens or a close-up) and again by 1.5 s. A slow zoom on the same pose does not count.
+4. No near-empty card (a date or calendar on a plain background) in the first 3 s.
+5. Cover text: max 3 words, and it says what happened, not "STILL ALIVE?".
+6. Gate before final render: put frames at 0.0, 0.7, 1.5 and 3.0 s side by side. If two neighbours look alike or the story is unclear with no sound, redo the opening.
+
 
 Target audience: **United States** (owner's decision, 22 Nov 2026).
 
