@@ -171,6 +171,22 @@
    "cover_layout": "two centred words PLANE FLIPPED on top, tumbling plane below",
    "delivery": "af_heart x1.1",
    "set": "Outer Banks dunes, 1903 Flyer"
+  },
+  {
+   "date": "2026-12-12",
+   "file": "1-lose-40-percent-blood.mp4",
+   "title": "What Happens If You Lose 40% of Your Blood",
+   "hook_type": "shock fact about an unnamed man's body",
+   "structure": "result first, pint-by-pint ladder, identity reveal, date, verdict, sign-off, loop",
+   "opening_shot": "x-ray body filled with red blood draining down",
+   "palette": "deep navy x-ray cyan + blood red + warm candle bedroom",
+   "music": "tension",
+   "captions": "white sentence case, yellow keyword, y 1390, pop",
+   "transitions": "hard cuts between x-ray, vessel macro, kitchen and 1799 bedroom",
+   "length_s": 25.6,
+   "cover_layout": "two centred lines 40% / GONE on top, x-ray figure below",
+   "delivery": "af_heart x1.08",
+   "set": "x-ray stage, blood vessel, kitchen, 1799 bedroom"
   }
  ],
  "long": [

@@ -81,3 +81,5 @@
 - 2026-12-10 build: page reading blocked, so May Pierstorff details (48.5 lb, chick rate, Feb 19, mom's cousin) were not checked on a source page. Whisper model download blocked again; caption timing estimated.
 
 - 2026-12-11 build: Stapp facts checked from search listings only (no page reads in lean run); Whisper download blocked again, caption timing estimated.
+
+- 2026-12-12 build: page reading unavailable (no subagents), facts checked from search listings only; Whisper model download blocked, caption timing estimated. Deep Dive 3D worked (render ~20 min on 2 cores); its stock mix.py lacks ding, so use kit/tall-tale/tools/mix.py.

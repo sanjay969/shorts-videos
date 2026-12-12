@@ -1,0 +1,53 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.08,
+ "music": "tension",
+ "title": "What Happens If You Lose 40% of Your Blood",
+ "take": "The cure was doing part of the damage.",
+ "sources": [
+  "George Washington's Mount Vernon: The Death of George Washington",
+  "PBS NewsHour: Dec. 14, 1799 (about 80 ounces, 40 percent)",
+  "American College of Surgeons ATLS hemorrhage classes (via PMC)"
+ ],
+ "lines": [
+  {
+   "text": "Doctors drained almost half of this man's blood.",
+   "caps": "Doctors | *drained | almost | *half | of this | man's | *blood."
+  },
+  {
+   "text": "Lose one pint, like a donation, and you barely notice.",
+   "caps": "Lose | one | *pint, | like a | *donation, | and you | barely | notice."
+  },
+  {
+   "text": "Lose two, and your heart starts racing.",
+   "caps": "Lose | *two, | and your | *heart | starts | *racing."
+  },
+  {
+   "text": "At three, your blood pressure drops and you get confused.",
+   "caps": "At | *three, | your blood | *pressure | drops | and you | get | *confused."
+  },
+  {
+   "text": "At four, your organs starve, and you can pass out.",
+   "caps": "At | *four, | your | organs | *starve, | and you | can | pass | *out."
+  },
+  {
+   "text": "His doctors took about five, to treat a sore throat.",
+   "caps": "His | doctors | took | about | *five, | to treat | a *sore | throat."
+  },
+  {
+   "text": "He was George Washington, and he died that night.",
+   "caps": "He was | George | *Washington, | and he | *died | that night."
+  },
+  {
+   "text": "December fourteenth, seventeen ninety-nine. That cure likely made it worse.",
+   "caps": "Dec. 14, | 1799. | That | *cure | likely | made it | *worse."
+  },
+  {
+   "text": "Subscribe for tomorrow's what-if.",
+   "caps": "*Subscribe | for | tomorrow's | *what-if."
+  }
+ ]
+}

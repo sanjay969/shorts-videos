@@ -1,5 +1,45 @@
 [
  {
+  "file": "1-lose-40-percent-blood.mp4",
+  "cover": "1-lose-40-percent-blood.jpg",
+  "slot": "series",
+  "style": "deep-dive",
+  "title": "What Happens If You Lose 40% of Your Blood",
+  "cover_text": "40% GONE",
+  "hook": "Doctors drained almost half of this man's blood.",
+  "description": "A blood donation is about one pint. On Dec. 14, 1799, George Washington's doctors took around five, and he died that night.\n#whatif #humanbody #georgewashington #history #shorts",
+  "tags": [
+   "what if",
+   "blood loss",
+   "human body",
+   "george washington",
+   "bloodletting",
+   "science",
+   "medical history"
+  ],
+  "variety": {
+   "hook_type": "shock fact about an unnamed man's body",
+   "structure": "result first, pint-by-pint ladder, identity reveal, date, verdict, sign-off, loop",
+   "opening_shot": "x-ray body filled with red blood draining down",
+   "palette": "deep navy x-ray cyan + blood red + warm candle bedroom",
+   "music": "tension",
+   "captions": "white sentence case, yellow keyword, y 1390, pop",
+   "transitions": "hard cuts between x-ray, vessel macro, kitchen and 1799 bedroom",
+   "length_s": 25.6,
+   "cover_layout": "two centred lines 40% / GONE on top, x-ray figure below",
+   "delivery": "af_heart x1.08",
+   "set": "x-ray stage, blood vessel, kitchen, 1799 bedroom"
+  },
+  "source_tag": "Source: Mount Vernon / PBS",
+  "sources": [
+   "https://www.mountvernon.org/digital-encyclopedia/article/the-death-of-george-washington",
+   "https://www.pbs.org/newshour/health/dec-14-1799-excruciating-final-hours-president-george-washington",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1065003/table/T1"
+  ],
+  "opening_check": "PASS 94.0% / 94.0%",
+  "self_review": "Draft + final QA sheets checked; no dead stretches; -14.1 LUFS. No gore. Sources confirmed by search listing only (pages not opened); symptom ladder is for an average adult."
+ },
+ {
   "file": "2-wright-flyer-flip.mp4",
   "cover": "2-wright-flyer-flip.jpg",
   "slot": "true story",
