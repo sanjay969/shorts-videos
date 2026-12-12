@@ -155,6 +155,22 @@
    "date": "2026-12-11",
    "file": "1-stapp-632-to-zero.mp4",
    "title": "What Happens If You Stop From 632 MPH"
+  },
+  {
+   "date": "2026-12-12",
+   "file": "2-wright-flyer-flip.mp4",
+   "title": "The First Airplane Flipped With a Man Inside",
+   "hook_type": "physical event fact (first airplane flipped with a man inside)",
+   "structure": "flip first, date/map, photo, gust, grab, carried off, outcome, irony take, sign-off, loop",
+   "opening_shot": "biplane rolling over with a shocked man caught between the wings, sand flying",
+   "palette": "beach sand gold + clear sky blue + muslin cream + navy cards",
+   "music": "bounce",
+   "captions": "white Inter Black, yellow keyword, y 1390, pop",
+   "transitions": "hard cuts, smear on flip, photo slap-down, zoom-blur on loop",
+   "length_s": 23.9,
+   "cover_layout": "two centred words PLANE FLIPPED on top, tumbling plane below",
+   "delivery": "af_heart x1.1",
+   "set": "Outer Banks dunes, 1903 Flyer"
   }
  ],
  "long": [

@@ -1,0 +1,18 @@
+{
+ "voice": "af_heart", "speed": 1.1, "lead": 0.05, "outro": 0.6, "gap": 0.06, "music": "bounce",
+ "title": "The First Airplane Flipped With Him Inside",
+ "take": "One man caught history. Then it caught him.",
+ "sources": ["National Park Service: 1903, The First Flight (nps.gov/wrbr)", "Wikipedia: John T. Daniels"],
+ "capStyle": {"y": 1390, "size": 90, "hi": "#FFD43B", "anim": "pop", "fill": "#FFFFFF", "stroke": "#0B1024", "x": 530},
+ "lines": [
+  {"text": "The first airplane flipped over with a man inside.", "caps": "The | *first | *airplane | *flipped | over | with a | *man | *inside."},
+  {"text": "Kitty Hawk, December seventeenth, nineteen oh three.", "caps": "*Kitty | *Hawk, | December | *17th~seventeenth, | *1903~nineteen"},
+  {"text": "John Daniels had just snapped the famous first flight photo.", "caps": "John | *Daniels | had just | *snapped | the | famous | first | flight | *photo."},
+  {"text": "After flight four, a gust grabbed the parked plane.", "caps": "After | flight | *four, | a | *gust | *grabbed | the | parked | *plane."},
+  {"text": "Daniels grabbed a post to hold it down.", "caps": "Daniels | grabbed | a *post | to | *hold | it | down."},
+  {"text": "Instead, it carried him off, rolling across the sand.", "caps": "*Instead, | it | *carried | him | off, | *rolling | across | the | *sand."},
+  {"text": "He crawled out bruised. The plane never flew again.", "caps": "He | crawled | out | *bruised. | The | plane | *never | flew | *again."},
+  {"text": "So the man who caught history got caught by it.", "caps": "So the | man who | *caught | *history | got | *caught | by it."},
+  {"text": "Subscribe for one strange true story every night.", "caps": "*Subscribe | for one | strange | true | story | every | night."}
+ ]
+}
