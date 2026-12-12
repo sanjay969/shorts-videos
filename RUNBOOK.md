@@ -7,6 +7,12 @@
 - Short descriptions: no posting-time line, no "Full-length mystery" link.
 - Goal to check around 26 Dec: "stayed to watch" above 60% (was 52.4% on 13 Nov - 10 Dec).
 
+### 7-DAY STYLE TEST (owner, 12 Dec 2026; builds of 12-18 Dec US dates)
+- Slot 1 (what-if): faceless-shorts **Deep Dive 3D** (`deep-dive`), 22-30 s, 30 fps, voice af_heart. Slot 2: Tall Tale 3D as before. meta.json entry carries "style": "deep-dive" or "tall-tale".
+- Opening gate: `python3 kit/opening_check.py <final.mp4>` must print PASS for every Short before it is pushed. Do not edit the script or lower its minimum.
+- Where a verified one exists, pick a topic tied to a US date or event within the next 7 days.
+- Review about 20 Dec: compare stayed-to-watch and views of the two styles.
+
 ### FIRST 3 SECONDS (12 Dec 2026, from Studio "stayed to watch", 13 Nov - 10 Dec)
 Best: Freeze 6 hours 65%, stairs to nowhere 64%, never cut nails 63%, 115 colonists 62%. Worst: headless chicken 38%, turkey pardon 40%, rod through head 40%, Brian Shaffer 42%. About 1,000 views each, so treat these as working rules to test, not proof.
 1. First sentence: max 10 words, one physical thing the viewer can picture ("Her skin was so hard, the needle wouldn't go in."). No name, year, place or vague "Would you..." question.
