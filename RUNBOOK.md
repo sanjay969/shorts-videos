@@ -1,5 +1,13 @@
 # Daily Shorts Automation (channel: surya)
 
+## CURRENT PLAN (owner, 12 Dec 2026) - overrides anything older below
+- 2 Shorts per day, 6:00 PM and 7:30 PM ET. No trailer Shorts. Long videos are paused.
+- Slot 1 is always a "What Happens If You..." Short. Slot 2 alternates: what-if one day, strange true US story the next.
+- First 2 s: movement plus the most shocking visual and result. Date and place come after.
+- Short descriptions: no posting-time line, no "Full-length mystery" link.
+- Goal to check around 26 Dec: "stayed to watch" above 60% (was 52.4% on 13 Nov - 10 Dec).
+
+
 Target audience: **United States** (owner's decision, 22 Nov 2026).
 
 **MAIN GOAL (owner, 23 Nov 2026): win the US audience.** Every choice must serve American viewers:

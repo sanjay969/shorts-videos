@@ -7,7 +7,7 @@ Shorts: one Short per slot, never more than the slots already passed today.
   Records each upload in queue/<date>/uploaded.json.
 Before uploading, the channel's public RSS feed is checked: anything already on the channel with the same
 title (e.g. uploaded by hand) is recorded as done and skipped, so nothing is uploaded twice.
-Each Short's description gets a link to the newest long video (Shorts -> long-form funnel).
+Short descriptions get no long-video link or posting-time line (owner, 12 Dec 2026).
 Long videos: any entry in long/uploaded.json with "video_id": null and a local file gets uploaded
 (one per run, only after 20:15 ET), then the entry is filled in.
 
@@ -143,11 +143,6 @@ def pending(day):
     return [(day, m) for m in sorted(meta, key=lambda m: m['file']) if m['file'] not in have and os.path.exists(os.path.join(qd, m['file']))]
 
 
-def latest_long_url():
-    arr = [e for e in load(os.path.join(ROOT, 'long', 'uploaded.json'), []) if e.get('url')]
-    return arr[-1]['url'] if arr else None
-
-
 def part1_url(title):
     """'X (Part 2)' -> URL of the already-uploaded 'X (Part 1)' from any queue/*/uploaded.json, else None."""
     import glob
@@ -164,9 +159,6 @@ def short_description(m):
     p1 = part1_url(m.get('title'))                 # 3 Dec 2026: Part 2 links its Part 1 at upload (was a manual edit every day)
     if p1 and p1 not in d: d = f'▶ Part 1: {p1}\n\n' + d
     if '#shorts' not in d.lower(): d += ' #shorts'
-    # A trailer / topic Short links to ITS own long (meta "long_video_id"), else to the newest long.
-    lu = f"https://www.youtube.com/watch?v={m['long_video_id']}" if m.get('long_video_id') else latest_long_url()
-    if lu: d += f'\n\n🎬 Full-length mystery: {lu}\n🔔 New true stories every day at 6, 7:30 & 9 PM ET.'
     return d
 
 
