@@ -1,32 +1,35 @@
 {
- "written_ist": "2026-12-09 09:15",
- "for_et_date": "2026-12-09",
- "note": "for_et_date = ET date of the next build/upload (run happened 10:39 PM ET on 8 Dec; 8 Dec Short already live).",
+ "written_ist": "2026-12-13 09:15",
+ "for_et_date": "2026-12-13",
+ "note": "Run happened 10:40 PM ET on 12 Dec (both 12 Dec Shorts already live), so for_et_date = ET date of the next build.",
  "shorts": [
   {
    "file_slot": 1,
    "slot": "series",
-   "topic": "Mike the Headless Chicken, Fruita, Colorado: farmer Lloyd Olsen, September 1945; the bird lived about 18 months because most of the brain stem was left, and was fed and watered with a dropper; died 1947; the town still holds a festival. Verify with Guinness World Records, Britannica, miketheheadlesschicken.org. No blood, no beheading shown: cut away before the axe.",
-   "title": "What Happens If a Chicken Loses Its Head",
-   "hook": "Would your dinner get up and walk around? One did, for eighteen months.",
-   "cover_text": "STILL ALIVE?",
-   "variety_hint": "Hook = viewer question. Cover = split or side layout: cartoon chicken on the right with a '?' bubble where the head would be, text stacked left; no gore. Look = 1940s barnyard green + barn red (not ochre, navy or ice blue). Music = banjo/bluegrass bed. Structure = question, farm night, the morning surprise, why (brain stem diagram), road show, verdict. Source tag: Guinness World Records.",
-   "why": "Series slot after a true story; living-creature what-if with a clear science answer. Freeze (1,295, 72%) beat the injury story rod (826)."
+   "topic": "Moon dust in your body: Apollo 17, last moonwalks Dec 1972 (the third one was 13 Dec, US time). Astronaut Harrison Schmitt reported 'lunar hay fever' (stuffed, swollen nose) after dust came into the lander. Why: tiny sharp glassy grains that no wind or water has rounded; lab work shows lunar dust simulant can damage lung and brain cells (simulant, not real dust: say so). Verify with NASA / NPR 2007 'NASA's big chore: dusting on the moon' / Stony Brook news.",
+   "title": "What Happens If You Breathe Moon Dust",
+   "hook": "Moon dust made this astronaut's nose swell up.",
+   "cover_text": "ALLERGIC TO MOON",
+   "variety_hint": "Deep Dive 3D. Frame 1 = giant cutaway nose with grey dust rushing in; 0.7 s nose swells shut; 1.5 s macro of jagged grains. Palette = moon grey + black + one orange accent (not navy/red like the blood one). Structure = result first, zoom into the grain, lungs, what NASA does now. No real-person likeness.",
+   "why": "Body what-if tied to the 54th anniversary of the last moonwalk this week."
+  },
+  {
+   "file_slot": 2,
+   "slot": "true story",
+   "topic": "New Madrid earthquakes: sequence began 16 Dec 1811; the Mississippi flowing backward happened in the 7 Feb 1812 shock (do NOT say it happened on 16 Dec). Also Reelfoot Lake formed. Verify with USGS 'Summary of 1811-1812 New Madrid Earthquakes Sequence', history.com 7 Feb entry. Skip the church-bells-in-Boston myth unless verified.",
+   "title": "The Day the Mississippi Ran Backward",
+   "hook": "The biggest river in America ran backward.",
+   "cover_text": "RIVER RAN BACKWARD",
+   "variety_hint": "Tall Tale 3D. Frame 1 = river wall surging the wrong way with a flatboat spinning on it, large; 0.7 s boat lifts; 1.5 s ground splits. Palette = muddy brown + storm green + cream (not beach gold). Cover = stacked left, boat right.",
+   "why": "Physical, picturable US true story; 215th anniversary of the first quake is 16 Dec."
   }
  ],
- "long": {
-  "topic": "Martin family, Portland, Oregon: parents and three daughters drove out for Christmas greenery on 7 Dec 1958 and vanished; two girls were found in 1959; the car was located in the Columbia River and remains were identified by DNA in 2026. Verify who exactly was identified and what remains unproven about the cause (nbcnews.com, kcra.com, katu.com, Wikipedia). Handle children's deaths gently.",
-  "search_phrase": "martin family 1958",
-  "title": "The Christmas Tree Trip That Took 67 Years to Solve",
-  "variety_hint": "Differ from USS Arizona: cold open on a sonar blip, structure = backwards from the recovery to 1958; green river + Christmas red; new music (not solemn strings); thumbnail = car shape underwater, text on one side.",
-  "why": "Answer-shaped, recently resolved, December timing. Open-ended mystery longs sit at 3-13 views."
- },
  "fix_rules": [
-  "One Short per day, no trailer Shorts (overrides older 3-per-day lines). Do not skip a day: 3-4 Dec without uploads fell to 285 and 133 views.",
-  "Write queue/<ET date>/meta.json before or with the MP4s; without it nothing uploads.",
-  "22-27 s, hard cap 28; complete last line; sign-off 'Subscribe for one strange true story every night' (series: 'Subscribe for tomorrow's what-if').",
-  "Cover max 3 words with a clear living character mid-situation; split or side layout this time; no object-only cover.",
-  "First 2 s: movement plus the impossible fact; date and place after.",
-  "Rotate hook type, palette, music, cover layout, delivery pace; append variety-log.json; keep take line and source tag."
+  "2 Shorts per day, slot 1 what-if in Deep Dive 3D (style deep-dive), slot 2 Tall Tale 3D (style tall-tale); long videos paused.",
+  "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
+  "Frame 1 = the strange thing, large; clear change by 0.7 s and 1.5 s; opening_check must PASS.",
+  "Cover max 3 words saying what happened.",
+  "22-27 s, hard cap 28; complete last line; source tag and one take line; series sign-off 'Subscribe for tomorrow's what-if', true story 'Subscribe for one strange true story every night'.",
+  "Write meta.json with 'style' before or with the MP4s; without it nothing uploads."
  ]
 }

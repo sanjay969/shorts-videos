@@ -83,3 +83,6 @@
 - 2026-12-11 build: Stapp facts checked from search listings only (no page reads in lean run); Whisper download blocked again, caption timing estimated.
 
 - 2026-12-12 build: page reading unavailable (no subagents), facts checked from search listings only; Whisper model download blocked, caption timing estimated. Deep Dive 3D worked (render ~20 min on 2 cores); its stock mix.py lacks ding, so use kit/tall-tale/tools/mix.py.
+
+- 2026-12-13 am | Scan since 9 Dec: all upload/stats/edit runs success; 12 Dec both Shorts uploaded in slot; opening_check re-run on both = PASS; no missing build | actions runs, uploaded.json | nothing failed | worked
+- 2026-12-13 am | Martin long shows 0 views after 2 days; stats had no privacy/status fields | scripts/yt_stats.py now records privacy, upload_status, reject_reason | result: public + processed, so no block seen by API; just no traffic | worked
