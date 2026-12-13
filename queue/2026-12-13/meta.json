@@ -1,0 +1,42 @@
+[
+ {
+  "file": "2-christmas-tree-fire.mp4",
+  "cover": "2-christmas-tree-fire.jpg",
+  "slot": "series",
+  "style": "tall-tale",
+  "title": "What Happens If Your Christmas Tree Catches Fire",
+  "cover_text": "ROOM ON FIRE",
+  "hook": "This dry tree can fill a room with fire.",
+  "description": "A dry tree can turn a living room into a fireball in under a minute. Water is the cheap fix: check the stand every day, and keep heaters 3 feet away.\n#whatif #christmas #firesafety #science #shorts",
+  "tags": [
+   "what if",
+   "christmas tree fire",
+   "fire safety",
+   "holiday safety",
+   "christmas",
+   "science",
+   "flashover"
+  ],
+  "variety": {
+   "hook_type": "physical object threat (this dry tree can fill a room with fire)",
+   "structure": "ignition first, smoke, one-minute clock, why (needles + resin), watered-tree comparison, two fixes, take, sign-off, loop",
+   "opening_shot": "full decorated dry tree with one small flame, bursting into flames at 0.55 s",
+   "palette": "holiday red wall + olive/green tree + flame orange, teal room for the watered tree",
+   "set": "3D living room with sofa, presents, power strip",
+   "music": "tension",
+   "captions": "white Inter Black, yellow keyword, y 1390, pop",
+   "transitions": "hard cuts, ignition flash, navy macro cards, zoom-blur on loop",
+   "length_s": 23.1,
+   "cover_layout": "two centred lines ROOM / ON FIRE on top, burning tree below",
+   "delivery": "af_heart x1.1"
+  },
+  "source_tag": "Source: NIST fire tests \u00b7 NFPA",
+  "sources": [
+   "https://www.nist.gov/news-events/news/2010/12/fiery-video-shows-moisture-main-ingredient-safe-christmas-tree",
+   "https://www.nist.gov/fire/holiday-fire-safety",
+   "https://www.fireengineering.com/fire-safety/nist-why-you-should-water-your-christmas-tree/"
+  ],
+  "opening_check": "PASS 84.4% / 69.3%",
+  "self_review": "Draft QA sheets + final 1 fps sheet checked; motion_check no dead stretches; -14.9 LUFS. Sources confirmed by search listing only (page reading was blocked). Caption word timing estimated (Whisper download blocked)."
+ }
+]

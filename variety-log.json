@@ -187,6 +187,22 @@
    "cover_layout": "two centred lines 40% / GONE on top, x-ray figure below",
    "delivery": "af_heart x1.08",
    "set": "x-ray stage, blood vessel, kitchen, 1799 bedroom"
+  },
+  {
+   "date": "2026-12-13",
+   "file": "2-christmas-tree-fire.mp4",
+   "title": "What Happens If Your Christmas Tree Catches Fire",
+   "hook_type": "physical object threat (this dry tree can fill a room with fire)",
+   "structure": "ignition first, smoke, one-minute clock, why (needles + resin), watered-tree comparison, two fixes, take, sign-off, loop",
+   "opening_shot": "full decorated dry tree with one small flame, bursting into flames at 0.55 s",
+   "palette": "holiday red wall + olive/green tree + flame orange, teal room for the watered tree",
+   "set": "3D living room with sofa, presents, power strip",
+   "music": "tension",
+   "captions": "white Inter Black, yellow keyword, y 1390, pop",
+   "transitions": "hard cuts, ignition flash, navy macro cards, zoom-blur on loop",
+   "length_s": 23.1,
+   "cover_layout": "two centred lines ROOM / ON FIRE on top, burning tree below",
+   "delivery": "af_heart x1.1"
   }
  ],
  "long": [
