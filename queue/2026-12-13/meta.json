@@ -1,5 +1,45 @@
 [
  {
+  "file": "1-moon-dust.mp4",
+  "cover": "1-moon-dust.jpg",
+  "slot": "series",
+  "style": "deep-dive",
+  "title": "What Happens If You Breathe Moon Dust",
+  "cover_text": "MOON CLOGGED NOSE",
+  "hook": "Moon dust made this astronaut's nose swell up.",
+  "description": "Apollo 17, December 1972: astronaut Harrison Schmitt called his reaction lunar hay fever. Moon dust has no wind or water to round it off. Would you still sign up for a Moon base?\n#whatif #moon #space #humanbody #shorts",
+  "tags": [
+   "what if",
+   "moon dust",
+   "apollo 17",
+   "harrison schmitt",
+   "lunar hay fever",
+   "space",
+   "human body"
+  ],
+  "variety": {
+   "hook_type": "body close-up fact (an astronaut's nose swelled up)",
+   "structure": "result first, sneezing in the lander, Earth vs Moon grains, lungs, lab simulant test, name and date, longer stays, take, sign-off, loop",
+   "opening_shot": "giant x-ray head in profile with grey dust streaming into the nose",
+   "palette": "moon grey + black + x-ray cyan + one orange accent",
+   "set": "x-ray head, grain macro, lander cabin, moon surface, lab dish",
+   "music": "hum",
+   "captions": "white Inter Black, yellow keyword, y 1400, pop",
+   "transitions": "hard cuts between x-ray, macro, lander and moon, flash on swell",
+   "length_s": 27.8,
+   "cover_layout": "left-aligned stack MOON / CLOGGED / NOSE bottom-left, x-ray profile right",
+   "delivery": "af_heart x1.12"
+  },
+  "source_tag": "Source: ESA · Space.com",
+  "sources": [
+   "https://esa.int/Science_Exploration/Human_and_Robotic_Exploration/The_toxic_side_of_the_Moon",
+   "https://www.universetoday.com/articles/the-smell-of-moondust",
+   "https://www.space.com/40618-moon-dust-bad-lungs-brain.html"
+  ],
+  "opening_check": "PASS 52.4% / 57.6%",
+  "self_review": "Draft QA sheets + final 1 fps sheet checked; motion_check no dead stretches; -14.0 LUFS (music swapped to 'hum' after render, video stream unchanged). No gore, generic astronaut (no likeness). Sources confirmed by search listing only (page reading was blocked). Lab test line says simulant, not real dust. Caption word timing estimated."
+ },
+ {
   "file": "2-christmas-tree-fire.mp4",
   "cover": "2-christmas-tree-fire.jpg",
   "slot": "series",
@@ -27,10 +67,10 @@
    "captions": "white Inter Black, yellow keyword, y 1390, pop",
    "transitions": "hard cuts, ignition flash, navy macro cards, zoom-blur on loop",
    "length_s": 23.1,
-   "cover_layout": "two centred lines ROOM / ON FIRE on top, burning tree below",
+   "cover_layout": "two centred lines ROOM / ON FIRE in the bottom third over the burning tree",
    "delivery": "af_heart x1.1"
   },
-  "source_tag": "Source: NIST fire tests \u00b7 NFPA",
+  "source_tag": "Source: NIST fire tests · NFPA",
   "sources": [
    "https://www.nist.gov/news-events/news/2010/12/fiery-video-shows-moisture-main-ingredient-safe-christmas-tree",
    "https://www.nist.gov/fire/holiday-fire-safety",

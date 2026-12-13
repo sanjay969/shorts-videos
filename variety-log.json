@@ -201,8 +201,24 @@
    "captions": "white Inter Black, yellow keyword, y 1390, pop",
    "transitions": "hard cuts, ignition flash, navy macro cards, zoom-blur on loop",
    "length_s": 23.1,
-   "cover_layout": "two centred lines ROOM / ON FIRE on top, burning tree below",
+   "cover_layout": "two centred lines ROOM / ON FIRE in the bottom third over the burning tree",
    "delivery": "af_heart x1.1"
+  },
+  {
+   "date": "2026-12-13",
+   "file": "1-moon-dust.mp4",
+   "title": "What Happens If You Breathe Moon Dust",
+   "hook_type": "body close-up fact (an astronaut's nose swelled up)",
+   "structure": "result first, sneezing in the lander, Earth vs Moon grains, lungs, lab simulant test, name and date, longer stays, take, sign-off, loop",
+   "opening_shot": "giant x-ray head in profile with grey dust streaming into the nose",
+   "palette": "moon grey + black + x-ray cyan + one orange accent",
+   "set": "x-ray head, grain macro, lander cabin, moon surface, lab dish",
+   "music": "hum",
+   "captions": "white Inter Black, yellow keyword, y 1400, pop",
+   "transitions": "hard cuts between x-ray, macro, lander and moon, flash on swell",
+   "length_s": 27.8,
+   "cover_layout": "left-aligned stack MOON / CLOGGED / NOSE bottom-left, x-ray profile right",
+   "delivery": "af_heart x1.12"
   }
  ],
  "long": [

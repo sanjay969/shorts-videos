@@ -86,3 +86,5 @@
 
 - 2026-12-13 am | Scan since 9 Dec: all upload/stats/edit runs success; 12 Dec both Shorts uploaded in slot; opening_check re-run on both = PASS; no missing build | actions runs, uploaded.json | nothing failed | worked
 - 2026-12-13 am | Martin long shows 0 views after 2 days; stats had no privacy/status fields | scripts/yt_stats.py now records privacy, upload_status, reject_reason | result: public + processed, so no block seen by API; just no traffic | worked
+
+- 2026-12-13 build: page reading blocked by auto mode, facts (moon dust, Christmas tree fire) checked from search listings only; Whisper download blocked, caption timing estimated. plan/next-build.json asked for a true story in slot 2, but CURRENT PLAN alternation (12 Dec slot 2 was a true story) gives what-if, so New Madrid is left for 14 Dec. kit/opening_check.py needs system python3 (cv2), not the faceless venv. Deep Dive example main.js fades frame 0 to black: set fade = 1 in each new project.
