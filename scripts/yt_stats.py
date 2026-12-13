@@ -16,8 +16,8 @@ out['channel'] = ch['statistics']
 up = ch['contentDetails']['relatedPlaylists']['uploads']
 ids = [i['contentDetails']['videoId'] for i in yt.playlistItems().list(playlistId=up, part='contentDetails', maxResults=50).execute()['items']]
 vids = []
-for v in yt.videos().list(id=','.join(ids), part='snippet,statistics,contentDetails').execute()['items']:
-    s = v['statistics']; vids.append({'id': v['id'], 'title': v['snippet']['title'], 'published': v['snippet']['publishedAt'], 'duration': v['contentDetails']['duration'], 'views': int(s.get('viewCount', 0)), 'likes': int(s.get('likeCount', 0)), 'comments': int(s.get('commentCount', 0))})
+for v in yt.videos().list(id=','.join(ids), part='snippet,statistics,contentDetails,status').execute()['items']:
+    s = v['statistics']; vids.append({'id': v['id'], 'title': v['snippet']['title'], 'published': v['snippet']['publishedAt'], 'duration': v['contentDetails']['duration'], 'views': int(s.get('viewCount', 0)), 'likes': int(s.get('likeCount', 0)), 'comments': int(s.get('commentCount', 0)), 'privacy': v.get('status', {}).get('privacyStatus'), 'upload_status': v.get('status', {}).get('uploadStatus'), 'reject_reason': v.get('status', {}).get('rejectionReason')})
 out['videos_public'] = vids
 def q(name, days, metrics, dims=None, **kw):
     try:
