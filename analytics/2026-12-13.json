@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T03:40:02.581758Z",
+ "generated_utc": "2026-12-13T03:43:46.357320Z",
  "errors": [],
  "channel": {
   "viewCount": "54913",
@@ -13,18 +13,24 @@
    "title": "The First Airplane Flipped With a Man Inside",
    "published": "2026-12-13T00:33:24Z",
    "duration": "PT24S",
-   "views": 487,
-   "likes": 11,
-   "comments": 0
+   "views": 502,
+   "likes": 12,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "6MDYXcHxWVI",
    "title": "What Happens If You Lose 40% of Your Blood",
    "published": "2026-12-12T23:02:56Z",
    "duration": "PT26S",
-   "views": 593,
+   "views": 596,
    "likes": 17,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "aytD-RFkm5c",
@@ -33,7 +39,10 @@
    "duration": "PT28S",
    "views": 952,
    "likes": 11,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "nsewuA6BzeE",
@@ -42,7 +51,10 @@
    "duration": "PT8M20S",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "baDBRI6osvw",
@@ -51,7 +63,10 @@
    "duration": "PT28S",
    "views": 992,
    "likes": 18,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "8yGAqLYjYPI",
@@ -60,7 +75,10 @@
    "duration": "PT27S",
    "views": 966,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "2BYfnNTtXo8",
@@ -69,7 +87,10 @@
    "duration": "PT26S",
    "views": 1004,
    "likes": 15,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "K23NTWkeYSk",
@@ -78,7 +99,10 @@
    "duration": "PT27S",
    "views": 981,
    "likes": 17,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "NJcYyoaXbUI",
@@ -87,7 +111,10 @@
    "duration": "PT27S",
    "views": 957,
    "likes": 16,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "cE6IPX_fSTk",
@@ -96,7 +123,10 @@
    "duration": "PT8M4S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "y1G5DlpuqOw",
@@ -105,7 +135,10 @@
    "duration": "PT24S",
    "views": 1299,
    "likes": 11,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "NkwPRwh_YHs",
@@ -114,7 +147,10 @@
    "duration": "PT35S",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "private",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "FMqw9Y-s1OI",
@@ -123,7 +159,10 @@
    "duration": "PT23S",
    "views": 740,
    "likes": 2,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "SOdJ7OFiHo0",
@@ -132,7 +171,10 @@
    "duration": "PT28S",
    "views": 1043,
    "likes": 16,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "aFieeMsqMY8",
@@ -141,7 +183,10 @@
    "duration": "PT27S",
    "views": 1024,
    "likes": 17,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "aN0zG80NKeA",
@@ -150,7 +195,10 @@
    "duration": "PT9M4S",
    "views": 13,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "6Ej0l0sWsx4",
@@ -159,7 +207,10 @@
    "duration": "PT28S",
    "views": 1020,
    "likes": 11,
-   "comments": 4
+   "comments": 4,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "xc2hxllvaWs",
@@ -168,7 +219,10 @@
    "duration": "PT28S",
    "views": 1002,
    "likes": 14,
-   "comments": 2
+   "comments": 2,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "j9wlLStUrkY",
@@ -177,7 +231,10 @@
    "duration": "PT28S",
    "views": 1070,
    "likes": 16,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "4nYUfSMwpm0",
@@ -186,7 +243,10 @@
    "duration": "PT29S",
    "views": 981,
    "likes": 11,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "fyklEAea7ik",
@@ -195,7 +255,10 @@
    "duration": "PT28S",
    "views": 1003,
    "likes": 20,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "lfyNQvCDPT0",
@@ -204,7 +267,10 @@
    "duration": "PT27S",
    "views": 1233,
    "likes": 16,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "nN6QeOTJ0Zo",
@@ -213,7 +279,10 @@
    "duration": "PT9M24S",
    "views": 3,
    "likes": 0,
-   "comments": 2
+   "comments": 2,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "Qy_Yd8AgIHA",
@@ -222,7 +291,10 @@
    "duration": "PT22S",
    "views": 551,
    "likes": 7,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "UqKZDOkpLx0",
@@ -231,7 +303,10 @@
    "duration": "PT29S",
    "views": 391,
    "likes": 7,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "N5Vb9zpFQZ0",
@@ -240,7 +315,10 @@
    "duration": "PT29S",
    "views": 1136,
    "likes": 18,
-   "comments": 2
+   "comments": 2,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "9Jwr3x4zOfc",
@@ -249,7 +327,10 @@
    "duration": "PT8M34S",
    "views": 5,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "Razs_4cSFqs",
@@ -258,7 +339,10 @@
    "duration": "PT26S",
    "views": 960,
    "likes": 12,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "rp5uMPV4gvI",
@@ -267,7 +351,10 @@
    "duration": "PT23S",
    "views": 1173,
    "likes": 14,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "GXnKlS_62-w",
@@ -276,7 +363,10 @@
    "duration": "PT27S",
    "views": 924,
    "likes": 5,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "aKttDFRpuCg",
@@ -285,7 +375,10 @@
    "duration": "PT9M44S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "GtUzds9Ox-8",
@@ -294,7 +387,10 @@
    "duration": "PT29S",
    "views": 942,
    "likes": 12,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "BJDfXIyBmNE",
@@ -303,7 +399,10 @@
    "duration": "PT29S",
    "views": 335,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "1bThWQbjIa4",
@@ -312,7 +411,10 @@
    "duration": "PT31S",
    "views": 1151,
    "likes": 18,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "f8w64YmA2KA",
@@ -321,7 +423,10 @@
    "duration": "PT30S",
    "views": 1015,
    "likes": 10,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "w8yOncZIrSw",
@@ -330,7 +435,10 @@
    "duration": "PT30S",
    "views": 12,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "VRKBvkMlwn0",
@@ -339,7 +447,10 @@
    "duration": "PT27S",
    "views": 1051,
    "likes": 16,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "gL7PGV1eOUI",
@@ -348,7 +459,10 @@
    "duration": "PT30S",
    "views": 1215,
    "likes": 31,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "-wP4No1l0wc",
@@ -357,7 +471,10 @@
    "duration": "PT25S",
    "views": 927,
    "likes": 15,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "SecdUa-ai6Y",
@@ -366,7 +483,10 @@
    "duration": "PT9M38S",
    "views": 5,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "R-dVnvXFZhY",
@@ -375,7 +495,10 @@
    "duration": "PT28S",
    "views": 1238,
    "likes": 15,
-   "comments": 1
+   "comments": 1,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "uta1Ader5SM",
@@ -384,7 +507,10 @@
    "duration": "PT29S",
    "views": 1527,
    "likes": 24,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "c5kuP38fqKU",
@@ -393,7 +519,10 @@
    "duration": "PT27S",
    "views": 1376,
    "likes": 24,
-   "comments": 2
+   "comments": 2,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "1kfidDVWTVw",
@@ -402,7 +531,10 @@
    "duration": "PT28S",
    "views": 3097,
    "likes": 45,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "iHvBQoR0ue0",
@@ -411,7 +543,10 @@
    "duration": "PT9M1S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "w_bAL64-n8M",
@@ -420,7 +555,10 @@
    "duration": "PT1M1S",
    "views": 28,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "KE_ab8u98hA",
@@ -429,7 +567,10 @@
    "duration": "PT1M",
    "views": 1488,
    "likes": 44,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "fYeBXgHZAxc",
@@ -438,7 +579,10 @@
    "duration": "PT1M",
    "views": 1267,
    "likes": 31,
-   "comments": 4
+   "comments": 4,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "3pqEJ8mLsiA",
@@ -447,7 +591,10 @@
    "duration": "PT1M",
    "views": 1377,
    "likes": 32,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   },
   {
    "id": "VSx7Sw84KV4",
@@ -456,7 +603,10 @@
    "duration": "PT1M",
    "views": 1238,
    "likes": 28,
-   "comments": 0
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
   }
  ],
  "by_video_7d": {
