@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-13T03:43:46.357320Z",
+ "generated_utc": "2026-12-13T16:06:16.100068Z",
  "errors": [],
  "channel": {
   "viewCount": "54913",
-  "subscriberCount": "64",
+  "subscriberCount": "65",
   "hiddenSubscriberCount": false,
   "videoCount": "62"
  },
@@ -13,8 +13,8 @@
    "title": "The First Airplane Flipped With a Man Inside",
    "published": "2026-12-13T00:33:24Z",
    "duration": "PT24S",
-   "views": 502,
-   "likes": 12,
+   "views": 855,
+   "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -25,8 +25,8 @@
    "title": "What Happens If You Lose 40% of Your Blood",
    "published": "2026-12-12T23:02:56Z",
    "duration": "PT26S",
-   "views": 596,
-   "likes": 17,
+   "views": 934,
+   "likes": 18,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -37,7 +37,7 @@
    "title": "What Happens If You Stop From 632 MPH",
    "published": "2026-12-11T23:03:57Z",
    "duration": "PT28S",
-   "views": 952,
+   "views": 999,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
@@ -61,7 +61,7 @@
    "title": "She Was Mailed to Grandma for 53 Cents",
    "published": "2026-12-10T23:02:57Z",
    "duration": "PT28S",
-   "views": 992,
+   "views": 993,
    "likes": 18,
    "comments": 0,
    "privacy": "public",
@@ -265,7 +265,7 @@
    "title": "What Happens If You Never Cut Your Nails",
    "published": "2026-11-30T23:01:55Z",
    "duration": "PT27S",
-   "views": 1233,
+   "views": 1235,
    "likes": 16,
    "comments": 1,
    "privacy": "public",
@@ -289,7 +289,7 @@
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 551,
+   "views": 552,
    "likes": 7,
    "comments": 1,
    "privacy": "public",
@@ -301,7 +301,7 @@
    "title": "It Chased Their Car at 100 MPH (Part 1)",
    "published": "2026-11-30T00:31:59Z",
    "duration": "PT29S",
-   "views": 391,
+   "views": 392,
    "likes": 7,
    "comments": 1,
    "privacy": "public",
@@ -625,7 +625,7 @@
   "rows": [
    [
     "2BYfnNTtXo8",
-    1005,
+    1004,
     544,
     164,
     15,
@@ -1289,7 +1289,7 @@
    ],
    [
     "2BYfnNTtXo8",
-    1005,
+    1004,
     544,
     164,
     15,
@@ -1703,11 +1703,11 @@
   "rows": [
    [
     "SHORTS",
-    4585
+    4580
    ],
    [
     "YT_SEARCH",
-    111
+    114
    ],
    [
     "YT_OTHER_PAGE",
