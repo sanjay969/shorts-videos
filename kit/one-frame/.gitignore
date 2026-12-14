@@ -1,0 +1,7 @@
+node_modules/
+fr2/
+*.jpg
+*.wav
+*.mp4
+*.onnx
+voices.bin
