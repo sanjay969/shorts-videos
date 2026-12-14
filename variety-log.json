@@ -127,14 +127,14 @@
   {
    "hook_type": "price-tag statement (53 cents to mail this little girl)",
    "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
-   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53\u00a2 tag",
    "palette": "kraft-paper tan + postal red + slate and snow blue",
    "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
    "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
    "captions": "dark ink on cream plate, red keyword, y 1390, slide",
    "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
    "length_s": 27.1,
-   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53\u00a2 price tag right",
    "delivery": "af_heart x1.1",
    "date": "2026-12-10",
    "file": "1-mailed-girl-53-cents.mp4",
@@ -219,6 +219,21 @@
    "length_s": 27.8,
    "cover_layout": "left-aligned stack MOON / CLOGGED / NOSE bottom-left, x-ray profile right",
    "delivery": "af_heart x1.12"
+  },
+  {
+   "date": "2026-12-14",
+   "file": "2-mississippi-ran-backward.mp4",
+   "title": "The Day the Mississippi Ran Backward",
+   "hook_type": "physical event fact (river ran backward)",
+   "structure": "wave first, rewind, town, shaking, biggest jolt, uplift, reversed flow, new lake, fault today, sign-off, loop",
+   "opening_shot": "flatboat riding a muddy wave running upstream",
+   "palette": "muddy brown + storm green + cream, amber accent",
+   "music": "low pulse + river noise",
+   "captions": "white, amber keyword, y 1420, pop",
+   "transitions": "one continuous camera, no cuts",
+   "length_s": 25.9,
+   "cover_layout": "two centred lines at top over the wave",
+   "delivery": "af_heart x1.1"
   }
  ],
  "long": [

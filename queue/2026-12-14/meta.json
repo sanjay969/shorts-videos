@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2-mississippi-ran-backward.mp4",
+  "cover": "2-mississippi-ran-backward.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "The Day the Mississippi Ran Backward",
+  "cover_text": "RIVER RAN BACKWARD",
+  "hook": "America's mightiest river suddenly ran backward.",
+  "description": "February 7, 1812: a New Madrid earthquake lifted the riverbed and the Mississippi surged upstream for a while. The same quakes left behind Reelfoot Lake. Did you know the Midwest had quakes this big?\n#truestory #history #earthquake #mississippiriver #shorts",
+  "tags": [
+   "true story",
+   "mississippi river",
+   "new madrid earthquake",
+   "reelfoot lake",
+   "1812",
+   "american history",
+   "earthquake"
+  ],
+  "source_tag": "Source: USGS \u00b7 HISTORY.com (plan topic; 215th anniversary week, first quake 16 Dec 1811)",
+  "sources": [
+   "https://www.usgs.gov/programs/earthquake-hazards/science/summary-1811-1812-new-madrid-earthquakes-sequence",
+   "https://www.history.com/this-day-in-history/february-7/earthquake-causes-fluvial-tsunami-in-mississippi",
+   "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/"
+  ],
+  "variety": {
+   "hook_type": "physical event fact (river ran backward)",
+   "structure": "wave first, rewind, town, shaking, biggest jolt, uplift, reversed flow, new lake, fault today, sign-off, loop",
+   "opening_shot": "flatboat riding a muddy wave running upstream",
+   "palette": "muddy brown + storm green + cream, amber accent",
+   "music": "low pulse + river noise",
+   "captions": "white, amber keyword, y 1420, pop",
+   "transitions": "one continuous camera, no cuts",
+   "length_s": 25.9,
+   "cover_layout": "two centred lines at top over the wave",
+   "delivery": "af_heart x1.1"
+  },
+  "opening_check": "PASS 77.0% / 73.3%",
+  "self_review": "Test stills + 1 fps QA sheet checked; -14.7 LUFS. Facts from search listings (article pages not opened). Flatboat and town are illustrations; wave size is dramatised. No people, no gore."
+ }
+]
