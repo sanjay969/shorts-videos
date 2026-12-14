@@ -5,9 +5,9 @@
   "slot": "series",
   "style": "one-frame",
   "title": "What Happens If a Shooting Star Hits You?",
-  "cover_text": "SPACE SAND HIT",
-  "hook": "This space sand could hit like a bullet.",
-  "description": "The Geminids come from asteroid 3200 Phaethon and arrive at about 78,000 miles an hour. The air burns up the grains long before they reach you. Did you catch one this week?\n#whatif #geminids #meteorshower #space #shorts",
+  "cover_text": "SAND PIERCED CAR",
+  "hook": "Without air, a grain of sand could pierce your car.",
+  "description": "Switch off the air for one minute and a meteor shower turns dangerous. The Moon has no air shield; ours burns the grains up high above you. Would an umbrella have saved you?\n#whatif #geminids #meteorshower #space #shorts",
   "tags": [
    "what if",
    "shooting star",
@@ -25,19 +25,19 @@
    "https://watchers.news/2026/12/13/geminid-meteor-shower-peak-december-14-2026/"
   ],
   "variety": {
-   "hook_type": "object threat (space sand hits like a bullet)",
-   "structure": "impact first, rewind, shower, grain scale, parent asteroid, speed counter, energy match, air shield, burn-up, look up, sign-off, loop",
-   "opening_shot": "glowing grain diving at a crash-test dummy in a backyard lawn chair",
-   "palette": "night blue + lantern amber, mint green accent",
-   "music": "airy pulse + crickets",
-   "captions": "white, mint keyword, y 1420, pop",
-   "transitions": "one continuous camera, no cuts",
-   "length_s": 27.1,
-   "cover_layout": "two centred lines at top over the fireball",
+   "hook_type": "what-if threat (without air, sand could pierce your car)",
+   "structure": "car hit first, rewind, shower, speed, air switched off, umbrella, window and roof, Moon, air back on, burn-up, shield, sign-off, loop",
+   "opening_shot": "glowing grain diving at a parked car outside a house with Christmas lights",
+   "palette": "dusk blue + brick red house + blue car, amber accent",
+   "music": "plucked melody, heartbeat tension while air is off",
+   "captions": "white, amber keyword, y 1420, pop",
+   "transitions": "one continuous camera, AIR on/off switch",
+   "length_s": 26.6,
+   "cover_layout": "two centred lines at top over car and fireball",
    "delivery": "af_heart x1.13"
   },
-  "opening_check": "PASS 88.3% / 92.5%",
-  "self_review": "Test stills + 1 fps QA sheet checked; -14.8 LUFS. Facts from search listings (article pages not opened). Grain size and impact are dramatised; rifle-round comparison is an energy estimate for a ~5 mg grain at 35 km/s (about 3 kJ). Crash-test dummy only, no gore."
+  "opening_check": "PASS 96.6% / 93.7%",
+  "self_review": "Rebuilt after owner feedback (not interesting, too many whooshes). QA sheet checked; -14.7 LUFS. The no-air scenario is hypothetical and the damage is dramatised. Facts checked from search listings and background knowledge (article pages not opened), including that the Moon is constantly hit by tiny grains."
  },
  {
   "file": "2-mississippi-ran-backward.mp4",
