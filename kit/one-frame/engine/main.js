@@ -90,13 +90,13 @@ const grainAt=t=>{ // [pos, size, heat, tailDir]
  if(t<HIT)return[hookPos(t),2.3,1,V(-7,8,-4)];
  if(t<R0)return[V(...chest),0,0,V(-7,8,-4)];
  if(t<S[1]){const u=ease((t-R0)/.4);return[lerp(chest,HP0,u),1.8,1,V(-7,8,-4)]}
- if(t>=S[4]-.1&&t<S[5]-.05){const u=(t-S[4]);return[V(-22+u*4.2,40-u*2.2,-24+u*.6),1.6,1,V(-4,2,-.6)]}
+ if(t>=S[4]-.1&&t<S[5]+.15){const u=(t-S[4]);return[V(-22+u*4.2,40-u*2.2,-24+u*.6),1.6,1,V(-4,2,-.6)]}
  if(t>=S[6]+.2&&t<S[8]){const hit=S[7]-.05,u=cl((t-S[6]-.2)/(hit-S[6]-.2));if(t<hit)return[lerp([-13,33,9],SHIELD,u),1.5,u*.7,V(-10,13,2)];const v=cl((t-hit)/(S[8]-hit-.5));return[lerp(SHIELD,[2,12,6],v),1.5*(1-v),1-v*.3,V(-10,13,2)]}
  if(t>=TOT-.9){const u=ease((t-TOT+.9)/.9);return[lerp([-13,17,-7],HP0,u).lerp(lerp(HP0,chest,.36),u),2.3*ease((t-TOT+.9)/.3),1,V(-7,8,-4)]}
  return[V(0,-30,0),0,0,V(0,1,0)]};
 const reveal=(list,k,dy=.8)=>{const n=list.length;list.forEach((o,i)=>{const e=o.userData;if(!e.p){e.p=o.position.clone();e.s=o.scale.clone()}const u=cl(k*(1+n*.05)-i*.05);o.visible=u>0;o.scale.copy(e.s).multiplyScalar(Math.max(.001,back(u)));o.position.copy(e.p);o.position.y+=(1-ease(u))*dy})};
 const pk=pen.children.slice(),ak=ast.children.slice(),bk=bul.children.slice(),tk=tiny.children.slice(),prk=prop.children.slice();
-for(let i=0;i<6;i++){L.events.pop.push(S[1]+.15+i*.13,S[2]+.35+i*.14,S[3]+.15+i*.15);L.events.pop.push(S[5]+.6+i*.12)}
+for(let i=0;i<6;i++){L.events.pop.push(S[1]+.15+i*.13,S[2]+.35+i*.14,S[3]+.15+i*.15);L.events.pop.push(S[5]+i*.1)}
 L.events.boom.push(HIT,S[7]-.05);L.events.pop.push(S[8]+.2);L.events.whoosh.push(.02,S[4],S[8]+.1,TOT-.9);
 L.ups.push(t=>{
  SKY.position.copy(cam.position);SKY.material.uniforms.t.value=t;
@@ -119,7 +119,7 @@ L.ups.push(t=>{
  pen.visible=t>=S[2]-.1&&t<S[3]+.5;reveal(pk,cl((t-S[2])/.6),1.5);reveal(tk,cl((t-S[2]-.5)/1.1),2.5);pc.rotation.y=Math.sin(t*1.5)*.14;
  ast.visible=t>=S[3]-.1&&t<S[5];reveal(ak,cl((t-S[3]-.05)/1.3),3);ast.rotation.set(t*.12,t*.25,0);
  deb.forEach((p,i)=>{p.o.visible=ast.visible&&t>S[3]+.8;const k=(p.k+t*.13)%1;p.o.position.set(24,46,-26).addScaledVector(V(-1,-.28,.25),4+k*34).addScaledVector(p.j,2+k*7);p.o.rotation.set(t*2+i,t,0)});
- bul.visible=g2.visible=t>=S[5]-.05&&t<S[6]+.2;reveal(bk,cl((t-S[5]-.45)/.9),2);bul.rotation.y=t;g2.position.set(1.6,30+Math.sin(t*2)*.2,-34);g2.scale.setScalar(Math.max(.001,back((t-S[5]-.05)/.45)));g2.rotation.set(t*.8,t,0);
+ bul.visible=g2.visible=t>=S[5]-.3&&t<S[6]+.2;reveal(bk,cl((t-S[5]+.15)/.6),1);bul.rotation.y=t;g2.position.set(1.6,30+Math.sin(t*2)*.2,-34);g2.scale.setScalar(Math.max(.001,back((t-S[5]+.3)/.4)));g2.rotation.set(t*.8,t,0);
  starfill.intensity=(pen.visible||bul.visible||ast.visible)?60:0;if(pen.visible)starfill.position.set(-27,38,-2);else if(bul.visible)starfill.position.set(2,35,-26);else if(ast.visible)starfill.position.set(17,50,-18);
  starfill.distance=30;
  const dk=t>=S[6]-.05&&t<S[9]+.3?ease((t-S[6]+.05)/1.0):0;dome.visible=dk>0;domeMat.uniforms.k.value=dk*(1-ease((t-S[9])/.3));domeMat.uniforms.t.value=t;domeMat.uniforms.h.value=t>S[7]-.05?Math.max(0,1-(t-S[7])*.7):0;domeMat.uniforms.hp.value.set(...SHIELD);
@@ -131,7 +131,7 @@ L.keys([[0,HK[0],HK[1],50],[.48,[2.6,2.2,9.2],[-.8,3.0,-1],50],[.66,[1.6,1.5,4.4
 [S[2]+.3,[-30,34.5,4],[-30,33.6,-10],46],[S[2]+1.3,[-29,34,3],[-29.6,33.4,-10],44],[S[3]-.2,[-26,33.5,1],[-27.9,32.7,-10],40],
 [S[3]+.55,[14,46,-2],[23,45,-26],48],[S[4]-.3,[17,47,-5],[23,45.5,-26],46],
 [S[4]+.35,[-13,40,-6],[-19.5,39,-23.6],52],[S[5]-.2,[-7,36,-10],[-8,33,-22.6],52],
-[S[5]+.45,[0,31.5,-19],[0,31,-34],46],[S[6]-.15,[.6,31.2,-20],[0,31,-34],46],
+[S[5]+.2,[0,31.5,-19],[0,31,-34],46],[S[6]-.15,[.6,31.2,-20],[0,31,-34],46],
 [S[6]+.75,[16,22,44],[-3,15,0],52],[S[7]-.2,[12,21,38],[-4,17,2],50],[S[7]+.6,[3,19.5,24],[-2.5,18,6],48],[S[8]-.3,[2,17,23],[-1,15,5],48],
 [S[8]+.6,[2.8,3.3,8.2],[-.6,6.5,-3],56],[S[9]-.1,[2.2,2.6,7.6],[0,4,-2],52],[S[9]+.7,[1.4,1.9,6.4],[.4,1.7,-.3],48],[TOT-.95,[1.6,1.9,6.8],[.3,1.8,-.3],48],[TOT,HK[0],HK[1],50]]);
 L.label(S[1]+.5,S[2]-.35,[-3,12,-30],'GEMINIDS','peak: December 13-14',330);
