@@ -1,5 +1,45 @@
 [
  {
+  "file": "1-shooting-star-hits-you.mp4",
+  "cover": "1-shooting-star-hits-you.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If a Shooting Star Hits You?",
+  "cover_text": "SPACE SAND HIT",
+  "hook": "This space sand could hit like a bullet.",
+  "description": "The Geminids come from asteroid 3200 Phaethon and arrive at about 78,000 miles an hour. The air burns up the grains long before they reach you. Did you catch one this week?\n#whatif #geminids #meteorshower #space #shorts",
+  "tags": [
+   "what if",
+   "shooting star",
+   "geminids",
+   "meteor shower",
+   "phaethon",
+   "space",
+   "science"
+  ],
+  "source_tag": "Source: NASA Science (trend: Geminid meteor shower peak, 13-14 Dec 2026)",
+  "sources": [
+   "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+   "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+   "https://www.nationalgeographic.com/science/article/geminids-meteor-shower-phaethon-asteroid",
+   "https://watchers.news/2026/12/13/geminid-meteor-shower-peak-december-14-2026/"
+  ],
+  "variety": {
+   "hook_type": "object threat (space sand hits like a bullet)",
+   "structure": "impact first, rewind, shower, grain scale, parent asteroid, speed counter, energy match, air shield, burn-up, look up, sign-off, loop",
+   "opening_shot": "glowing grain diving at a crash-test dummy in a backyard lawn chair",
+   "palette": "night blue + lantern amber, mint green accent",
+   "music": "airy pulse + crickets",
+   "captions": "white, mint keyword, y 1420, pop",
+   "transitions": "one continuous camera, no cuts",
+   "length_s": 27.1,
+   "cover_layout": "two centred lines at top over the fireball",
+   "delivery": "af_heart x1.13"
+  },
+  "opening_check": "PASS 88.3% / 92.5%",
+  "self_review": "Test stills + 1 fps QA sheet checked; -14.8 LUFS. Facts from search listings (article pages not opened). Grain size and impact are dramatised; rifle-round comparison is an energy estimate for a ~5 mg grain at 35 km/s (about 3 kJ). Crash-test dummy only, no gore."
+ },
+ {
   "file": "2-mississippi-ran-backward.mp4",
   "cover": "2-mississippi-ran-backward.jpg",
   "slot": "true story",

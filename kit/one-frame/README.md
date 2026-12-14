@@ -23,3 +23,9 @@ What to change for a new video:
   durations (SEG rows: [videoStart, videoEnd, sceneFrom, sceneTo]; CAPS: groups of [word, start, end]).
 - tl.json: seg, total and line start times, used by audio.py. Keep it in step with SEG.
 - render.js: the total frame count (total seconds * 30).
+
+## engine/ (14 Dec 2026, newer: reuse this)
+Generic helpers (lib.js), voice + pause-anchored captions (tts.py), auto whoosh + ducked music (audio.py), render.js.
+Copy engine/* into a work dir whose PARENT holds kokoro.onnx, voices.bin and node_modules (symlink node_modules into the work dir).
+Run: python3 tts.py; node render.js test 0 0.7 1.5; node render.js all; python3 audio.py; then ffmpeg fr/%04d.jpg + mix.wav.
+main.js + lines.json are the 14 Dec meteor example (never reuse the topic or yard). About 1 s per frame.
