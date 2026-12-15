@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2-artemis-ii-fiery-fall.mp4",
+  "cover": "2-artemis-ii-fiery-fall.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "How Artemis II Survived 5,000°F Fire",
+  "cover_text": "FELL THROUGH FIRE",
+  "hook": "A capsule fell through the sky, wrapped in fire.",
+  "description": "A capsule coming home from the Moon hit the air at nearly 25,000 mph. Its shield burned away layer by layer, three parachutes opened, and all four astronauts splashed down in the Pacific. Would you ride a fireball home?\n#space #nasa #artemis #truestory #shorts",
+  "tags": [
+   "artemis ii",
+   "nasa",
+   "orion",
+   "heat shield",
+   "splashdown",
+   "space",
+   "true story"
+  ],
+  "source_tag": "Trend: space/Artemis II recap (splashdown 10 Apr 2026, Pacific) in year-end 2026 coverage; sources: NPR, WBTV/KTTC splashdown reports (headlines/listings; pages not opened), NASA Orion reentry figures",
+  "sources": [
+   "https://www.npr.org/2026/04/11/nx-s1-5776712/after-a-whirlwind-mission-to-the-moon-astronauts-are-back-home-heres-whats-next",
+   "https://www.wbtv.com/2026/04/10/artemis-iis-moon-finale-is-almost-here-with-pacific-splashdown-cap-nasas-lunar-comeback/",
+   "https://www.foxnews.com/live-news/artemis-ii-astronauts-describe-unbelievable-lunar-eclipse-ahead-of-re-entry-splashdown"
+  ],
+  "variety": {
+   "hook_type": "capsule wrapped in fire (result first)",
+   "structure": "fire hook, rewind, crew windows build, 5,000F counter, speed counter, heat shield builds, ablation, 3 parachutes build, splash, collar and boats, loop",
+   "opening_shot": "white capsule falling in a fireball, shield glowing, camera orbiting low",
+   "palette": "dusk violet/teal sea + white capsule, amber accent",
+   "music": "soft plucked minor melody, fire roar bed, kick-less",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera, altitude falls from 44 to sea",
+   "length_s": 27.3,
+   "cover_layout": "two centred lines top over capsule",
+   "delivery": "af_heart x1.08"
+  },
+  "opening_check": "PASS 71.1% / 60.1%",
+  "self_review": "One-take 3D, builds on crew windows, shield and parachutes, no whoosh sounds. Visual/scene checked on QA sheet; -15.2 LUFS. Facts (5,000F, ~25,000 mph, ablative shield, 3 main chutes, 4 crew, Pacific splashdown) from listings and background knowledge; article pages could not be opened (fetch blocked). Trend tie is weak: Artemis II was April 2026."
+ }
+]
