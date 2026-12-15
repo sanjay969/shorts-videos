@@ -1,5 +1,44 @@
 [
  {
+  "file": "1-70000-fans-jump-at-once.mp4",
+  "cover": "1-70000-fans-jump-at-once.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If 70,000 Fans Jump at Once",
+  "cover_text": "STADIUM QUAKE",
+  "hook": "A whole stadium jumped, and the ground shook.",
+  "description": "Seventy thousand fans jump on the same beat and the stands really do bounce. Seattle crowds have set off seismometers, but stadiums are built to flex. Would you feel it under your feet?\n#whatif #worldcup #stadium #science #shorts",
+  "tags": [
+   "what if",
+   "stadium",
+   "crowd",
+   "earthquake",
+   "seismometer",
+   "world cup",
+   "science"
+  ],
+  "source_tag": "Trend: FIFA World Cup tops Google Year in Search 2026 (Fox/Yahoo/Android Authority listings); science: Seattle seismometer readings at a 2011 game and a 2023 concert (Pacific Northwest Seismic Network, Western Washington Univ.; pages not opened)",
+  "sources": [
+   "https://www.fox32chicago.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends",
+   "https://www.androidauthority.com/google-year-in-search-2026-3742812/",
+   "https://www.yahoo.com/news/us/articles/top-google-trends-2026-see-080131677.html"
+  ],
+  "variety": {
+   "hook_type": "result first (stadium jumped, ground shook)",
+   "structure": "crowd jumping hook, rewind, you in the crowd with 70,000 counter, beat drops, landing force arrows build, stand wave, seismometer builds outside, Seattle card, braces build, wobble, loop",
+   "opening_shot": "low camera among jumping fans over a night pitch with seismograph trace",
+   "palette": "night navy + pitch green + jersey colours, amber accent",
+   "music": "plucked melody + kick on every landing, crowd roar bed",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera through and out of the stadium",
+   "length_s": 28.3,
+   "cover_layout": "two centred lines top over pitch and fan",
+   "delivery": "af_heart x1.08"
+  },
+  "opening_check": "PASS 82.2% / 57.1%",
+  "self_review": "One-take 3D, builds on arrows, seismometer, steel braces; seismograph trace is illustrative and stand motion is shown exaggerated (labelled). -14.4 LUFS. QA sheet checked. Seattle events from background knowledge and not re-opened (page fetch blocked). No real people or logos shown."
+ },
+ {
   "file": "2-artemis-ii-fiery-fall.mp4",
   "cover": "2-artemis-ii-fiery-fall.jpg",
   "slot": "true story",
