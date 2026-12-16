@@ -30,7 +30,7 @@
    "structure": "pipe buried, rewind, street, x-ray cabin heater, trapped exhaust, gas in colour, driver POV symptoms, shovel, 10 min clock, window and bright cloth, loop",
    "opening_shot": "low close-up of a tailpipe being buried by falling snow",
    "palette": "storm grey-white + deep red car, amber accent",
-   "music": "none (voice only)",
+   "music": "none; a few soft CC0 effects under the voice",
    "captions": "white, amber keyword, y 1420",
    "transitions": "one continuous camera around, inside and out of the car",
    "length_s": 26.6,
@@ -38,7 +38,7 @@
    "delivery": "af_heart x1.1"
   },
   "opening_check": "PASS 62.3% / 59.7%",
-  "self_review": "One-take 3D, x-ray car, driver POV, shovel and flag build; no human figures, no synthesized sound. -13.8 LUFS. QA sheet checked. Gas colour is illustrative (labelled). Safety facts from search listings plus general guidance; pages not opened."
+  "self_review": "One-take 3D, x-ray car, driver POV, shovel and flag build; no human figures, a few soft CC0 sound effects (SFX Kit by Wyzowl), no music. about -14 LUFS. QA sheet checked. Gas colour is illustrative (labelled). Safety facts from search listings plus general guidance; pages not opened."
  },
  {
   "file": "2-boston-tea-mountain.mp4",
@@ -69,7 +69,7 @@
    "structure": "result first, rewind, 3 ships, chest hoist and smash, 342 counter, mound builds, low tide, rowboats, Port Act, loop",
    "opening_shot": "tea mound with chests falling beside a lit wooden ship",
    "palette": "dusk navy + tea brown + lantern amber",
-   "music": "none (voice only)",
+   "music": "none; a few soft CC0 effects under the voice",
    "captions": "white, amber keyword, y 1420",
    "transitions": "one continuous camera around one harbor",
    "length_s": 26.8,
@@ -77,6 +77,6 @@
    "delivery": "af_heart x1.08"
   },
   "opening_check": "PASS 62.8% / 54.6%",
-  "self_review": "One-take 3D, ship, hoist, chests, tea heap and rowboats; no human figures, no synthesized sound. -14.1 LUFS. QA sheet checked. Facts from search listings plus background knowledge; article pages not opened. Heap size and ship detail are illustrative."
+  "self_review": "One-take 3D, ship, hoist, chests, tea heap and rowboats; no human figures, a few soft CC0 sound effects (SFX Kit by Wyzowl), no music. about -14 LUFS. QA sheet checked. Facts from search listings plus background knowledge; article pages not opened. Heap size and ship detail are illustrative."
  }
 ]
