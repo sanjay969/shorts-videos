@@ -1,19 +1,43 @@
 {
- "generated_utc": "2026-12-15T21:46:09.127254Z",
+ "generated_utc": "2026-12-16T03:39:34.838415Z",
  "errors": [],
  "channel": {
   "viewCount": "60995",
-  "subscriberCount": "66",
+  "subscriberCount": "68",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "68"
  },
  "videos_public": [
+  {
+   "id": "HChLvD71Y9o",
+   "title": "How Artemis II Survived 5,000\u00b0F Fire",
+   "published": "2026-12-16T00:32:50Z",
+   "duration": "PT28S",
+   "views": 761,
+   "likes": 22,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
+  {
+   "id": "bVMS2md7Dfw",
+   "title": "What Happens If 70,000 Fans Jump at Once",
+   "published": "2026-12-15T23:01:15Z",
+   "duration": "PT29S",
+   "views": 924,
+   "likes": 6,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
   {
    "id": "OWa9fnIKai8",
    "title": "The Day the Mississippi Ran Backward",
    "published": "2026-12-15T00:32:58Z",
    "duration": "PT26S",
-   "views": 815,
+   "views": 821,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -25,7 +49,7 @@
    "title": "What Happens If a Shooting Star Hits You?",
    "published": "2026-12-14T23:02:10Z",
    "duration": "PT27S",
-   "views": 1059,
+   "views": 1061,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -37,8 +61,8 @@
    "title": "What Happens If Your Christmas Tree Catches Fire",
    "published": "2026-12-14T00:33:18Z",
    "duration": "PT24S",
-   "views": 1027,
-   "likes": 9,
+   "views": 1028,
+   "likes": 10,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -49,7 +73,7 @@
    "title": "What Happens If You Breathe Moon Dust",
    "published": "2026-12-13T23:02:45Z",
    "duration": "PT28S",
-   "views": 1104,
+   "views": 1107,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -61,7 +85,7 @@
    "title": "The First Airplane Flipped With a Man Inside",
    "published": "2026-12-13T00:33:24Z",
    "duration": "PT24S",
-   "views": 990,
+   "views": 993,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -73,7 +97,7 @@
    "title": "What Happens If You Lose 40% of Your Blood",
    "published": "2026-12-12T23:02:56Z",
    "duration": "PT26S",
-   "views": 1028,
+   "views": 1029,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -97,7 +121,7 @@
    "title": "Martin Family 1958: Solved After 67 Years",
    "published": "2026-12-11T01:19:11Z",
    "duration": "PT8M20S",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -217,7 +241,7 @@
    "title": "He Hid an Apartment in a Mall for 4 Years (Part 2)",
    "published": "2026-12-03T00:31:59Z",
    "duration": "PT28S",
-   "views": 1043,
+   "views": 1044,
    "likes": 16,
    "comments": 1,
    "privacy": "public",
@@ -583,30 +607,6 @@
    "privacy": "public",
    "upload_status": "processed",
    "reject_reason": null
-  },
-  {
-   "id": "iHvBQoR0ue0",
-   "title": "Did King Tut's Curse Really Kill Carnarvon?",
-   "published": "2026-11-22T22:52:24Z",
-   "duration": "PT9M1S",
-   "views": 4,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
-  },
-  {
-   "id": "w_bAL64-n8M",
-   "title": "The Time Traveler Who Came Back for a 1975 Computer",
-   "published": "2026-11-22T13:30:56Z",
-   "duration": "PT1M1S",
-   "views": 29,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
   }
  ],
  "by_video_7d": {
@@ -636,30 +636,6 @@
     0
    ],
    [
-    "2BYfnNTtXo8",
-    1005,
-    544,
-    164,
-    15,
-    60.51,
-    3,
-    15,
-    0,
-    0
-   ],
-   [
-    "aytD-RFkm5c",
-    1002,
-    567,
-    210,
-    19,
-    69.67,
-    0,
-    11,
-    0,
-    0
-   ],
-   [
     "kJy5Nk4zgOw",
     999,
     516,
@@ -668,6 +644,18 @@
     68.49,
     1,
     9,
+    0,
+    0
+   ],
+   [
+    "aytD-RFkm5c",
+    998,
+    567,
+    210,
+    19,
+    69.67,
+    0,
+    11,
     0,
     0
    ],
@@ -685,8 +673,8 @@
    ],
    [
     "8yGAqLYjYPI",
-    972,
-    410,
+    971,
+    409,
     163,
     19,
     70.65,
@@ -721,47 +709,35 @@
    ],
    [
     "K23NTWkeYSk",
-    175,
-    87,
-    22,
-    13,
-    48.19,
+    156,
+    81,
+    20,
+    12,
+    46.7,
     0,
-    7,
+    6,
+    0,
+    0
+   ],
+   [
+    "2BYfnNTtXo8",
+    15,
+    10,
+    2,
+    11,
+    44.82,
+    0,
+    1,
     0,
     0
    ],
    [
     "NJcYyoaXbUI",
-    115,
-    45,
-    11,
-    11,
-    43.21,
+    4,
+    2,
     0,
-    1,
-    0,
-    0
-   ],
-   [
-    "aN0zG80NKeA",
-    7,
-    7,
-    1,
-    13,
-    2.43,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "ObUXq52xsds",
-    6,
-    3,
-    1,
-    24,
-    44.3,
+    14,
+    55.37,
     0,
     0,
     0,
@@ -769,11 +745,23 @@
    ],
    [
     "y1G5DlpuqOw",
-    5,
-    4,
-    1,
-    15,
-    64.27,
+    3,
+    3,
+    0,
+    13,
+    56.38999999999999,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "ObUXq52xsds",
+    2,
+    2,
+    0,
+    23,
+    42.45,
     0,
     0,
     0,
@@ -852,18 +840,6 @@
     0
    ],
    [
-    "SOdJ7OFiHo0",
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "UqKZDOkpLx0",
     1,
     0,
@@ -882,18 +858,6 @@
     0,
     16,
     60.85,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "fYeBXgHZAxc",
-    1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -976,18 +940,6 @@
     0
    ],
    [
-    "nivfleIosKk",
-    1570,
-    877,
-    395,
-    24,
-    62.38,
-    0,
-    19,
-    0,
-    0
-   ],
-   [
     "uta1Ader5SM",
     1527,
     873,
@@ -996,18 +948,6 @@
     61.34,
     3,
     24,
-    0,
-    0
-   ],
-   [
-    "OhbgCXc2wB4",
-    1489,
-    800,
-    332,
-    22,
-    58.78,
-    3,
-    17,
     0,
     0
    ],
@@ -1094,18 +1034,6 @@
     31,
     0,
     2
-   ],
-   [
-    "olMc2awPccs",
-    1257,
-    608,
-    260,
-    22,
-    59.43999999999999,
-    3,
-    12,
-    0,
-    0
    ],
    [
     "R-dVnvXFZhY",
@@ -1324,18 +1252,6 @@
     1
    ],
    [
-    "aytD-RFkm5c",
-    1002,
-    567,
-    210,
-    19,
-    69.67,
-    0,
-    11,
-    0,
-    0
-   ],
-   [
     "xc2hxllvaWs",
     1002,
     508,
@@ -1356,6 +1272,18 @@
     68.49,
     1,
     9,
+    0,
+    0
+   ],
+   [
+    "aytD-RFkm5c",
+    998,
+    567,
+    210,
+    19,
+    69.67,
+    0,
+    11,
     0,
     0
    ],
@@ -1397,8 +1325,8 @@
    ],
    [
     "8yGAqLYjYPI",
-    972,
-    410,
+    971,
+    409,
     163,
     19,
     70.65,
@@ -1540,6 +1468,18 @@
     1
    ],
    [
+    "nivfleIosKk",
+    404,
+    240,
+    123,
+    26,
+    67.1,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
     "UqKZDOkpLx0",
     392,
     124,
@@ -1562,6 +1502,30 @@
     6,
     0,
     0
+   ],
+   [
+    "vojRniKdSck",
+    283,
+    117,
+    49,
+    22,
+    38.87,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    "OhbgCXc2wB4",
+    209,
+    114,
+    48,
+    20,
+    54.14,
+    0,
+    0,
+    0,
+    0
    ]
   ]
  },
@@ -1573,12 +1537,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-11-17",
-    3876,
-    6,
-    3
-   ],
    [
     "2026-11-18",
     1897,
@@ -1745,30 +1703,26 @@
   "rows": [
    [
     "SHORTS",
-    8073
+    6983
    ],
    [
     "YT_SEARCH",
-    168
+    137
    ],
    [
     "YT_OTHER_PAGE",
-    40
+    30
    ],
    [
     "YT_CHANNEL",
-    14
+    12
    ],
    [
     "NO_LINK_OTHER",
-    3
+    2
    ],
    [
     "SUBSCRIBER",
-    1
-   ],
-   [
-    "EXT_URL",
     1
    ],
    [
@@ -1789,15 +1743,15 @@
   "rows": [
    [
     "US",
-    6385
+    5481
    ],
    [
     "PH",
-    398
+    371
    ],
    [
     "IN",
-    290
+    265
    ],
    [
     "CA",
@@ -1808,12 +1762,12 @@
     65
    ],
    [
-    "GB",
-    40
-   ],
-   [
     "ID",
     32
+   ],
+   [
+    "GB",
+    22
    ]
   ]
  },
@@ -1825,35 +1779,35 @@
   "rows": [
    [
     "US",
-    32996
+    32926
    ],
    [
     "IN",
-    8729
+    6107
    ],
    [
     "PH",
-    2651
+    2579
    ],
    [
     "GB",
-    1083
+    1064
    ],
    [
     "CA",
-    850
+    791
    ],
    [
     "AU",
     525
    ],
    [
-    "ZA",
-    519
+    "ID",
+    488
    ],
    [
-    "ID",
-    506
+    "ZA",
+    365
    ],
    [
     "MY",
@@ -1861,7 +1815,7 @@
    ],
    [
     "DE",
-    256
+    202
    ]
   ]
  },
@@ -2043,35 +1997,6 @@
    ]
   ]
  },
- "long_traffic_iHvBQoR0ue0": {
-  "cols": [
-   "insightTrafficSourceType",
-   "views",
-   "estimatedMinutesWatched"
-  ],
-  "rows": [
-   [
-    "YT_SEARCH",
-    2,
-    0
-   ],
-   [
-    "SUBSCRIBER",
-    1,
-    0
-   ],
-   [
-    "EXT_URL",
-    1,
-    1
-   ],
-   [
-    "NO_LINK_OTHER",
-    0,
-    0
-   ]
-  ]
- },
  "retention_by_age_gender_7d": {
   "cols": [
    "ageGroup",
@@ -2082,42 +2007,42 @@
    [
     "age13-17",
     "female",
-    8.7
+    8.5
    ],
    [
     "age13-17",
     "male",
-    22.1
+    21.1
    ],
    [
     "age18-24",
     "female",
-    1
+    1.2
    ],
    [
     "age18-24",
     "male",
-    6.2
+    5.3
    ],
    [
     "age25-34",
     "female",
-    10.7
+    11.6
    ],
    [
     "age25-34",
     "male",
-    15
+    14.5
    ],
    [
     "age35-44",
     "female",
-    14.9
+    16.1
    ],
    [
     "age35-44",
     "male",
-    12.7
+    12.9
    ],
    [
     "age45-54",
