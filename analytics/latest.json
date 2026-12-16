@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-16T03:39:34.838415Z",
+ "generated_utc": "2026-12-16T13:32:09.820729Z",
  "errors": [],
  "channel": {
-  "viewCount": "60995",
+  "viewCount": "61013",
   "subscriberCount": "68",
   "hiddenSubscriberCount": false,
   "videoCount": "68"
@@ -13,8 +13,8 @@
    "title": "How Artemis II Survived 5,000\u00b0F Fire",
    "published": "2026-12-16T00:32:50Z",
    "duration": "PT28S",
-   "views": 761,
-   "likes": 22,
+   "views": 1014,
+   "likes": 19,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -25,7 +25,7 @@
    "title": "What Happens If 70,000 Fans Jump at Once",
    "published": "2026-12-15T23:01:15Z",
    "duration": "PT29S",
-   "views": 924,
+   "views": 972,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -37,7 +37,7 @@
    "title": "The Day the Mississippi Ran Backward",
    "published": "2026-12-15T00:32:58Z",
    "duration": "PT26S",
-   "views": 821,
+   "views": 989,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -61,8 +61,8 @@
    "title": "What Happens If Your Christmas Tree Catches Fire",
    "published": "2026-12-14T00:33:18Z",
    "duration": "PT24S",
-   "views": 1028,
-   "likes": 10,
+   "views": 1034,
+   "likes": 9,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -73,7 +73,7 @@
    "title": "What Happens If You Breathe Moon Dust",
    "published": "2026-12-13T23:02:45Z",
    "duration": "PT28S",
-   "views": 1107,
+   "views": 1108,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -97,7 +97,7 @@
    "title": "What Happens If You Lose 40% of Your Blood",
    "published": "2026-12-12T23:02:56Z",
    "duration": "PT26S",
-   "views": 1029,
+   "views": 1036,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -229,7 +229,7 @@
    "title": "4 PM: She Asked How Far the Trail Went",
    "published": "2026-12-03T02:01:50Z",
    "duration": "PT23S",
-   "views": 740,
+   "views": 741,
    "likes": 2,
    "comments": 1,
    "privacy": "public",
@@ -361,7 +361,7 @@
    "title": "Flight 19: His Students Begged Him to Fly West",
    "published": "2026-11-30T02:01:57Z",
    "duration": "PT22S",
-   "views": 552,
+   "views": 553,
    "likes": 7,
    "comments": 1,
    "privacy": "public",
@@ -1703,7 +1703,7 @@
   "rows": [
    [
     "SHORTS",
-    6983
+    6953
    ],
    [
     "YT_SEARCH",
@@ -1711,7 +1711,7 @@
    ],
    [
     "YT_OTHER_PAGE",
-    30
+    32
    ],
    [
     "YT_CHANNEL",
