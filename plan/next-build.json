@@ -29,8 +29,9 @@
   "Style: follow Sanjay's latest word (test said deep-dive / tall-tale; 14-15 Dec used one-frame). Set meta.json 'style' to what is actually used.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
   "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS.",
-  "'You' character with stakes; impact sounds only, no whoosh; music ducked.",
+  "'You' character with stakes; filled frame.",
   "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
-  "Write meta.json with 'style' before or with the MP4s; without it nothing uploads."
+  "Write meta.json with 'style' before or with the MP4s; without it nothing uploads.",
+  "Sound (Sanjay, 16 Dec: effects sound unprofessional): no synthesized sfx (boom, click, chime, thunk, glass, boing, pop, ding, whoosh) and no sine-wave melody. Voice first; only real recorded CC0 sounds if a licensed source is available, otherwise voice with no effects."
  ]
 }
