@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2-boston-tea-mountain.mp4",
+  "cover": "2-boston-tea-mountain.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "Boston Dumped So Much Tea It Piled Up",
+  "cover_text": "TEA MOUNTAIN",
+  "hook": "The tea piled so high it poked out.",
+  "description": "December 16, 1773: 342 chests of tea went into Boston Harbor at low tide, so the tea heaped up in the shallow water. Britain answered by closing the port. Protest or property damage, how would you have seen it?\n#history #bostonteaparty #usa #truestory #shorts",
+  "tags": [
+   "boston tea party",
+   "american history",
+   "1773",
+   "boston harbor",
+   "tea",
+   "revolution",
+   "true story"
+  ],
+  "source_tag": "Trend: today is the Dec 16 anniversary of the Boston Tea Party (1773); sources: NPS 'Boston Tea Party in Real Time', HISTORY.com, All Things Liberty 'Tides and Tonnage' (search listings; pages not opened)",
+  "sources": [
+   "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm",
+   "https://www.history.com/this-day-in-history/December-16/the-boston-tea-party",
+   "https://allthingsliberty.com/2015/03/tides-and-tonnage-a-different-take-on-the-boston-tea-party/"
+  ],
+  "variety": {
+   "hook_type": "object close-up (tea mound) with a fact sentence",
+   "structure": "result first, rewind, 3 ships, chest hoist and smash, 342 counter, mound builds, low tide, rowboats, Port Act, loop",
+   "opening_shot": "tea mound with chests falling beside a lit wooden ship",
+   "palette": "dusk navy + tea brown + lantern amber",
+   "music": "none (voice only)",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera around one harbor",
+   "length_s": 26.8,
+   "cover_layout": "two centred lines top over ship and tea mound",
+   "delivery": "af_heart x1.08"
+  },
+  "opening_check": "PASS 62.8% / 54.6%",
+  "self_review": "One-take 3D, ship, hoist, chests, tea heap and rowboats; no human figures, no synthesized sound. -14.1 LUFS. QA sheet checked. Facts from search listings plus background knowledge; article pages not opened. Heap size and ship detail are illustrative."
+ }
+]
