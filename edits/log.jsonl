@@ -60,3 +60,5 @@
 {"at": "2026-12-09T03:42:12.018235Z", "op": "playlist_add", "playlist_title": "Strange True History", "video_ids": ["NJcYyoaXbUI", "2BYfnNTtXo8"], "playlist_id": "PLd4YWODyft8Y", "result": "ok"}
 {"at": "2026-12-13T03:43:31.249401Z", "op": "playlist_add", "playlist_title": "What Happens If You\u2026", "video_ids": ["8yGAqLYjYPI", "aytD-RFkm5c", "6MDYXcHxWVI"], "playlist_id": "PLSKG8IxJV1EY", "result": "ok"}
 {"at": "2026-12-13T03:43:33.055110Z", "op": "playlist_add", "playlist_title": "Strange True History", "video_ids": ["baDBRI6osvw", "lXYcT09BBbI"], "playlist_id": "PLd4YWODyft8Y", "result": "ok"}
+{"at": "2026-12-16T03:43:40.806774Z", "op": "playlist_add", "playlist_title": "What Happens If You\u2026", "video_ids": ["VQnv7FZXeTc", "kJy5Nk4zgOw", "w7dSwFb7M9Q", "bVMS2md7Dfw"], "playlist_id": "PLSKG8IxJV1EY", "result": "ok"}
+{"at": "2026-12-16T03:43:42.688286Z", "op": "playlist_add", "playlist_title": "Strange True History", "video_ids": ["OWa9fnIKai8", "HChLvD71Y9o"], "playlist_id": "PLd4YWODyft8Y", "result": "ok"}
