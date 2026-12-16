@@ -1,35 +1,36 @@
 {
- "written_ist": "2026-12-13 09:15",
- "for_et_date": "2026-12-13",
- "note": "Run happened 10:40 PM ET on 12 Dec (both 12 Dec Shorts already live), so for_et_date = ET date of the next build.",
+ "written_ist": "2026-12-16 09:15",
+ "for_et_date": "2026-12-16",
+ "note": "Run happened ~10:45 PM ET on 15 Dec (both 15 Dec Shorts live), so for_et_date = ET date of the next build.",
  "shorts": [
   {
    "file_slot": 1,
    "slot": "series",
-   "topic": "Moon dust in your body: Apollo 17, last moonwalks Dec 1972 (the third one was 13 Dec, US time). Astronaut Harrison Schmitt reported 'lunar hay fever' (stuffed, swollen nose) after dust came into the lander. Why: tiny sharp glassy grains that no wind or water has rounded; lab work shows lunar dust simulant can damage lung and brain cells (simulant, not real dust: say so). Verify with NASA / NPR 2007 'NASA's big chore: dusting on the moon' / Stony Brook news.",
-   "title": "What Happens If You Breathe Moon Dust",
-   "hook": "Moon dust made this astronaut's nose swell up.",
-   "cover_text": "ALLERGIC TO MOON",
-   "variety_hint": "Deep Dive 3D. Frame 1 = giant cutaway nose with grey dust rushing in; 0.7 s nose swells shut; 1.5 s macro of jagged grains. Palette = moon grey + black + one orange accent (not navy/red like the blood one). Structure = result first, zoom into the grain, lungs, what NASA does now. No real-person likeness.",
-   "why": "Body what-if tied to the 54th anniversary of the last moonwalk this week."
+   "topic": "Polar night in Utqiagvik, Alaska: sun set about 18-19 Nov 2026 and returns about 22-23 Jan 2027 (about 65 days); civil twilight still gives a few hours of dim blue light, so never say pitch black all day. Effects on a body: body clock drifts, vitamin D from sun stops, people use light boxes. Verify with AccuWeather / Fox Weather / Time (time.com/7177339).",
+   "title": "What Happens If the Sun Doesn't Rise for 65 Days",
+   "hook": "The sun went down and stayed down for weeks.",
+   "cover_text": "NO SUN",
+   "variety_hint": "Frame 1 = huge sun dropping under a snowy town; 0.7 s sky goes deep blue; 1.5 s close on a 'you' character's face by one lamp. Cold blue + one warm orange.",
+   "why": "Body what-if, winter solstice 21 Dec."
   },
   {
    "file_slot": 2,
-   "slot": "true story",
-   "topic": "New Madrid earthquakes: sequence began 16 Dec 1811; the Mississippi flowing backward happened in the 7 Feb 1812 shock (do NOT say it happened on 16 Dec). Also Reelfoot Lake formed. Verify with USGS 'Summary of 1811-1812 New Madrid Earthquakes Sequence', history.com 7 Feb entry. Skip the church-bells-in-Boston myth unless verified.",
-   "title": "The Day the Mississippi Ran Backward",
-   "hook": "The biggest river in America ran backward.",
-   "cover_text": "RIVER RAN BACKWARD",
-   "variety_hint": "Tall Tale 3D. Frame 1 = river wall surging the wrong way with a flatboat spinning on it, large; 0.7 s boat lifts; 1.5 s ground splits. Palette = muddy brown + storm green + cream (not beach gold). Cover = stacked left, boat right.",
-   "why": "Physical, picturable US true story; 215th anniversary of the first quake is 16 Dec."
+   "slot": "what-if",
+   "topic": "Boston Tea Party, 16 Dec 1773: 342 chests, about 46 tons; low tide let tea pile up above the water; men rowed out next morning to push it under. Verify with NPS 'Boston Tea Party in Real Time' and history.com 16 Dec. Do not state the coat-stuffing story unless a source confirms it.",
+   "title": "What Happens If You Dump 46 Tons of Tea in a Harbor",
+   "hook": "The tea piled so high it poked out.",
+   "cover_text": "TEA MOUNTAIN",
+   "variety_hint": "Frame 1 = giant mound of tea rising out of dark water beside a ship; 0.7 s a chest smashes on it; 1.5 s water turns brown. Night navy + tea brown + lantern yellow.",
+   "why": "Posts on the exact anniversary; history told as a what-if (slot 2 alternation)."
   }
  ],
  "fix_rules": [
-  "2 Shorts per day, slot 1 what-if in Deep Dive 3D (style deep-dive), slot 2 Tall Tale 3D (style tall-tale); long videos paused.",
+  "2 Shorts per day; long videos paused.",
+  "Style: follow Sanjay's latest word (test said deep-dive / tall-tale; 14-15 Dec used one-frame). Set meta.json 'style' to what is actually used.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
-  "Frame 1 = the strange thing, large; clear change by 0.7 s and 1.5 s; opening_check must PASS.",
-  "Cover max 3 words saying what happened.",
-  "22-27 s, hard cap 28; complete last line; source tag and one take line; series sign-off 'Subscribe for tomorrow's what-if', true story 'Subscribe for one strange true story every night'.",
+  "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS.",
+  "'You' character with stakes; impact sounds only, no whoosh; music ducked.",
+  "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
   "Write meta.json with 'style' before or with the MP4s; without it nothing uploads."
  ]
 }

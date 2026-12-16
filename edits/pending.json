@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "op": "playlist_add",
+  "playlist_title": "What Happens If You\u2026",
+  "video_ids": [
+   "VQnv7FZXeTc",
+   "kJy5Nk4zgOw",
+   "w7dSwFb7M9Q",
+   "bVMS2md7Dfw"
+  ]
+ },
+ {
+  "op": "playlist_add",
+  "playlist_title": "Strange True History",
+  "video_ids": [
+   "OWa9fnIKai8",
+   "HChLvD71Y9o"
+  ]
+ }
+]
