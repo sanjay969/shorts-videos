@@ -1,5 +1,46 @@
 [
  {
+  "file": "1-snow-buries-your-car.mp4",
+  "cover": "1-snow-buries-your-car.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If Snow Buries Your Car",
+  "cover_text": "PIPE BLOCKED",
+  "hook": "Snow is sealing your car's tailpipe shut.",
+  "description": "Stuck in deep snow with the heater on? A blocked tailpipe can push carbon monoxide into the cabin. Clear the pipe before you start the engine. Is there a shovel in your trunk?\n#whatif #winter #snow #safety #shorts",
+  "tags": [
+   "what if",
+   "snow",
+   "lake effect snow",
+   "carbon monoxide",
+   "winter safety",
+   "car",
+   "tailpipe"
+  ],
+  "source_tag": "Trend: lake-effect snow and East Coast storm, Dec 15-16 2026 (nacionale.com, wisevoter.com, uppermichiganssource.com listings); safety: weather.gov winter safety, mass.gov and michigan.gov stranded-driver pages (search listings; pages not opened)",
+  "sources": [
+   "https://www.nacionale.com/en/articles/weather-today-tuesday-december-15-east-coast-storms-lake-effect-snow-cold-by-region",
+   "https://wisevoter.com/world/us/2026/12/15/lake-effect-snow-midwest-great-lakes-december",
+   "https://www.weather.gov/safety/winter-during",
+   "https://www.mass.gov/info-details/in-case-you-are-stranded-while-driving-in-the-winter",
+   "https://www.michigan.gov/msp/divisions/ohsp/safety-programs/winter-driving/know-how-to-handle-winter-driving-emergencies"
+  ],
+  "variety": {
+   "hook_type": "second-person scene (your car, happening now)",
+   "structure": "pipe buried, rewind, street, x-ray cabin heater, trapped exhaust, gas in colour, driver POV symptoms, shovel, 10 min clock, window and bright cloth, loop",
+   "opening_shot": "low close-up of a tailpipe being buried by falling snow",
+   "palette": "storm grey-white + deep red car, amber accent",
+   "music": "none (voice only)",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera around, inside and out of the car",
+   "length_s": 26.6,
+   "cover_layout": "two centred lines bottom third over snow",
+   "delivery": "af_heart x1.1"
+  },
+  "opening_check": "PASS 62.3% / 59.7%",
+  "self_review": "One-take 3D, x-ray car, driver POV, shovel and flag build; no human figures, no synthesized sound. -13.8 LUFS. QA sheet checked. Gas colour is illustrative (labelled). Safety facts from search listings plus general guidance; pages not opened."
+ },
+ {
   "file": "2-boston-tea-mountain.mp4",
   "cover": "2-boston-tea-mountain.jpg",
   "slot": "true story",

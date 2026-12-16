@@ -294,6 +294,21 @@
       "length_s": 26.8,
       "cover_layout": "two centred lines top over ship and tea mound",
       "delivery": "af_heart x1.08"
+    },
+    {
+      "date": "2026-12-16",
+      "file": "1-snow-buries-your-car.mp4",
+      "title": "What Happens If Snow Buries Your Car",
+      "hook_type": "second-person scene (your car, happening now)",
+      "structure": "pipe buried, rewind, street, x-ray cabin heater, trapped exhaust, gas in colour, driver POV symptoms, shovel, 10 min clock, window and bright cloth, loop",
+      "opening_shot": "low close-up of a tailpipe being buried by falling snow",
+      "palette": "storm grey-white + deep red car, amber accent",
+      "music": "none (voice only)",
+      "captions": "white, amber keyword, y 1420",
+      "transitions": "one continuous camera around, inside and out of the car",
+      "length_s": 26.6,
+      "cover_layout": "two centred lines bottom third over snow",
+      "delivery": "af_heart x1.1"
     }
   ],
   "long": [
