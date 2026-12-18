@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2-nutcracker-flop-to-cash.mp4",
+  "cover": "2-nutcracker-flop-to-cash.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "The Flop That Now Pays Every Ballet's Bills",
+  "cover_text": "FLOP TO CASH",
+  "hook": "This wooden toy soldier pays every ballet's bills.",
+  "description": "The Nutcracker opened on Dec 18, 1892 and critics called it a flop. Then San Francisco staged the full show in 1944 and New York made it a holiday tradition. Today one production can bring in up to about 40% of a US ballet company's yearly ticket sales. Have you seen it live?\n#nutcracker #ballet #christmas #history #shorts",
+  "tags": [
+   "nutcracker",
+   "ballet",
+   "christmas history",
+   "tchaikovsky",
+   "holiday tradition",
+   "true story",
+   "1892"
+  ],
+  "source_tag": "Trend: Nutcracker season / Dec 18 premiere anniversary (search listings: Wikipedia The_Nutcracker, History News Network 'from a flop to a Christmas classic', WILL Illinois 'How The Nutcracker became a holiday tradition'); pages not opened",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Nutcracker",
+   "https://www.hnn.us/article/how-the-nutcracker-ballet-went-from-a-flop-to-a-ch",
+   "https://will.illinois.edu/clefnotes/entry/how-the-nutcracker-became-a-holiday-tradition"
+  ],
+  "variety": {
+   "hook_type": "physical object paying out (coins from a toy soldier's mouth)",
+   "structure": "coin stream, rewind, premiere board + FLOP stamp, marquee 1944, tree grows 1954, pie slice grows to 40%, back to the coin stream (loop)",
+   "opening_shot": "giant nutcracker chomping, coins streaming from its mouth",
+   "palette": "theatre red velvet + gold, warm spotlight",
+   "music": "none; a few soft CC0 effects (coins, stamp, register) under the voice",
+   "captions": "white, gold keyword, y 1420",
+   "transitions": "one continuous camera gliding between set pieces on one stage",
+   "length_s": 24.27,
+   "cover_layout": "two centred lines over the nutcracker's belt",
+   "delivery": "af_heart x1.08"
+  },
+  "opening_check": "PASS 56.7% / 48.9%",
+  "self_review": "One-take 3D on one stage; builds: poster+FLOP stamp, marquee bulbs, growing tree, pie slice to 40%. Script: every claim hedged ('can bring in about 40 percent'; the 40% figure is widely reported, not checked on a primary page). Facts from search listings only (pages not opened). No real people shown. No music, soft CC0 effects only. Chart overlay says 40% without 'up to'; narration carries the hedge."
+ }
+]
