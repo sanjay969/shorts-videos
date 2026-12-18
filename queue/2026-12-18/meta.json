@@ -1,5 +1,43 @@
 [
  {
+  "file": "1-no-sunrise-65-days.mp4",
+  "cover": "1-no-sunrise-65-days.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If the Sun Doesn't Rise for 65 Days",
+  "cover_text": "NO SUN",
+  "hook": "The sun dropped out of sight, and stayed down.",
+  "description": "In Utqiagvik, Alaska the sun sets for about 65 days every winter, from mid-November to around January 22. It is not pitch black: a dim blue twilight glows around noon. Your body clock drifts and sunlight stops making vitamin D, so locals use bright lamps and vitamin D. The winter solstice is Dec 21. Could you handle it?\n#whatif #polarnight #alaska #winter #shorts",
+  "tags": [
+   "what if",
+   "polar night",
+   "alaska",
+   "winter solstice",
+   "vitamin d",
+   "body clock",
+   "sun"
+  ],
+  "source_tag": "Trend: winter solstice Dec 21 and Christmas-week storms (weather.com 17 Dec Pacific Northwest storm, beinsure/AOL Christmas week storm listings); polar-night facts from plan/next-build.json (AccuWeather, Fox Weather, Time listings); pages not opened",
+  "sources": [
+   "https://weather.com/2026/12/17/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
+   "https://time.com/7177339"
+  ],
+  "variety": {
+   "hook_type": "huge sun sinking out of sight (physical event, no person)",
+   "structure": "sunset hook, rewind, sign + day counter 1-65, noon clock + blue twilight, body-clock + vitamin D vial drains, light lamp refills, dawn loop",
+   "opening_shot": "giant orange sun sinking behind a snowy street of stilted houses",
+   "palette": "arctic navy + snow white, one amber accent",
+   "music": "none; a few soft CC0 effects (clock, riser, switch) under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera gliding along the street to sign, clock, bench",
+   "length_s": 25.23,
+   "cover_layout": "one line NO SUN over the sunset",
+   "delivery": "af_heart x1.08"
+  },
+  "opening_check": "PASS 52.4% / 65.1%",
+  "self_review": "One-take 3D street; sign, noon clock, alarm clock, vitamin D vial, light lamp and pills build in view. No people. Twilight and 'about 65 days / about Jan 22' hedged; facts from the plan's listings, pages not opened. Lamp glow is a little hot on one frame. No music, soft CC0 effects only."
+ },
+ {
   "file": "2-nutcracker-flop-to-cash.mp4",
   "cover": "2-nutcracker-flop-to-cash.jpg",
   "slot": "true story",
