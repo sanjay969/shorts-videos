@@ -127,14 +127,14 @@
   {
    "hook_type": "price-tag statement (53 cents to mail this little girl)",
    "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
-   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53\u00a2 tag",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
    "palette": "kraft-paper tan + postal red + slate and snow blue",
    "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
    "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
    "captions": "dark ink on cream plate, red keyword, y 1390, slide",
    "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
    "length_s": 27.1,
-   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53\u00a2 price tag right",
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
    "delivery": "af_heart x1.1",
    "date": "2026-12-10",
    "file": "1-mailed-girl-53-cents.mp4",
@@ -253,7 +253,7 @@
   {
    "date": "2026-12-15",
    "file": "2-artemis-ii-fiery-fall.mp4",
-   "title": "How Artemis II Survived 5,000\u00b0F Fire",
+   "title": "How Artemis II Survived 5,000°F Fire",
    "hook_type": "capsule wrapped in fire (result first)",
    "structure": "fire hook, rewind, crew windows build, 5,000F counter, speed counter, heat shield builds, ablation, 3 parachutes build, splash, collar and boats, loop",
    "opening_shot": "white capsule falling in a fireball, shield glowing, camera orbiting low",
@@ -339,6 +339,21 @@
    "date": "2026-12-18",
    "file": "1-no-sunrise-65-days.mp4",
    "title": "What Happens If the Sun Doesn't Rise for 65 Days"
+  },
+  {
+   "hook_type": "object close-up with energy pulse (glowing silver trace on a circuit board)",
+   "structure": "hook on lit board, rewind, silver ingot, board, solar cell, switch contacts, pinch of silver, rack of billions, jewelry, return to board loop",
+   "opening_shot": "giant phone circuit board with a bright pulse racing along a silver trace",
+   "palette": "workshop brown + circuit green + cool cyan accent",
+   "music": "very quiet low drone bed (no melody) plus soft CC0 effects under the voice",
+   "captions": "white, cyan keyword, y 1420",
+   "transitions": "one continuous camera gliding along a workbench, builds in view",
+   "length_s": 22.6,
+   "cover_layout": "two lines SILVER / RUNS IT over the board, top",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-19",
+   "file": "2-silver-runs-your-phone.mp4",
+   "title": "Why Your Phone Runs on Silver"
   }
  ],
  "long": [

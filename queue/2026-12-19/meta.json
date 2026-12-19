@@ -1,0 +1,39 @@
+[
+ {
+  "file": "2-silver-runs-your-phone.mp4",
+  "cover": "2-silver-runs-your-phone.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "Why Your Phone Runs on Silver",
+  "cover_text": "SILVER RUNS IT",
+  "hook": "One thin silver line runs your phone.",
+  "description": "Silver carries electricity better than any other metal, so a pinch of it hides in phone circuit boards, on every solar cell and inside car switches and sensors. One device holds almost none, but billions of devices add up. Why does silver matter outside jewelry?\n#silver #electronics #solarpower #science #shorts",
+  "tags": [
+   "silver",
+   "best conductor",
+   "phone circuit board",
+   "solar panel",
+   "electronics",
+   "how it works"
+  ],
+  "source_tag": "Trend: 'silver price today' in Google's US Year in Search 2026 news list (ppc.land citing Parade, 9 Dec; fox5atlanta covers the same release). Facts (best electrical conductor; silver in electronics, solar cells, switches) are standard materials-science facts; no price, no prediction, no politics.",
+  "sources": [
+   "https://ppc.land/fifa-world-cup-tops-googles-2026-trending-searches-in-the-us/",
+   "https://www.fox5atlanta.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends"
+  ],
+  "variety": {
+   "hook_type": "object close-up with energy pulse (glowing silver trace on a circuit board)",
+   "structure": "hook on lit board, rewind, silver ingot, board, solar cell, switch contacts, pinch of silver, rack of billions, jewelry, return to board loop",
+   "opening_shot": "giant phone circuit board with a bright pulse racing along a silver trace",
+   "palette": "workshop brown + circuit green + cool cyan accent",
+   "music": "very quiet low drone bed (no melody) plus soft CC0 effects under the voice",
+   "captions": "white, cyan keyword, y 1420",
+   "transitions": "one continuous camera gliding along a workbench, builds in view",
+   "length_s": 22.6,
+   "cover_layout": "two lines SILVER / RUNS IT over the board, top",
+   "delivery": "af_heart x1.1"
+  },
+  "opening_check": "PASS 52.6% / 59.7%",
+  "self_review": "One-take bench: ingot, phone board, solar panel, switch contacts, rack of boards and ring build in view while the camera glides. No people, no prices or predictions. Weak spot: lower-third labels are small and the ingot stamp is hard to read; the glow on the board is a little soft."
+ }
+]
