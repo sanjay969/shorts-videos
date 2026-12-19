@@ -1,5 +1,44 @@
 [
  {
+  "file": "1-frozen-pipe-burst.mp4",
+  "cover": "1-frozen-pipe-burst.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If Your Pipes Freeze",
+  "cover_text": "PIPE BURST",
+  "hook": "A frozen pipe just split open.",
+  "description": "Freezing water grows about 9%. When ice plugs a pipe, pressure builds between the ice and a closed faucet until the pipe splits, often just past the ice. The mess shows up when the ice melts, and a tiny crack can leak hundreds of gallons a day. With a winter storm watch out, a slow drip can help keep water moving. Where is your main shutoff valve?\n#whatif #frozenpipes #winterstorm #homesafety #shorts",
+  "tags": [
+   "what if",
+   "frozen pipes",
+   "burst pipe",
+   "winter storm",
+   "home safety",
+   "plumbing"
+  ],
+  "source_tag": "Trend: 'winter storm watch' in Google's US Year in Search 2026 news list (ppc.land citing Parade, 9 Dec). Mechanism and drip tip: This Old House, HowStuffWorks, LiveScience, Maine EMA (search listings; pages not opened).",
+  "sources": [
+   "https://ppc.land/fifa-world-cup-tops-googles-2026-trending-searches-in-the-us/",
+   "https://www.thisoldhouse.com/plumbing/21133681/how-a-frozen-pipe-bursts",
+   "https://www.livescience.com/43408-why-do-freezing-pipes-burst.html",
+   "https://www.maine.gov/mema/maine-prepares/home-preparedness/preventing-thawing-frozen-pipes"
+  ],
+  "variety": {
+   "hook_type": "physical event (pipe splitting, water jet) with no person",
+   "structure": "burst hook, rewind, water-to-ice +9%, ice plug, closed faucet and pressure gauge, split, puddle, drip fix at sink, return to pipe loop",
+   "opening_shot": "copper pipe cutaway splitting with a jet of water and ice shards",
+   "palette": "cold basement grey-blue + copper, one warm orange accent",
+   "music": "very quiet low drone bed (no melody) plus soft CC0 effects under the voice",
+   "captions": "white, orange keyword, y 1420",
+   "transitions": "one continuous camera gliding along a basement pipe run",
+   "length_s": 24.07,
+   "cover_layout": "two lines PIPE / BURST top over the jet",
+   "delivery": "af_heart x1.1"
+  },
+  "opening_check": "PASS 23.0% / 23.1%",
+  "self_review": "One-take basement: frost, ice plug, gauge, crack, puddle and sink drip build in view. No people. Weak spots: the opening passes the check only just (23.0/23.1 vs min 22), the water jet reads a bit smoky, and the healed-pipe swap happens off-screen during the glide to the sink."
+ },
+ {
   "file": "2-silver-runs-your-phone.mp4",
   "cover": "2-silver-runs-your-phone.jpg",
   "slot": "true story",

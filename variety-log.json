@@ -354,6 +354,21 @@
    "date": "2026-12-19",
    "file": "2-silver-runs-your-phone.mp4",
    "title": "Why Your Phone Runs on Silver"
+  },
+  {
+   "hook_type": "physical event (pipe splitting, water jet) with no person",
+   "structure": "burst hook, rewind, water-to-ice +9%, ice plug, closed faucet and pressure gauge, split, puddle, drip fix at sink, return to pipe loop",
+   "opening_shot": "copper pipe cutaway splitting with a jet of water and ice shards",
+   "palette": "cold basement grey-blue + copper, one warm orange accent",
+   "music": "very quiet low drone bed (no melody) plus soft CC0 effects under the voice",
+   "captions": "white, orange keyword, y 1420",
+   "transitions": "one continuous camera gliding along a basement pipe run",
+   "length_s": 24.07,
+   "cover_layout": "two lines PIPE / BURST top over the jet",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-19",
+   "file": "1-frozen-pipe-burst.mp4",
+   "title": "What Happens If Your Pipes Freeze"
   }
  ],
  "long": [
