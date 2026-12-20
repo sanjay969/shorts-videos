@@ -381,6 +381,18 @@
 "date": "2026-12-20",
 "file": "2-why-today-is-shortest-day.mp4",
 "title": "Why Tomorrow Is the Shortest Day"
+},
+{
+"hook_type": "Earth rising over the Moon seen through a capsule window frame",
+"structure": "hook, rewind, spacecraft builds, lunar orbit burn, craters, Earth rises, viewfinder, orbit counter, burn home, splashdown label, loop",
+"opening_shot": "gray Moon horizon with blue Earth growing, window frame closing in",
+"palette": "black + moon gray + one blue",
+"music": "low real rumble + soft shimmer bed, ducked",
+"captions": "white, blue keyword",
+"length_s": 27.7,
+"date": "2026-12-20",
+"file": "1-apollo-8-christmas-eve.mp4",
+"title": "What If You Flew Around the Moon on Christmas Eve"
 }
 ],
 "long": [

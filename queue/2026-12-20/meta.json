@@ -1,5 +1,38 @@
 [
  {
+  "file": "1-apollo-8-christmas-eve.mp4",
+  "cover": "1-apollo-8-christmas-eve.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What If You Flew Around the Moon on Christmas Eve",
+  "cover_text": "EARTHRISE",
+  "hook": "Three men watched Earth rise over the Moon.",
+  "description": "What if you were aboard Apollo 8? It launched Dec. 21, 1968, and on Christmas Eve the crew (Frank Borman, Jim Lovell, Bill Anders) entered lunar orbit, the first humans to orbit another world. Anders took the Earthrise photo, and the crew read from Genesis in a broadcast home. They circled the Moon 10 times and splashed down in the Pacific on Dec. 27. Christmas Eve is the anniversary.\n#whatif #apollo8 #nasa #space #shorts",
+  "tags": [
+   "what if",
+   "apollo 8",
+   "earthrise",
+   "nasa",
+   "moon",
+   "space history"
+  ],
+  "source_tag": "Dated event: Apollo 8 anniversary (launch 21 Dec 1968, lunar orbit 24 Dec). Sources: NASA 'Apollo 8: Christmas at the Moon' and Smithsonian NASM Apollo 8 page (launch, crew, orbit date, 10 orbits, Anders Earthrise, Genesis, splashdown 27 Dec).",
+  "sources": [
+   "https://www.nasa.gov/missions/apollo/apollo-8-christmas-at-the-moon",
+   "https://airandspace.si.edu/explore/stories/apollo-missions/apollo-8"
+  ],
+  "variety": {
+   "hook_type": "Earth rising over the Moon seen through a capsule window frame",
+   "structure": "hook, rewind, spacecraft builds, lunar orbit burn, craters, Earth rises, viewfinder, orbit counter, burn home, splashdown label, loop",
+   "opening_shot": "gray Moon horizon with blue Earth growing, window frame closing in",
+   "palette": "black + moon gray + one blue",
+   "music": "low real rumble + soft shimmer bed, ducked",
+   "captions": "white, blue keyword",
+   "length_s": 27.7
+  },
+  "self_review": "One-take 3D, builds on narration. Opening check PASS 88.4/30.0 after one rebuild (first try 11.0 on 0.7-1.5 s). Weak: procedural Earth texture and low-poly spacecraft look toy-like; splashdown only a label, no Earth scene."
+ },
+ {
   "file": "2-why-today-is-shortest-day.mp4",
   "cover": "2-why-today-is-shortest-day.jpg",
   "slot": "explainer",
