@@ -1,37 +1,37 @@
 {
- "written_ist": "2026-12-16 09:15",
- "for_et_date": "2026-12-16",
- "note": "Run happened ~10:45 PM ET on 15 Dec (both 15 Dec Shorts live), so for_et_date = ET date of the next build.",
+ "written_ist": "2026-12-20 09:30",
+ "for_et_date": "2026-12-20",
+ "note": "Run at ~10:40 PM ET 19 Dec (both 19 Dec Shorts live), so for_et_date = ET upload date of the next build (built 3:43 PM IST 20 Dec).",
  "shorts": [
   {
    "file_slot": 1,
-   "slot": "series",
-   "topic": "Polar night in Utqiagvik, Alaska: sun set about 18-19 Nov 2026 and returns about 22-23 Jan 2027 (about 65 days); civil twilight still gives a few hours of dim blue light, so never say pitch black all day. Effects on a body: body clock drifts, vitamin D from sun stops, people use light boxes. Verify with AccuWeather / Fox Weather / Time (time.com/7177339).",
-   "title": "What Happens If the Sun Doesn't Rise for 65 Days",
-   "hook": "The sun went down and stayed down for weeks.",
-   "cover_text": "NO SUN",
-   "variety_hint": "Frame 1 = huge sun dropping under a snowy town; 0.7 s sky goes deep blue; 1.5 s close on a 'you' character's face by one lamp. Cold blue + one warm orange.",
-   "why": "Body what-if, winter solstice 21 Dec."
+   "slot": "what-if",
+   "topic": "Two small magnets swallowed (toy magnets): they attract through intestine walls, pinching tissue, can cause holes and need surgery; ER warnings about kids, high-powered magnets banned/recalled in the US. Verify with CPSC / NASPGHAN / Mayo. No gore; end with safety line: keep magnets away from kids, go to ER if swallowed.",
+   "title": "What Happens If You Swallow 2 Magnets",
+   "hook": "Two tiny magnets found each other inside him.",
+   "cover_text": "2 MAGNETS",
+   "variety_hint": "Frame 1 = two shiny balls floating toward each other inside a glowing see-through body outline; 0.7 s they snap together; 1.5 s a thin wall pinches between them. Dark teal + one warm red pinch point.",
+   "why": "Body what-if (best retention class, 12 Dec 75%); everyday safety angle for holiday toys."
   },
   {
    "file_slot": 2,
-   "slot": "what-if",
-   "topic": "Boston Tea Party, 16 Dec 1773: 342 chests, about 46 tons; low tide let tea pile up above the water; men rowed out next morning to push it under. Verify with NPS 'Boston Tea Party in Real Time' and history.com 16 Dec. Do not state the coat-stuffing story unless a source confirms it.",
-   "title": "What Happens If You Dump 46 Tons of Tea in a Harbor",
-   "hook": "The tea piled so high it poked out.",
-   "cover_text": "TEA MOUNTAIN",
-   "variety_hint": "Frame 1 = giant mound of tea rising out of dark water beside a ship; 0.7 s a chest smashes on it; 1.5 s water turns brown. Night navy + tea brown + lantern yellow.",
-   "why": "Posts on the exact anniversary; history told as a what-if (slot 2 alternation)."
+   "slot": "series",
+   "topic": "Apollo 8: launched 21 Dec 1968, first crew to orbit the Moon 24 Dec, Earthrise photo, Christmas Eve Genesis reading. Verify with NASA. Tell as a what-if (what if you were the first to see Earth rise).",
+   "title": "What Happens If You Fly Around the Moon on Christmas Eve",
+   "hook": "Three men watched Earth rise over the Moon.",
+   "cover_text": "EARTHRISE",
+   "variety_hint": "Frame 1 = giant gray Moon surface with a small blue Earth cracking over the horizon; 0.7 s capsule window frame slides in; 1.5 s Earth grows. Black + gray + one blue.",
+   "why": "Anniversary week (launch 21 Dec); physical huge first frame."
   }
  ],
  "fix_rules": [
   "2 Shorts per day; long videos paused.",
-  "Style: follow Sanjay's latest word (test said deep-dive / tall-tale; 14-15 Dec used one-frame). Set meta.json 'style' to what is actually used.",
+  "Style: one-frame has been used since 14 Dec; Deep Dive vs Tall Tale test only ran 12-13 Dec (n=2 each, not decidable). Set meta.json 'style' to what is actually used; Sanjay to say if the test should resume.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
-  "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS.",
-  "'You' character with stakes; filled frame.",
+  "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS (do not lower it).",
+  "Every question the script raises is answered in the last line; end with one-line reason to follow.",
   "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
   "Write meta.json with 'style' before or with the MP4s; without it nothing uploads.",
-  "Sound (Sanjay, 16 Dec: effects sound unprofessional): no synthesized sfx (boom, click, chime, thunk, glass, boing, pop, ding, whoosh) and no sine-wave melody. Voice first; only real recorded CC0 sounds if a licensed source is available, otherwise voice with no effects."
+  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain on key moments, under the voice."
  ]
 }
