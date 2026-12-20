@@ -1,5 +1,7 @@
 # Insights - 2026-12-20 (Sun) run, ET Sat 19 Dec ~10:40 PM
 
+**Sanjay's call (20 Dec): one-frame explainer only, style test closed; views not coming, so every Short is tied to a news/dated event in the next 7 days.** Plan for 20 Dec: solstice explainer + Apollo 8 Earthrise. Ideas 2, 3, 7 below are the dated ones (21-25 Dec). Last news search returned no usable headlines, so no breaking-news claim is made.
+
 Stats: API 03:39 UTC 20 Dec (fresh re-run, success, no errors). vidIQ not used. Analytics API lags ~3 days (daily rows end 17 Dec).
 
 ## Channel

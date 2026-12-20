@@ -1,37 +1,39 @@
 {
- "written_ist": "2026-12-20 09:30",
+ "written_ist": "2026-12-20 10:00",
  "for_et_date": "2026-12-20",
  "note": "Run at ~10:40 PM ET 19 Dec (both 19 Dec Shorts live), so for_et_date = ET upload date of the next build (built 3:43 PM IST 20 Dec).",
  "shorts": [
   {
    "file_slot": 1,
-   "slot": "what-if",
-   "topic": "Two small magnets swallowed (toy magnets): they attract through intestine walls, pinching tissue, can cause holes and need surgery; ER warnings about kids, high-powered magnets banned/recalled in the US. Verify with CPSC / NASPGHAN / Mayo. No gore; end with safety line: keep magnets away from kids, go to ER if swallowed.",
-   "title": "What Happens If You Swallow 2 Magnets",
-   "hook": "Two tiny magnets found each other inside him.",
-   "cover_text": "2 MAGNETS",
-   "variety_hint": "Frame 1 = two shiny balls floating toward each other inside a glowing see-through body outline; 0.7 s they snap together; 1.5 s a thin wall pinches between them. Dark teal + one warm red pinch point.",
-   "why": "Body what-if (best retention class, 12 Dec 75%); everyday safety angle for holiday toys."
+   "slot": "explainer",
+   "topic": "Winter solstice Mon 21 Dec 2026: shortest day in the Northern Hemisphere; Earth's tilt (23.4 deg) not distance; sun at lowest arc; earliest sunsets come BEFORE the solstice and latest sunrises AFTER (so shortest day is not earliest sunset). Verify with NASA / EarthSky / Space.com. Explainer, one-frame style.",
+   "title": "Why Today Is the Shortest Day of the Year",
+   "hook": "The sun is barely climbing over the horizon today.",
+   "cover_text": "SHORTEST DAY",
+   "variety_hint": "Frame 1 = a low orange sun skimming a snowy horizon, huge; 0.7 s sun arc line draws across the sky; 1.5 s the arc jumps higher (summer) for contrast. Cold blue + one orange.",
+   "why": "News/date hook: solstice 21 Dec (Google 'winter solstice' search spike); explainer that answers one question (tilt, not distance). Magnets idea moves to backup."
   },
   {
    "file_slot": 2,
-   "slot": "series",
+   "slot": "explainer",
    "topic": "Apollo 8: launched 21 Dec 1968, first crew to orbit the Moon 24 Dec, Earthrise photo, Christmas Eve Genesis reading. Verify with NASA. Tell as a what-if (what if you were the first to see Earth rise).",
    "title": "What Happens If You Fly Around the Moon on Christmas Eve",
    "hook": "Three men watched Earth rise over the Moon.",
    "cover_text": "EARTHRISE",
    "variety_hint": "Frame 1 = giant gray Moon surface with a small blue Earth cracking over the horizon; 0.7 s capsule window frame slides in; 1.5 s Earth grows. Black + gray + one blue.",
-   "why": "Anniversary week (launch 21 Dec); physical huge first frame."
+   "why": "News/date hook: Apollo 8 launched 21 Dec 1968, Earthrise 24 Dec; one-frame explainer with a clear payoff."
   }
  ],
  "fix_rules": [
   "2 Shorts per day; long videos paused.",
-  "Style: one-frame has been used since 14 Dec; Deep Dive vs Tall Tale test only ran 12-13 Dec (n=2 each, not decidable). Set meta.json 'style' to what is actually used; Sanjay to say if the test should resume.",
+  "Style: ONE-FRAME ONLY (Sanjay 20 Dec). Deep Dive / Tall Tale test closed. Set meta.json 'style' to 'one-frame'.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
   "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS (do not lower it).",
   "Every question the script raises is answered in the last line; end with one-line reason to follow.",
   "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
   "Write meta.json with 'style' before or with the MP4s; without it nothing uploads.",
-  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain on key moments, under the voice."
- ]
+  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain on key moments, under the voice.",
+  "News rule (Sanjay 20 Dec): every Short is tied to a news item or dated event in the next 7 days (solstice 21 Dec, Apollo 8 24 Dec, NORAD Santa 24 Dec, Christmas truce 25 Dec, New Year's Eve); verify the fact on a source and put the date in the description. Explainer = answer one question in 25 s."
+ ],
+ "owner_decision": "Sanjay 20 Dec: one-frame explainer style only (style test closed); views are not coming, so tie topics to news / dated events of the next 7 days."
 }
