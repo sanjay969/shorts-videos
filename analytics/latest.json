@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-20T03:39:34.718498Z",
+ "generated_utc": "2026-12-20T08:18:39.775081Z",
  "errors": [],
  "channel": {
-  "viewCount": "66088",
-  "subscriberCount": "69",
+  "viewCount": "66112",
+  "subscriberCount": "70",
   "hiddenSubscriberCount": false,
   "videoCount": "74"
  },
@@ -13,8 +13,8 @@
    "title": "Why Your Phone Runs on Silver",
    "published": "2026-12-20T00:33:54Z",
    "duration": "PT23S",
-   "views": 383,
-   "likes": 11,
+   "views": 661,
+   "likes": 15,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -25,7 +25,7 @@
    "title": "What Happens If Your Pipes Freeze",
    "published": "2026-12-19T23:02:29Z",
    "duration": "PT25S",
-   "views": 436,
+   "views": 785,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -37,7 +37,7 @@
    "title": "The Flop That Now Pays Every Ballet's Bills",
    "published": "2026-12-19T00:33:06Z",
    "duration": "PT25S",
-   "views": 808,
+   "views": 809,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -50,7 +50,7 @@
    "published": "2026-12-18T23:02:36Z",
    "duration": "PT26S",
    "views": 867,
-   "likes": 10,
+   "likes": 11,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -1739,7 +1739,7 @@
   "rows": [
    [
     "SHORTS",
-    7346
+    7343
    ],
    [
     "YT_SEARCH",
@@ -2263,14 +2263,6 @@
    "author": "@FloffyFalcon",
    "text": "\u00c6",
    "published": "2026-11-19T11:29:06Z",
-   "replies": 1
-  },
-  {
-   "thread_id": "Ugy9kJZXoGhvkNRh7OJ4AaABAg",
-   "video_id": "SVXTnDzmIkk",
-   "author": "@jwvuw",
-   "text": "\ud83d\ude2d no I love my idol",
-   "published": "2026-11-15T17:59:11Z",
    "replies": 1
   },
   {
