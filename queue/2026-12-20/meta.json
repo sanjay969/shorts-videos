@@ -1,0 +1,35 @@
+[
+ {
+  "file": "2-why-today-is-shortest-day.mp4",
+  "cover": "2-why-today-is-shortest-day.jpg",
+  "slot": "explainer",
+  "style": "one-frame",
+  "title": "Why Tomorrow Is the Shortest Day",
+  "cover_text": "SHORTEST DAY",
+  "hook": "The sun is barely climbing over the horizon today.",
+  "description": "The winter solstice is Monday, Dec. 21, 2026 at 3:50 p.m. EST. It is not about distance: Earth is closest to the sun in January. It is Earth's tilt, which gives the Northern Hemisphere its lowest sun arc of the year. Twist: the earliest sunsets came around Dec. 7 (near 40 N) and the latest sunrises come in early January. After the solstice, days start getting longer.\n#winter #solstice #space #science #shorts",
+  "tags": [
+   "winter solstice",
+   "shortest day of the year",
+   "earth tilt",
+   "sunset",
+   "space facts",
+   "science"
+  ],
+  "source_tag": "Trend: winter solstice (Dec 21, 2026). Sources: FOX 5 NY (solstice 3:50 pm EST, lowest sun arc) and EarthSky (20:50 UTC, perihelion in January, earliest sunset ~Dec 7-8, latest sunrise early Jan). Tilt value 23.4 deg is the standard figure (not on those two pages).",
+  "sources": [
+   "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives",
+   "https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/"
+  ],
+  "variety": {
+   "hook_type": "huge low sun on snowy horizon, arc draws, rewind",
+   "structure": "hook, rewind, sign post builds, globe+sun diagram builds, tilt, long-shadow pole, timeline flags, loop",
+   "opening_shot": "giant low sun behind pines with glowing arc, then camera swings up to a pale summer arc",
+   "palette": "cold blue dusk + one orange",
+   "music": "low real rumble + soft shimmer bed, ducked",
+   "captions": "white Inter-style, amber keyword",
+   "length_s": 24.9
+  },
+  "self_review": "One continuous 3D take, moving camera, builds on narration. Opening check PASS 78.6/92.7. Weak: toy-like low-poly trees and snow, flat Earth texture; background music is a sampled rumble bed, not a melody. Tilt 23.4 deg not in the two sources read."
+ }
+]
