@@ -1,20 +1,44 @@
 {
- "generated_utc": "2026-12-19T07:59:58.618072Z",
+ "generated_utc": "2026-12-20T03:39:34.718498Z",
  "errors": [],
  "channel": {
-  "viewCount": "64410",
+  "viewCount": "66088",
   "subscriberCount": "69",
   "hiddenSubscriberCount": false,
-  "videoCount": "72"
+  "videoCount": "74"
  },
  "videos_public": [
+  {
+   "id": "k14jzkc8KDc",
+   "title": "Why Your Phone Runs on Silver",
+   "published": "2026-12-20T00:33:54Z",
+   "duration": "PT23S",
+   "views": 383,
+   "likes": 11,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
+  {
+   "id": "jvAuBN-WSzw",
+   "title": "What Happens If Your Pipes Freeze",
+   "published": "2026-12-19T23:02:29Z",
+   "duration": "PT25S",
+   "views": 436,
+   "likes": 9,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
   {
    "id": "G6ihvSW6lyk",
    "title": "The Flop That Now Pays Every Ballet's Bills",
    "published": "2026-12-19T00:33:06Z",
    "duration": "PT25S",
-   "views": 787,
-   "likes": 7,
+   "views": 808,
+   "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -25,7 +49,7 @@
    "title": "What Happens If the Sun Doesn't Rise for 65 Days",
    "published": "2026-12-18T23:02:36Z",
    "duration": "PT26S",
-   "views": 843,
+   "views": 867,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -49,7 +73,7 @@
    "title": "What Happens If Snow Buries Your Car",
    "published": "2026-12-16T23:02:25Z",
    "duration": "PT27S",
-   "views": 996,
+   "views": 994,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
@@ -61,7 +85,7 @@
    "title": "How Artemis II Survived 5,000\u00b0F Fire",
    "published": "2026-12-16T00:32:50Z",
    "duration": "PT28S",
-   "views": 1051,
+   "views": 1052,
    "likes": 19,
    "comments": 0,
    "privacy": "public",
@@ -73,7 +97,7 @@
    "title": "What Happens If 70,000 Fans Jump at Once",
    "published": "2026-12-15T23:01:15Z",
    "duration": "PT29S",
-   "views": 1030,
+   "views": 1047,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -121,7 +145,7 @@
    "title": "What Happens If You Breathe Moon Dust",
    "published": "2026-12-13T23:02:45Z",
    "duration": "PT28S",
-   "views": 1120,
+   "views": 1124,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -217,7 +241,7 @@
    "title": "What Happens If a Rod Goes Through Your Head",
    "published": "2026-12-07T23:02:45Z",
    "duration": "PT27S",
-   "views": 982,
+   "views": 983,
    "likes": 17,
    "comments": 0,
    "privacy": "public",
@@ -229,7 +253,7 @@
    "title": "2 Pilots Fought Pearl Harbor in Party Clothes",
    "published": "2026-12-06T23:01:58Z",
    "duration": "PT27S",
-   "views": 958,
+   "views": 959,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -583,30 +607,6 @@
    "privacy": "public",
    "upload_status": "processed",
    "reject_reason": null
-  },
-  {
-   "id": "-wP4No1l0wc",
-   "title": "A Crying Kid Started the Turkey Pardon",
-   "published": "2026-11-26T00:00:57Z",
-   "duration": "PT25S",
-   "views": 928,
-   "likes": 15,
-   "comments": 0,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
-  },
-  {
-   "id": "SecdUa-ai6Y",
-   "title": "What Really Happened to the Lost Colony of Roanoke?",
-   "published": "2026-11-25T05:56:31Z",
-   "duration": "PT9M38S",
-   "views": 5,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
   }
  ],
  "by_video_7d": {
@@ -625,11 +625,11 @@
   "rows": [
    [
     "VQnv7FZXeTc",
-    1114,
-    628,
-    207,
+    1117,
+    630,
+    208,
     18,
-    64.74,
+    64.66,
     0,
     16,
     0,
@@ -649,31 +649,19 @@
    ],
    [
     "HChLvD71Y9o",
-    1048,
-    567,
+    1056,
+    568,
     218,
     20,
-    72.43,
+    72.34,
     0,
     19,
-    0,
-    0
-   ],
-   [
-    "6MDYXcHxWVI",
-    1040,
-    590,
-    209,
-    19,
-    75.52,
-    1,
-    22,
     0,
     0
    ],
    [
     "kJy5Nk4zgOw",
-    1034,
+    1036,
     531,
     173,
     17,
@@ -685,25 +673,13 @@
    ],
    [
     "bVMS2md7Dfw",
-    1004,
-    543,
-    263,
+    1018,
+    552,
+    267,
     26,
-    90.78,
+    90.72,
     2,
     6,
-    0,
-    0
-   ],
-   [
-    "lXYcT09BBbI",
-    997,
-    446,
-    153,
-    15,
-    65.55,
-    1,
-    8,
     0,
     0
    ],
@@ -721,59 +697,71 @@
    ],
    [
     "0zNpmGZwtIs",
-    936,
-    529,
-    176,
+    959,
+    544,
+    180,
     17,
-    64.43,
+    64.07,
     1,
     7,
     0,
     0
    ],
    [
-    "u-MZpwTc51o",
-    71,
+    "lXYcT09BBbI",
+    156,
+    61,
+    24,
     21,
-    10,
+    88.7,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    "6MDYXcHxWVI",
+    132,
+    84,
     27,
-    101.03,
-    0,
+    18,
+    70.71,
     1,
-    0,
-    0
-   ],
-   [
-    "aytD-RFkm5c",
-    59,
-    43,
-    11,
-    15,
-    55.99000000000001,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
-    "baDBRI6osvw",
-    12,
     5,
-    2,
-    30,
-    109.88,
     0,
+    0
+   ],
+   [
+    "u-MZpwTc51o",
+    97,
+    27,
+    12,
+    23,
+    87.01,
     0,
+    1,
     0,
     0
    ],
    [
     "8yGAqLYjYPI",
-    6,
-    2,
+    5,
+    1,
     9,
-    273,
-    1011.67,
+    541,
+    2005.93,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "baDBRI6osvw",
+    4,
+    2,
+    0,
+    19,
+    68.62,
     0,
     0,
     0,
@@ -786,42 +774,6 @@
     0,
     27,
     98.57,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "K23NTWkeYSk",
-    2,
-    1,
-    0,
-    25,
-    93.74,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "Qy_Yd8AgIHA",
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "lfyNQvCDPT0",
-    2,
-    1,
-    0,
-    20,
-    74.63,
     0,
     0,
     0,
@@ -888,6 +840,18 @@
     0
    ],
    [
+    "K23NTWkeYSk",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
     "NJcYyoaXbUI",
     1,
     1,
@@ -900,12 +864,12 @@
     0
    ],
    [
-    "ObUXq52xsds",
-    1,
+    "Qy_Yd8AgIHA",
     1,
     0,
-    12,
-    23.27,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -918,30 +882,6 @@
     0,
     4,
     15.960000000000003,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "UqKZDOkpLx0",
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "VRKBvkMlwn0",
-    1,
-    1,
-    0,
-    16,
-    60.85,
     0,
     0,
     0,
@@ -990,18 +930,6 @@
     0,
     20,
     34.41,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "y1G5DlpuqOw",
-    1,
-    1,
-    0,
-    1,
-    4.17,
     0,
     0,
     0,
@@ -1072,18 +1000,6 @@
     0
    ],
    [
-    "3pqEJ8mLsiA",
-    1377,
-    790,
-    467,
-    33,
-    55.61000000000001,
-    0,
-    31,
-    0,
-    0
-   ],
-   [
     "c5kuP38fqKU",
     1376,
     801,
@@ -1130,18 +1046,6 @@
     15,
     0,
     1
-   ],
-   [
-    "VSx7Sw84KV4",
-    1238,
-    648,
-    477,
-    38,
-    64.25,
-    2,
-    28,
-    0,
-    0
    ],
    [
     "lfyNQvCDPT0",
@@ -1205,11 +1109,11 @@
    ],
    [
     "VQnv7FZXeTc",
-    1114,
-    628,
-    207,
+    1117,
+    630,
+    208,
     18,
-    64.74,
+    64.66,
     0,
     16,
     0,
@@ -1240,6 +1144,18 @@
     0
    ],
    [
+    "HChLvD71Y9o",
+    1056,
+    568,
+    218,
+    20,
+    72.34,
+    0,
+    19,
+    0,
+    0
+   ],
+   [
     "VRKBvkMlwn0",
     1051,
     553,
@@ -1248,18 +1164,6 @@
     67.54,
     0,
     16,
-    0,
-    0
-   ],
-   [
-    "HChLvD71Y9o",
-    1048,
-    567,
-    218,
-    20,
-    72.43,
-    0,
-    19,
     0,
     0
    ],
@@ -1289,7 +1193,7 @@
    ],
    [
     "kJy5Nk4zgOw",
-    1034,
+    1036,
     531,
     173,
     17,
@@ -1324,6 +1228,18 @@
     2
    ],
    [
+    "bVMS2md7Dfw",
+    1018,
+    552,
+    267,
+    26,
+    90.72,
+    2,
+    6,
+    0,
+    0
+   ],
+   [
     "f8w64YmA2KA",
     1015,
     511,
@@ -1344,18 +1260,6 @@
     60.51,
     3,
     15,
-    0,
-    0
-   ],
-   [
-    "bVMS2md7Dfw",
-    1004,
-    543,
-    263,
-    26,
-    90.78,
-    2,
-    6,
     0,
     0
    ],
@@ -1384,6 +1288,18 @@
     2
    ],
    [
+    "lXYcT09BBbI",
+    998,
+    446,
+    153,
+    15,
+    65.55,
+    1,
+    8,
+    0,
+    0
+   ],
+   [
     "baDBRI6osvw",
     997,
     503,
@@ -1392,18 +1308,6 @@
     60.43999999999999,
     0,
     18,
-    0,
-    0
-   ],
-   [
-    "lXYcT09BBbI",
-    997,
-    446,
-    153,
-    15,
-    65.55,
-    1,
-    8,
     0,
     0
    ],
@@ -1480,6 +1384,18 @@
     1
    ],
    [
+    "0zNpmGZwtIs",
+    959,
+    544,
+    180,
+    17,
+    64.07,
+    1,
+    7,
+    0,
+    0
+   ],
+   [
     "NJcYyoaXbUI",
     958,
     382,
@@ -1500,18 +1416,6 @@
     50.6,
     0,
     12,
-    0,
-    0
-   ],
-   [
-    "0zNpmGZwtIs",
-    936,
-    529,
-    176,
-    17,
-    64.43,
-    1,
-    7,
     0,
     0
    ],
@@ -1588,12 +1492,36 @@
     0
    ],
    [
+    "VSx7Sw84KV4",
+    182,
+    99,
+    79,
+    44,
+    73.99,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    "u-MZpwTc51o",
+    97,
+    27,
+    12,
+    23,
+    87.01,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
     "ObUXq52xsds",
-    137,
-    75,
-    52,
-    32,
-    59.260000000000005,
+    93,
+    53,
+    33,
+    31,
+    56.95,
     0,
     2,
     0,
@@ -1601,37 +1529,37 @@
    ],
    [
     "ijnKYbVsMAE",
-    98,
-    53,
-    25,
+    90,
+    47,
+    22,
     23,
-    42.33,
+    41.73,
     0,
-    2,
-    0,
-    0
-   ],
-   [
-    "aVBDJT-Bqxw",
-    72,
-    44,
-    24,
-    31,
-    50.67,
-    0,
-    2,
+    3,
     0,
     0
    ],
    [
-    "u-MZpwTc51o",
-    71,
-    21,
-    10,
-    27,
-    101.03,
+    "w_bAL64-n8M",
+    29,
+    15,
+    8,
+    32,
+    53.31,
     0,
-    1,
+    0,
+    0,
+    0
+   ],
+   [
+    "3pqEJ8mLsiA",
+    26,
+    16,
+    5,
+    20,
+    34.47,
+    0,
+    -1,
     0,
     0
    ]
@@ -1645,12 +1573,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-11-21",
-    2628,
-    2,
-    1
-   ],
    [
     "2026-11-22",
     2964,
@@ -1791,7 +1713,7 @@
    ],
    [
     "2026-12-15",
-    2207,
+    2197,
     2,
     0
    ],
@@ -1799,6 +1721,12 @@
     "2026-12-16",
     1107,
     1,
+    0
+   ],
+   [
+    "2026-12-17",
+    77,
+    0,
     0
    ]
   ]
@@ -1811,27 +1739,23 @@
   "rows": [
    [
     "SHORTS",
-    9071
+    7346
    ],
    [
     "YT_SEARCH",
-    268
+    256
    ],
    [
     "YT_OTHER_PAGE",
-    28
+    18
    ],
    [
     "YT_CHANNEL",
-    14
+    13
    ],
    [
     "EXT_URL",
     4
-   ],
-   [
-    "PLAYLIST",
-    2
    ],
    [
     "NO_LINK_OTHER",
@@ -1839,6 +1763,10 @@
    ],
    [
     "SUBSCRIBER",
+    1
+   ],
+   [
+    "PLAYLIST",
     1
    ]
   ]
@@ -1851,31 +1779,27 @@
   "rows": [
    [
     "US",
-    7879
+    6526
    ],
    [
     "PH",
-    385
+    259
    ],
    [
     "IN",
-    272
+    195
    ],
    [
     "AU",
-    65
-   ],
-   [
-    "CA",
-    53
+    46
    ],
    [
     "ID",
     32
    ],
    [
-    "GB",
-    22
+    "CA",
+    24
    ]
   ]
  },
@@ -1887,23 +1811,23 @@
   "rows": [
    [
     "US",
-    36345
+    34424
    ],
    [
     "PH",
-    2614
+    2540
    ],
    [
     "IN",
-    2378
-   ],
-   [
-    "GB",
-    716
+    2203
    ],
    [
     "CA",
-    709
+    693
+   ],
+   [
+    "GB",
+    651
    ],
    [
     "AU",
@@ -1911,7 +1835,7 @@
    ],
    [
     "ID",
-    456
+    426
    ],
    [
     "MY",
@@ -1923,7 +1847,7 @@
    ],
    [
     "DE",
-    116
+    99
    ]
   ]
  },
@@ -2086,30 +2010,6 @@
    ]
   ]
  },
- "long_traffic_SecdUa-ai6Y": {
-  "cols": [
-   "insightTrafficSourceType",
-   "views",
-   "estimatedMinutesWatched"
-  ],
-  "rows": [
-   [
-    "YT_CHANNEL",
-    3,
-    0
-   ],
-   [
-    "SUBSCRIBER",
-    2,
-    1
-   ],
-   [
-    "NO_LINK_OTHER",
-    0,
-    0
-   ]
-  ]
- },
  "retention_by_age_gender_7d": {
   "cols": [
    "ageGroup",
@@ -2125,32 +2025,27 @@
    [
     "age13-17",
     "male",
-    24.5
-   ],
-   [
-    "age18-24",
-    "female",
-    0.6
+    25.6
    ],
    [
     "age18-24",
     "male",
-    6.2
+    5.4
    ],
    [
     "age25-34",
     "female",
-    9.7
+    9.9
    ],
    [
     "age25-34",
     "male",
-    13
+    12.4
    ],
    [
     "age35-44",
     "female",
-    14.8
+    15.1
    ],
    [
     "age35-44",
@@ -2165,7 +2060,7 @@
    [
     "age45-54",
     "male",
-    5.2
+    5.6
    ]
   ]
  },
