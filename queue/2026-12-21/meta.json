@@ -1,0 +1,38 @@
+[
+ {
+  "file": "2-norad-santa-tracker.mp4",
+  "cover": "2-norad-santa-tracker.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "A Misprint Made NORAD Track Santa",
+  "cover_text": "WRONG NUMBER",
+  "hook": "A red phone rings on a military desk.",
+  "description": "A wrong number in a 1955 store ad sent kids' calls to a military desk. The colonel who answered played along, and NORAD took over Santa tracking in 1958. NORAD Tracks Santa starts again on Christmas Eve, Dec. 24. Did you ever call Santa as a kid?\n#christmas #norad #santa #history #shorts",
+  "tags": [
+   "norad tracks santa",
+   "santa tracker",
+   "christmas history",
+   "wrong number",
+   "1955 sears ad",
+   "christmas eve",
+   "true story"
+  ],
+  "source_tag": "Dated event: NORAD Tracks Santa, Christmas Eve 24 Dec 2026 (seasonal trend). Facts from ABC7 explainer 'Oops, wrong number! The real story behind NORAD's Santa tracker' (1955 misprint, Col. Harry Shoup, glass map, 1958). Only one outlet fetched in this run; NORAD's own history page would not render.",
+  "sources": [
+   "https://abc7.com/story-behind-norad-santa-tracker-christmas-explainer-military-radar/448262/"
+  ],
+  "variety": {
+   "hook_type": "physical object (red phone ringing hard on a desk)",
+   "structure": "ringing phone hook, rewind, child call, newspaper ad builds + WRONG NUMBER stamp, nameplate and cap build, row of phones builds, sleigh crosses glass map, NORAD plaque + stamp, phones ring, receiver lifts, loop to ringing phone",
+   "opening_shot": "giant red rotary phone shaking and ringing in a dark command room",
+   "palette": "command-room green + one red",
+   "music": "very quiet real bass rumble bed, a few soft CC0 effects, ringing phone",
+   "captions": "white, red keyword",
+   "transitions": "single continuous camera, build-and-move-on",
+   "length_s": 26.3,
+   "cover_layout": "two-line WRONG / NUMBER top, phone below",
+   "delivery": "energetic af_heart, 1.1 speed"
+  },
+  "self_review": "One-take 3D, 7 build beats, moving camera throughout. Opening check PASS 70.7/65.0. Weak: phone and desk look slightly toy-like, sleigh small on the map, plaque text mixes NORAD and Continental Air Defense labels, facts rest on one fetched outlet."
+ }
+]
