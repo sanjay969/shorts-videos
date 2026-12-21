@@ -408,6 +408,21 @@
    "date": "2026-12-21",
    "file": "2-norad-santa-tracker.mp4",
    "title": "A Misprint Made NORAD Track Santa"
+  },
+  {
+   "hook_type": "physical event (car sliding sideways on a glossy bridge deck)",
+   "structure": "slide hook, rewind, glossy deck label, cold arrows above and below deck, ground-heat cutaway, storm clouds and 35-states counter, brake slide, steer chevrons, slow crossing, loop to slide",
+   "opening_shot": "silver car sliding sideways with ice spray on a dark glossy bridge at dusk",
+   "palette": "dusk navy + sodium orange sky + one ice cyan",
+   "music": "very quiet real bass rumble bed, a few soft CC0 effects",
+   "captions": "white, cyan keyword",
+   "transitions": "single continuous camera following the car, build-and-move-on",
+   "length_s": 25.9,
+   "cover_layout": "BLACK / ICE two lines top, car below",
+   "delivery": "energetic af_heart, 1.1 speed",
+   "date": "2026-12-21",
+   "file": "1-black-ice-bridge.mp4",
+   "title": "What Happens If You Hit Black Ice on a Bridge"
   }
  ],
  "long": [

@@ -1,5 +1,44 @@
 [
  {
+  "file": "1-black-ice-bridge.mp4",
+  "cover": "1-black-ice-bridge.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Hit Black Ice on a Bridge",
+  "cover_text": "BLACK ICE",
+  "hook": "A car slides sideways across a wet-looking bridge.",
+  "description": "What happens if your car hits black ice on a bridge? Bridges freeze first because cold air hits them from above and below, while a road gets warmth from the ground. A Christmas-week storm is forecast to disrupt travel across 35 states starting Dec. 22. If you slide: don't slam the brakes, lift off the gas and steer where you want to go. Have you ever slid on a bridge?\n#whatif #blackice #wintersafety #driving #shorts",
+  "tags": [
+   "what if",
+   "black ice",
+   "bridge ice",
+   "winter driving",
+   "icy roads",
+   "christmas storm",
+   "driving safety"
+  ],
+  "source_tag": "Trend: Christmas-week storm forecast to disrupt travel in 35 states from Dec 22 (Fox Weather, updated 18 Dec; AccuWeather Christmas forecast). Facts: ODOT 'Winter Be Ready: Ice', The Hartford 'Black Ice', AccuWeather 'Why bridges freeze before roads' (bridges lose heat to air above and below, no ground heat, don't brake, steer where you want to go).",
+  "sources": [
+   "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow",
+   "https://www.accuweather.com/en/accuweather-ready/why-bridges-freeze-before-roads/687262",
+   "https://www.oregon.gov/odot/Pages/Winter-Be-Ready-Ice.aspx",
+   "https://www.thehartford.com/insights-center/auto/black-ice"
+  ],
+  "variety": {
+   "hook_type": "physical event (car sliding sideways on a glossy bridge deck)",
+   "structure": "slide hook, rewind, glossy deck label, cold arrows above and below deck, ground-heat cutaway, storm clouds and 35-states counter, brake slide, steer chevrons, slow crossing, loop to slide",
+   "opening_shot": "silver car sliding sideways with ice spray on a dark glossy bridge at dusk",
+   "palette": "dusk navy + sodium orange sky + one ice cyan",
+   "music": "very quiet real bass rumble bed, a few soft CC0 effects",
+   "captions": "white, cyan keyword",
+   "transitions": "single continuous camera following the car, build-and-move-on",
+   "length_s": 25.9,
+   "cover_layout": "BLACK / ICE two lines top, car below",
+   "delivery": "energetic af_heart, 1.1 speed"
+  },
+  "self_review": "One-take 3D, car path simulated, labels and arrows build on narration. Opening check PASS 76.3/71.5. Weak: car is a simple low-poly sedan, snowy land reads very white, glossy deck is only subtly different from asphalt, hook car is small."
+ },
+ {
   "file": "2-norad-santa-tracker.mp4",
   "cover": "2-norad-santa-tracker.jpg",
   "slot": "true story",
