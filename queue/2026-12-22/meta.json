@@ -1,0 +1,113 @@
+[
+ {
+  "file": "1-frost-on-wing-deicing.mp4",
+  "cover": "1-frost-on-wing-deicing.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Fly With Frost on the Wing",
+  "cover_text": "FROZEN WING",
+  "hook": "A little frost on a wing can ground a jet.",
+  "description": "What happens if a plane tries to fly with frost on its wing? Even a thin layer of ice or frost can add drag and steal lift, so crews spray the wings with hot glycol fluid (roughly 140-150\u00b0F) and then a thicker anti-icing coat, good for about 22 minutes. That is why storm days mean long waits before takeoff, with a Christmas-week storm hitting US travel. Subscribe for tomorrow's what-if.\n#whatif #deicing #aviation #wintertravel #shorts",
+  "tags": [
+   "what if",
+   "plane de-icing",
+   "frost on wing",
+   "winter storm travel",
+   "flight delays",
+   "aviation explained",
+   "christmas travel"
+  ],
+  "source_tag": "Trend: Christmas-week storm threatening US holiday travel and flight delays (CBS News, OPB 20 Dec 2026, Fox/AccuWeather). Facts: FAA 'From Frost to Flight'; NPR 8 Jan 2025 'airlines scramble to de-ice planes'; Port of Seattle de-icing blog (heated glycol ~140-150F, thicker anti-icing lime green/brick red, ~22 min).",
+  "sources": [
+   "https://www.faa.gov/blog/clearedfortakeoff/frost-flight",
+   "https://www.npr.org/2025/01/08/nx-s1-5251262/winter-snowstorm-airlines-deice-planes",
+   "https://www.portseattle.org/blog/all-you-never-wanted-know-about-airplane-de-icing",
+   "https://www.opb.org/article/2026/12/20/christmas-week-storms-threaten-travel-for-millions/"
+  ],
+  "variety": {
+   "hook_type": "physical object under treatment (frosted wing blasted by a spray boom)",
+   "structure": "spray hook, rewind, airflow over wing, drag/lift arrows, truck builds, hot glycol sweep with 140F counter, green anti-ice coat sweep, 22:00 timer + frost returns, queue of jets, clean wing, loop",
+   "opening_shot": "airliner wing with frost, de-icing boom spraying a steam cloud",
+   "palette": "dusk blue-orange apron, white frost, one amber accent",
+   "music": "none; a few soft CC0 effects under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera around the plane",
+   "length_s": 25.63,
+   "cover_layout": "two centred lines over the apron",
+   "delivery": "af_heart x1.08"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9.4,
+    "type": "140F counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 15.6,
+    "type": "22:00 holdover timer",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Opening gate PASS (35.0/47.0). Facts in 2+ sources (FAA/NPR/Port Seattle). Weakness: loop frame differs slightly (wing coated at end vs frosted at start); queue jets are simple models."
+ },
+ {
+  "file": "2-world-cup-record-crowd.mp4",
+  "cover": "2-world-cup-record-crowd.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "6.8 Million Fans: A World Cup Record",
+  "cover_text": "RECORD CROWD",
+  "hook": "6.8 million people walked through these gates.",
+  "description": "The 2026 World Cup set an all-time attendance record: 6,810,966 fans across 104 matches in the US, Canada and Mexico. The old record from 1994 was about 3.6 million. Spain beat Argentina 1-0 in the final in New Jersey. Subscribe for one strange true story every night.\n#worldcup #worldcup2026 #soccer #records #shorts",
+  "tags": [
+   "world cup 2026",
+   "attendance record",
+   "fifa world cup",
+   "soccer",
+   "6.8 million fans",
+   "world cup final",
+   "1994 world cup"
+  ],
+  "source_tag": "Trend: FIFA World Cup is the #1 US Google Year in Search 2026 (Fox/Google, 16 Dec 2026). Facts: FIFA.com final report 19 Jul 2026 (6,810,966 fans, 48 teams, 104 matches, Spain 1-0 Argentina, New York New Jersey Stadium); Brussels Times 20 Jul 2026 (1994 about 3.6 million); PBS/AP 19 Jul 2026 (104 games, three countries). Sports story, no real person depicted.",
+  "sources": [
+   "https://inside.fifa.com/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+   "https://www.brusselstimes.com/2238194/2026-world-cup-sets-all-time-attendance-record-with-more-than-6-8-million-spectators",
+   "https://www.pbs.org/newshour/world/goals-technology-and-hydration-breaks-how-the-biggest-world-cup-in-history-will-be-remembered"
+  ],
+  "variety": {
+   "hook_type": "huge crowd and counter at a gate (record number)",
+   "structure": "full stadium + counter hook, rewind, stands build, scoreboard counts 48/104, 1994 tower builds, 2026 tower overtakes while crowd refills, final score board, loop",
+   "opening_shot": "packed stadium stands under floodlights with 6,810,966 counter",
+   "palette": "night navy + pitch green, one amber accent",
+   "music": "none; a few soft CC0 effects under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera inside one stadium",
+   "length_s": 24.9,
+   "cover_layout": "two centred lines over the stands",
+   "delivery": "af_heart x1.08"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic title + counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 6,
+    "type": "scoreboard counters",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 9,
+    "type": "3D bar towers",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Opening gate PASS (41.8/66.6). Numbers from FIFA + Brussels Times. 'Almost doubled' = 6.81/3.6 = 1.89. Weakness: seats are simple blocks; 2026 tower texture muddy."
+ }
+]

@@ -127,14 +127,14 @@
   {
    "hook_type": "price-tag statement (53 cents to mail this little girl)",
    "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
-   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53\u00a2 tag",
    "palette": "kraft-paper tan + postal red + slate and snow blue",
    "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
    "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
    "captions": "dark ink on cream plate, red keyword, y 1390, slide",
    "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
    "length_s": 27.1,
-   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53\u00a2 price tag right",
    "delivery": "af_heart x1.1",
    "date": "2026-12-10",
    "file": "1-mailed-girl-53-cents.mp4",
@@ -253,7 +253,7 @@
   {
    "date": "2026-12-15",
    "file": "2-artemis-ii-fiery-fall.mp4",
-   "title": "How Artemis II Survived 5,000°F Fire",
+   "title": "How Artemis II Survived 5,000\u00b0F Fire",
    "hook_type": "capsule wrapped in fire (result first)",
    "structure": "fire hook, rewind, crew windows build, 5,000F counter, speed counter, heat shield builds, ablation, 3 parachutes build, splash, collar and boats, loop",
    "opening_shot": "white capsule falling in a fireball, shield glowing, camera orbiting low",
@@ -423,6 +423,36 @@
    "date": "2026-12-21",
    "file": "1-black-ice-bridge.mp4",
    "title": "What Happens If You Hit Black Ice on a Bridge"
+  },
+  {
+   "hook_type": "physical object under treatment (frosted wing blasted by a spray boom)",
+   "structure": "spray hook, rewind, airflow over wing, drag/lift arrows, truck builds, hot glycol sweep with 140F counter, green anti-ice coat sweep, 22:00 timer + frost returns, queue of jets, clean wing, loop",
+   "opening_shot": "airliner wing with frost, de-icing boom spraying a steam cloud",
+   "palette": "dusk blue-orange apron, white frost, one amber accent",
+   "music": "none; a few soft CC0 effects under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera around the plane",
+   "length_s": 25.63,
+   "cover_layout": "two centred lines over the apron",
+   "delivery": "af_heart x1.08",
+   "date": "2026-12-22",
+   "file": "1-frost-on-wing-deicing.mp4",
+   "title": "What Happens If You Fly With Frost on the Wing"
+  },
+  {
+   "hook_type": "huge crowd and counter at a gate (record number)",
+   "structure": "full stadium + counter hook, rewind, stands build, scoreboard counts 48/104, 1994 tower builds, 2026 tower overtakes while crowd refills, final score board, loop",
+   "opening_shot": "packed stadium stands under floodlights with 6,810,966 counter",
+   "palette": "night navy + pitch green, one amber accent",
+   "music": "none; a few soft CC0 effects under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera inside one stadium",
+   "length_s": 24.9,
+   "cover_layout": "two centred lines over the stands",
+   "delivery": "af_heart x1.08",
+   "date": "2026-12-22",
+   "file": "2-world-cup-record-crowd.mp4",
+   "title": "6.8 Million Fans: A World Cup Record"
   }
  ],
  "long": [
