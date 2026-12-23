@@ -1,0 +1,57 @@
+[
+ {
+  "file": "2-unsigned-poem-reindeer.mp4",
+  "cover": "2-unsigned-poem-reindeer.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "Nobody Signed the Poem With Santa's Reindeer",
+  "cover_text": "UNSIGNED POEM",
+  "hook": "Nobody signed the poem with Santa's eight reindeer.",
+  "description": "A Visit from St. Nicholas first ran in the Troy Sentinel, a New York newspaper, on December 23, 1823, with no author's name. Clement Clarke Moore later claimed it, but the family of Henry Livingston says he wrote it first, and the argument is still not settled. Either way, the poem shaped the Santa we picture today, so the sleigh and eight reindeer started with an unsigned page. Subscribe for one strange true story every night.\n#christmas #santa #history #truestory #shorts",
+  "tags": [
+   "night before christmas",
+   "a visit from st nicholas",
+   "santa reindeer",
+   "christmas history",
+   "clement clarke moore",
+   "henry livingston",
+   "troy sentinel",
+   "true story"
+  ],
+  "source_tag": "Trend: 203rd anniversary of the poem (23 Dec 1823) + NORAD Tracks Santa season. Facts: History.com 'A Visit from St. Nicholas poem first published'; Wikipedia 'A Visit from St. Nicholas' (anonymous Troy Sentinel, Moore 1837/1844 claim, Livingston family dispute, unresolved).",
+  "sources": [
+   "https://www.history.com/this-day-in-history/december-23/a-visit-from-st-nicholas-poem-first-published",
+   "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+  ],
+  "variety": {
+   "hook_type": "physical event: eight glowing reindeer and a sleigh lifting off a newspaper page",
+   "structure": "reindeer lift-off hook, rewind, masthead + 203-year counter, poem column, empty author box, balance scale with two books tipping, reindeer circle the scale, loop to page",
+   "opening_shot": "newspaper page with a reindeer train and sleigh rising off the poem column",
+   "palette": "candlelit print shop brown + cream paper, one amber accent",
+   "music": "none; a few soft CC0 effects and a very quiet shimmer under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera over one print-shop table",
+   "length_s": 23.4,
+   "cover_layout": "two centred lines over the page",
+   "delivery": "af_heart x1.08"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "kinetic title",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 3.4,
+    "type": "203 years counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 10.6,
+    "type": "balance scale labels",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Opening gate PASS (51.0/40.1). Facts in 2 sources (History.com + Wikipedia); Moore claim date differs (1837 vs 1844) so script says 'later'. Question 'who wrote it' answered in last line: still no confirmed author, both sides stated. Weakness: deer models still simple; loop frame has the subscribe pill over the hook."
+ }
+]

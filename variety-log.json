@@ -453,6 +453,21 @@
    "date": "2026-12-22",
    "file": "2-world-cup-record-crowd.mp4",
    "title": "6.8 Million Fans: A World Cup Record"
+  },
+  {
+   "hook_type": "physical event: eight glowing reindeer and a sleigh lifting off a newspaper page",
+   "structure": "reindeer lift-off hook, rewind, masthead + 203-year counter, poem column, empty author box, balance scale with two books tipping, reindeer circle the scale, loop to page",
+   "opening_shot": "newspaper page with a reindeer train and sleigh rising off the poem column",
+   "palette": "candlelit print shop brown + cream paper, one amber accent",
+   "music": "none; a few soft CC0 effects and a very quiet shimmer under the voice",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous 3D camera over one print-shop table",
+   "length_s": 23.4,
+   "cover_layout": "two centred lines over the page",
+   "delivery": "af_heart x1.08",
+   "date": "2026-12-23",
+   "file": "2-unsigned-poem-reindeer.mp4",
+   "title": "Nobody Signed the Poem With Santa's Reindeer"
   }
  ],
  "long": [
