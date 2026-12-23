@@ -468,6 +468,21 @@
    "date": "2026-12-23",
    "file": "2-unsigned-poem-reindeer.mp4",
    "title": "Nobody Signed the Poem With Santa's Reindeer"
+  },
+  {
+   "hook_type": "physical event: glowing sleigh and reindeer streaking past rooftops in a white-hot air shell",
+   "structure": "streak hook with speed counter, rewind, rooftop street builds, 200M homes counter, capsule + 17,500 mph, thermometer to 3,000F, speed bars with sleigh vaporizing, slower estimate bar, magic reassembly, loop to streak",
+   "opening_shot": "sleigh and reindeer flying over snowy rooftops inside an orange heat glow",
+   "palette": "night navy + snow white, one orange heat accent",
+   "music": "none; a few soft CC0 effects and a very quiet shimmer under the voice",
+   "captions": "white, orange keyword, y 1420",
+   "transitions": "one continuous 3D camera from the street to a test field",
+   "length_s": 27.9,
+   "cover_layout": "two centred lines over the street",
+   "delivery": "af_heart x1.08",
+   "date": "2026-12-23",
+   "file": "1-santa-sleigh-speed.mp4",
+   "title": "What If Santa Visited Every Home in One Night"
   }
  ],
  "long": [

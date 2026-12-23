@@ -1,5 +1,67 @@
 [
  {
+  "file": "1-santa-sleigh-speed.mp4",
+  "cover": "1-santa-sleigh-speed.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What If Santa Visited Every Home in One Night",
+  "cover_text": "SLEIGH ON FIRE",
+  "hook": "The sleigh would be moving three million miles an hour.",
+  "description": "What happens if Santa visits every home in one night? One physicist's estimate: about 200 million homes and almost 100 million miles of travel, which means a sleigh speed near 3 million miles an hour. A spacecraft coming home at 17,500 mph already heats its surface to about 3,000\u00b0F, so at that speed the air would likely vaporize the sleigh. Slower estimates still run into the heat. NORAD starts tracking Santa on Dec 24. Subscribe for tomorrow's what-if.\n#whatif #santa #christmas #physics #shorts",
+  "tags": [
+   "what if",
+   "santa claus speed",
+   "norad tracks santa",
+   "christmas science",
+   "reentry heat",
+   "physics of santa",
+   "christmas eve"
+  ],
+  "source_tag": "Trend: NORAD Tracks Santa 2026 (Dec 24) coverage (FOX 5, Dec 14 2026). Facts: Science Focus (Purdue physicist: 800M children, 200M homes, 160M km, ~4.7M km/h, air resistance likely vaporises Santa); Big Think/Ethan Siegel (different assumptions, ~6,400 mph, heat a problem); Smithsonian How Things Fly (17,500 mph, ~3,000F reentry); NASA (17,500 mph).",
+  "sources": [
+   "https://www.sciencefocus.com/science/how-fast-would-santa-claus-have-to-fly-to-visit-every-child-in-the-world/",
+   "https://bigthink.com/starts-with-a-bang/the-physics-of-santa-claus/",
+   "https://howthingsfly.si.edu/ask-an-explainer/why-do-orbiting-spacecraft-get-so-hot-during-reentry",
+   "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
+   "https://www.fox5ny.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind"
+  ],
+  "variety": {
+   "hook_type": "physical event: glowing sleigh and reindeer streaking past rooftops in a white-hot air shell",
+   "structure": "streak hook with speed counter, rewind, rooftop street builds, 200M homes counter, capsule + 17,500 mph, thermometer to 3,000F, speed bars with sleigh vaporizing, slower estimate bar, magic reassembly, loop to streak",
+   "opening_shot": "sleigh and reindeer flying over snowy rooftops inside an orange heat glow",
+   "palette": "night navy + snow white, one orange heat accent",
+   "music": "none; a few soft CC0 effects and a very quiet shimmer under the voice",
+   "captions": "white, orange keyword, y 1420",
+   "transitions": "one continuous 3D camera from the street to a test field",
+   "length_s": 27.9,
+   "cover_layout": "two centred lines over the street",
+   "delivery": "af_heart x1.08"
+  },
+  "motion_graphics": [
+   {
+    "t": 0,
+    "type": "speed counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 6.5,
+    "type": "200,000,000 homes counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 13.2,
+    "type": "temperature counter",
+    "engine": "kit-dom"
+   },
+   {
+    "t": 16.6,
+    "type": "167x speed bars",
+    "engine": "kit-dom"
+   }
+  ],
+  "self_review": "Facts: Science Focus + Big Think for the estimate (they disagree: 4.7M km/h vs ~6,400 mph, script says 'one physicist' and 'slower estimates'), Smithsonian + NASA for 17,500 mph, Smithsonian for ~3,000F. Questions raised (would it survive?) answered in last line: not without magic. Weakness: low-poly houses and reindeer, 160x is a rounded ratio (2.9M / 17.5k = 167)."
+ },
+ {
   "file": "2-unsigned-poem-reindeer.mp4",
   "cover": "2-unsigned-poem-reindeer.jpg",
   "slot": "true story",
