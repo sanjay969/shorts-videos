@@ -1,65 +1,58 @@
-# Insights - 2026-12-20 (Sun) run, ET Sat 19 Dec ~10:40 PM
+# Insights - 2026-12-23 (Wed) run, ET Tue 22 Dec ~10:40 PM
 
-**Sanjay's call (20 Dec): one-frame explainer only, style test closed; views not coming, so every Short is tied to a news/dated event in the next 7 days.** Plan for 20 Dec: solstice explainer + Apollo 8 Earthrise. Ideas 2, 3, 7 below are the dated ones (21-25 Dec). Last news search returned no usable headlines, so no breaking-news claim is made.
-
-Stats: API 03:39 UTC 20 Dec (fresh re-run, success, no errors). vidIQ not used. Analytics API lags ~3 days (daily rows end 17 Dec).
+Stats: API 03:39 UTC 23 Dec (fresh re-run, success, no errors). vidIQ not used. Analytics API lags ~2-3 days (daily rows end 20 Dec); 21-22 Dec Shorts have public views only. Style: one-frame only (Sanjay 20 Dec; style test closed).
 
 ## Channel
-- **69 subs** (+1 since 16 Dec), 66,088 views, 74 videos.
-- 7d (to ~17 Dec): 7,650 views, **5 subs = 0.65 per 1k** (was 1.1-1.6 per 1k in Nov). US = 6,526 of 7,650 = **85%**. 96% of views come from the Shorts feed.
+- **73 subs** (69 on 20 Dec; one dropped vs 74 on 22 Dec), 71,967 views, 80 videos.
+- 7d window: 6,844 views, **7 subs = 1.0 per 1k** (was 0.65 on 20 Dec). US = 4,935 of 5,983 geo views = **82%** (28d 82%). Shorts feed = 6,480 of 6,883 views (94%). Viewers are 13-17 and 25-44 male-heavy.
 
-## Shorts (views = public now; avg view % from API, 18-19 Dec not in it yet)
-| ET date | Short | Style | Age | Views | Avg % | Subs | Verdict |
-|---|---|---|---|---|---|---|---|
-| 15 Dec | 70,000 Fans Jump | one-frame | 101 h | 1,047 | 90.7 | 2 | **WIN** (retention + subs) |
-| 14 Dec | Shooting Star Hits You | one-frame | 125 h | 1,062 | 87.9 | 0 | **WIN** (retention) |
-| 12 Dec | Lose 40% of Blood | Deep Dive | 173 h | 1,040 | 75.5 | 1 | ok+ |
-| 15 Dec | Artemis II 5,000F | one-frame | 99 h | 1,052 | 72.3 | 0 | ok |
-| 13 Dec | Christmas Tree Fire | Tall Tale | 147 h | 1,037 | 71.8 | 1 | ok |
-| 13 Dec | Breathe Moon Dust | Deep Dive | 149 h | 1,124 | 64.7 | 0 | ok |
-| 16 Dec | Snow Buries Your Car | one-frame | 77 h | 994 | 64.1 | 1 | ok |
-| 12 Dec | First Airplane Flipped | Tall Tale | 171 h | 998 | 65.6 | 1 | ok |
-| 14 Dec | Mississippi Ran Backward | one-frame | 123 h | 990 | 41.8 | 0 | **FLOP** (retention) |
-| 16 Dec | Boston Tea | one-frame | 75 h | **97** | 87.0 | 0 | **FLOP** (not pushed by feed) |
-| 18 Dec | Polar night 65 days | one-frame | 29 h | 867 | n/a | n/a | early, on pace |
-| 18 Dec | Nutcracker flop | one-frame | 27 h | 808 | n/a | n/a | early, on pace |
-| 19 Dec | Pipes Freeze | one-frame | 5 h | 436 | n/a | n/a | early, good |
-| 19 Dec | Phone Runs on Silver | one-frame | 3 h | 383 | n/a | n/a | early, good |
+## Shorts (views public now; avg % = API 28d, none yet for 21-22 Dec)
+| ET date | Short | Age | Views | Avg % | Subs | Verdict |
+|---|---|---|---|---|---|---|
+| 15 Dec | 70,000 Fans Jump | 173 h | 1,065 | 89.5 | 2 | **WIN** |
+| 14 Dec | Shooting Star Hits You | 197 h | 1,063 | 88.0 | 0 | **WIN** |
+| 20 Dec | Shortest Day explainer | 50 h | 995 | 69.6 | 2 | ok+ (best subs of the week) |
+| 19 Dec | Phone Runs on Silver | 77 h | 1,078 | 63.5 | 2 | ok+ |
+| 16 Dec | Boston Tea | 149 h | 97 | 87.0 | 0 | **FLOP** (feed never pushed it) |
+| 14 Dec | Mississippi Backward | 195 h | 991 | 41.9 | 0 | **FLOP** (retention) |
+| 20 Dec | Flew Around Moon Christmas | 53 h | 747 | 45.2 | 0 | **FLOP** (retention, under 1,000) |
+| 21 Dec | Black Ice on a Bridge | 29 h | 832 | n/a | n/a | early, on pace |
+| 21 Dec | NORAD Santa misprint | 27 h | 977 | n/a | n/a | early, on pace (likes 20 = best) |
+| 22 Dec | Frost on the Wing | 5 h | 605 | n/a | n/a | early, fast |
+| 22 Dec | 6.8M Fans World Cup | 3 h | 180 | n/a | n/a | early, slow start |
 
-## Style test (Deep Dive 3D vs Tall Tale 3D) - NOT DECIDABLE
-| Style | n | Views at ~150-170 h | Avg view % |
-|---|---|---|---|
-| Deep Dive 3D | 2 | 1,040 / 1,124 | 75.5 / 64.7 (avg 70.1) |
-| Tall Tale 3D | 2 | 998 / 1,037 | 65.6 / 71.8 (avg 68.7) |
-| one-frame (not in the test) | 8 with data | 97-1,062 (typical ~1,000) | 41.8-90.7, median ~72 |
+## Style: Deep Dive 3D vs Tall Tale 3D - NOT DECIDABLE (test closed 20 Dec)
+| Style | n | Views | Avg view % | Subs |
+|---|---|---|---|---|
+| Deep Dive 3D (12-13 Dec) | 2 | 1,042 / 1,127 | 75.5 / 64.8 (avg 70.2) | 1 / 0 |
+| Tall Tale 3D (12-13 Dec) | 2 | 1,003 / 1,039 | 65.5 / 71.7 (avg 68.6) | 1 / 1 |
+| one-frame (14-22 Dec) | 14 with views | 97-1,078, typical ~1,000 | 41.9-89.5, median ~64 | 8 total |
 
-- Only 12-13 Dec ran the test (n=2 each); 14-19 Dec all used one-frame, so the 7-day test did not finish. Deep Dive vs Tall Tale differ by 2 pts of retention and 4% of views: noise. Slot and topic are mixed.
-- Style is not what moves views: nearly every Short lands at ~1,000 views whatever the style. What moves retention is the hook and the answer: top two (90.7, 87.9) had a physical, huge first frame and a clear payoff; worst (41.8) was a history fact recital.
-- Stayed-to-watch is only in YouTube Studio; not estimated.
+- n=2 per style, 2 pts retention apart = noise. Every Short, whatever the style, lands near ~1,000 views and stops: the feed test pool, not the style, is the ceiling. Stayed-to-watch only in Studio; not estimated.
 
 ## Problems
-- ~1,000 view ceiling per Short; Boston Tea stuck at 97 even with 87% retention (feed did not test it). Sub rate has halved.
-- 17 Dec had no build (auto mode blocked setup, logged). Nothing since: all upload/stats/edit runs green, no failed uploads, opening checks PASS.
+- ~1,000 view ceiling every Short; no Short has broken out since 5 Dec (Freeze 6 hours 1,299). Subs still ~1 per 1k.
+- Moon Christmas Earthrise (what-if framing of a history event) flopped on retention; the Santa/NORAD, solstice and storm explainers held.
+- All upload, stats and edit runs green; opening_check PASS on 20-22 Dec; no failed uploads. Only gap: 17 Dec no build (already logged).
 
 ## Build rules
-1. Frame 1 = one huge physical thing, changes by 0.7 s and 1.5 s; first sentence max 10 words, no name/year/place.
-2. Every question must get an answer in the last line; a payoff beats a fact recital (41.8% vs 90.7%).
-3. Body, weather and home what-ifs a viewer can picture (fans jump, shooting star) beat history recaps; keep history as "what happens if" with a "you" with stakes.
-4. For subs: end on a one-line reason to follow (next what-if teaser), since 0.65 subs per 1k is half of Nov.
-5. Pick one style and say it in meta.json "style"; if the Deep Dive vs Tall Tale test is wanted, run it for real for 7 builds (Sanjay to say).
+1. Frame 1 = one huge physical thing; changes by 0.7 s and 1.5 s; first sentence max 10 words, no name/year/place.
+2. Dated or storm-linked explainers that answer ONE question (shortest day, NORAD, frost) hold 60-70%+; history recaps disguised as what-ifs (Earthrise 45%, Mississippi 42%) do not.
+3. Body/physics what-ifs a viewer can picture (fans jump, shooting star) are the 88-90% winners: pick one per day.
+4. End on a one-line reason to follow (tomorrow's topic teaser) - the 2 subs-per-Short days all had it.
 
-## Ranked Short ideas (not in topics-done.txt)
+## Ranked Short ideas (none in topics-done.txt; facts to verify on page before build)
 | # | Title | Hook |
 |---|---|---|
-| 1 | What Happens If You Swallow 2 Magnets | "Two tiny magnets found each other inside him." |
-| 2 | What Happens If You Fly Around the Moon on Christmas Eve | "Three men watched Earth rise over the Moon." (Apollo 8 launched 21 Dec, Earthrise 24 Dec 1968) |
-| 3 | The Santa Tracker Started With One Wrong Number | "A kid called the military by mistake." (NORAD 1955; post 23-24 Dec) |
-| 4 | What Happens If You Fall 20,000 Feet | "He fell four miles and lived." (Alan Magee, 1943) |
-| 5 | What Happens If You Lick a Frozen Pole | "His tongue stuck to the pole instantly." |
-| 6 | What Happens If an Avalanche Buries You | "The snow set around him like concrete." |
-| 7 | The Soldiers Who Stopped a War for One Night | "Both armies put down their guns." (Christmas truce 1914; 24-25 Dec) |
-| 8 | He Flew a Lawn Chair to 16,000 Feet | "A pilot saw a man in a lawn chair." |
-| 9 | What Happens If You Hold Your Breath 17 Minutes | "One breath lasted seventeen minutes." |
-| 10 | The Sound That First Crossed the Air Was a Violin | "A violin played through thin air in 1906." (first radio broadcast, 24 Dec 1906; check sources) |
+| 1 | What Happens If Santa Really Visits Every House in One Night | "The sleigh would have to move thousands of miles per second." (physics what-if; post 23-24 Dec) |
+| 2 | The Poem That Gave Santa His Sleigh | "Nobody signed the poem that named the reindeer." ('Twas the Night Before Christmas, Troy Sentinel, 23 Dec 1823; verify) |
+| 3 | The Soldiers Who Stopped a War for One Night | "Both armies put down their guns." (Christmas truce 1914; post 24-25 Dec; keep stand-alone) |
+| 4 | What Happens If You Swallow 2 Magnets | "Two tiny magnets found each other inside him." |
+| 5 | How Heavy Is the Times Square Ball | "A ball bigger than a car drops 77 feet." (NYE 31 Dec; verify current ball weight/size) |
+| 6 | Why Theater Exit Doors Open Outward | "The doors swung the wrong way." (Iroquois Theatre fire, Chicago, 30 Dec 1903; respectful, no gore; verify) |
+| 7 | What Happens If You Fall 20,000 Feet | "He fell four miles and lived." (Alan Magee, 1943) |
+| 8 | What Happens If You Lick a Frozen Pole | "His tongue stuck to the pole instantly." |
+| 9 | What Happens If an Avalanche Buries You | "The snow set around him like concrete." |
+| 10 | What Happens If You Eat Only Fruitcake for a Week | "A 100-year-old fruitcake was found... and still looked edible." (Antarctic fruitcake; verify) |
 
-Facts for all ideas: verify in build (this run only saw search listings, no pages opened). Winter-storm items: the weather search returned older-year results, so no storm claim is made.
+Searches this run (5 standard): Christmas storm, Times Square ball, Christmas truce, Iroquois fire, trending. Only listings read (no page reads, no subagents), so every fact above must be checked at build time.

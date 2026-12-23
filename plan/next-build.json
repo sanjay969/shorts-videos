@@ -1,39 +1,41 @@
 {
- "written_ist": "2026-12-20 10:00",
- "for_et_date": "2026-12-20",
- "note": "Run at ~10:40 PM ET 19 Dec (both 19 Dec Shorts live), so for_et_date = ET upload date of the next build (built 3:43 PM IST 20 Dec).",
+ "written_ist": "2026-12-23 09:10",
+ "for_et_date": "2026-12-23",
+ "note": "Run at ~10:40 PM ET 22 Dec (both 22 Dec Shorts live); for_et_date = ET upload date of the next build (built 3:43 PM IST 23 Dec).",
  "shorts": [
   {
    "file_slot": 1,
-   "slot": "explainer",
-   "topic": "Winter solstice Mon 21 Dec 2026: shortest day in the Northern Hemisphere; Earth's tilt (23.4 deg) not distance; sun at lowest arc; earliest sunsets come BEFORE the solstice and latest sunrises AFTER (so shortest day is not earliest sunset). Verify with NASA / EarthSky / Space.com. Explainer, one-frame style.",
-   "title": "Why Today Is the Shortest Day of the Year",
-   "hook": "The sun is barely climbing over the horizon today.",
-   "cover_text": "SHORTEST DAY",
-   "variety_hint": "Frame 1 = a low orange sun skimming a snowy horizon, huge; 0.7 s sun arc line draws across the sky; 1.5 s the arc jumps higher (summer) for contrast. Cold blue + one orange.",
-   "why": "News/date hook: solstice 21 Dec (Google 'winter solstice' search spike); explainer that answers one question (tilt, not distance). Magnets idea moves to backup."
+   "slot": "series",
+   "topic": "What if Santa really delivered to every home in one night: ~2 billion children / ~100M+ homes (verify), tens of thousands of miles per... compute speed (verify with a cited estimate e.g. NORAD/Wikipedia/physics explainer), sleigh would need thousands of miles per second, air friction would burn it. Tie: Christmas Eve is tomorrow, NORAD Tracks Santa 24 Dec. One-frame what-if.",
+   "title": "What Happens If Santa Really Visits Every House in One Night",
+   "hook": "The sleigh would be moving thousands of miles per second.",
+   "cover_text": "SLEIGH ON FIRE",
+   "variety_hint": "Frame 1 = huge glowing sleigh streaking over a snowy rooftop row, orange heat trail; 0.7 s the air ahead lights up white-hot; 1.5 s the sleigh glows and a speed counter spins. Night blue + one orange. Answer in last line: it would burn up, so Santa needs magic.",
+   "why": "Dated hook (Christmas Eve 24 Dec, huge US search interest); a physics what-if a viewer can picture, the type that scored 88-90% (fans, shooting star). Avoid another storm/winter topic (4 this week)."
   },
   {
    "file_slot": 2,
-   "slot": "explainer",
-   "topic": "Apollo 8: launched 21 Dec 1968, first crew to orbit the Moon 24 Dec, Earthrise photo, Christmas Eve Genesis reading. Verify with NASA. Tell as a what-if (what if you were the first to see Earth rise).",
-   "title": "What Happens If You Fly Around the Moon on Christmas Eve",
-   "hook": "Three men watched Earth rise over the Moon.",
-   "cover_text": "EARTHRISE",
-   "variety_hint": "Frame 1 = giant gray Moon surface with a small blue Earth cracking over the horizon; 0.7 s capsule window frame slides in; 1.5 s Earth grows. Black + gray + one blue.",
-   "why": "News/date hook: Apollo 8 launched 21 Dec 1968, Earthrise 24 Dec; one-frame explainer with a clear payoff."
+   "slot": "true story",
+   "topic": "'A Visit from St. Nicholas' first published anonymously in the Troy Sentinel (New York) on 23 Dec 1823; named the reindeer; author long disputed (Clement C. Moore claimed 1837 vs Henry Livingston). Verify on LoC/Poetry Foundation/Smithsonian. Do NOT quote the poem beyond a few words (copyright fine, public domain, but keep it short).",
+   "title": "The Poem That Gave Santa His Sleigh",
+   "hook": "Nobody signed the poem that named the reindeer.",
+   "cover_text": "UNSIGNED POEM",
+   "variety_hint": "Frame 1 = huge newspaper page, one poem column, a flying sleigh popping off the ink; 0.7 s the reindeer line lights up; 1.5 s ink eight reindeer silhouettes race across. Cream paper + one red. Answer: the author is still argued over; one-line follow reason.",
+   "why": "Dated: 23 Dec 1823 publication = today's date on the upload day; explainer that answers one question (who gave Santa his sleigh), not a history recap."
   }
  ],
  "fix_rules": [
   "2 Shorts per day; long videos paused.",
-  "Style: ONE-FRAME ONLY (Sanjay 20 Dec). Deep Dive / Tall Tale test closed. Set meta.json 'style' to 'one-frame'.",
+  "Style: ONE-FRAME ONLY (Sanjay 20 Dec). Set meta.json 'style' to 'one-frame'.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
   "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS (do not lower it).",
-  "Every question the script raises is answered in the last line; end with one-line reason to follow.",
+  "Every question the script raises is answered in the last line; end with a one-line reason to follow.",
   "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
   "Write meta.json with 'style' before or with the MP4s; without it nothing uploads.",
-  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain on key moments, under the voice.",
-  "News rule (Sanjay 20 Dec): every Short is tied to a news item or dated event in the next 7 days (solstice 21 Dec, Apollo 8 24 Dec, NORAD Santa 24 Dec, Christmas truce 25 Dec, New Year's Eve); verify the fact on a source and put the date in the description. Explainer = answer one question in 25 s."
+  "Do not frame a history event as a what-if (Earthrise 45%, Mississippi 42% flopped); what-ifs = body/physics a viewer can picture.",
+  "No more than one winter-storm topic per day this week (black ice, frost, pipes, snow car already done).",
+  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain under the voice.",
+  "Open the source pages at build time; this run only read search listings, so Santa speed numbers and the 1823 date must be checked."
  ],
- "owner_decision": "Sanjay 20 Dec: one-frame explainer style only (style test closed); views are not coming, so tie topics to news / dated events of the next 7 days."
+ "owner_decision": "Sanjay 20 Dec: one-frame explainer only; every Short tied to news / dated event in the next 7 days."
 }
