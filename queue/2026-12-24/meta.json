@@ -1,5 +1,37 @@
 [
  {
+  "file": "1-champagne-cork-speed.mp4",
+  "cover": "1-champagne-cork-speed.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Pop Champagne",
+  "cover_text": "CORK POP 25 MPH",
+  "hook": "A champagne cork can leave at 25 miles an hour.",
+  "description": "What happens when you pop a champagne bottle? Inside, the pressure is about three times a car tire. A cold bottle's cork can leave at around 40 km/h (25 mph); at room temperature it can top 50 km/h (30+ mph), and the escaping gas goes supersonic and forms shock waves. Safer way: keep a thumb on the cork, twist the bottle slowly, aim away from people. New Year's Eve is a week away. Subscribe for tomorrow's what-if.\n#whatif #science #physics #newyearseve #shorts",
+  "tags": [
+   "what if",
+   "champagne cork speed",
+   "new years eve",
+   "physics",
+   "shock waves",
+   "bottle pressure",
+   "science"
+  ],
+  "source_tag": "Trend: New Year's Eve (Dec 31) one week out; champagne science is a seasonal staple (US search listings only, no breakout story verifiable). Facts in 2 sources: Decanter (Balck, 40 km/h = 24.8 mph, ~2.5 bar, ~3x car tyre) and Cosmos/Liger-Belair (40 km/h at 8-10C, low fifties km/h at 20C, ~3x car tyre); shock waves: AIP Physics of Fluids news (supersonic CO2 flow, shock diamonds).",
+  "sources": [
+   "https://www.decanter.com/wine-news/german-scientist-logs-champagne-cork-speed-75173",
+   "https://cosmosmagazine.com/physics/bubbles-the-physics-of-champagne",
+   "https://publishing.aip.org/publications/latest-content/uncorking-champagne-bottle-produces-supersonic-shock-waves/"
+  ],
+  "variety": {
+   "hook_type": "object in motion (cork + gas plume)",
+   "palette": "night-blue party room, gold accent",
+   "set": "New Year party table, one continuous camera, builds: tire, pressure bars, thermometers, shock diamonds, arrows"
+  },
+  "self_review": "Opening gate PASS 71.1/34.8; motion check no dead stretch after fix. Weakness: props are simple primitives; no real people.",
+  "length_s": 27.5
+ },
+ {
   "file": "2-radio-first-broadcast.mp4",
   "cover": "2-radio-first-broadcast.jpg",
   "slot": "true story",
