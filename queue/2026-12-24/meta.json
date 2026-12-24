@@ -1,0 +1,34 @@
+[
+ {
+  "file": "2-radio-first-broadcast.mp4",
+  "cover": "2-radio-first-broadcast.jpg",
+  "slot": "true story",
+  "style": "one-frame",
+  "title": "The Christmas Eve Violin That Beat the Wire",
+  "cover_text": "VIOLIN, NO WIRE",
+  "hook": "Sailors heard a violin, with no wire attached.",
+  "description": "On Christmas Eve 1906, from a 420-foot tower at Brant Rock, Massachusetts, inventor Reginald Fessenden sent speech and music through the air instead of Morse beeps. Ship operators had been told to listen at 9 PM. Accounts differ on the exact program (a record of Handel's Largo is in every one), and no recording survives. Which would you rather hear first: a violin or a voice? Subscribe for one strange true story every night.\n#radiohistory #christmaseve #truestory #history #shorts",
+  "tags": [
+   "first radio broadcast",
+   "fessenden",
+   "christmas eve 1906",
+   "radio history",
+   "brant rock",
+   "true story",
+   "wireless"
+  ],
+  "source_tag": "Date tie: Christmas Eve (Dec 24) anniversary of the 1906 broadcast. Web search for US trends gave no verifiable breakout story, so a verified dated explainer was used. Facts: NPR 'Marking a radio centennial' (420-ft Brant Rock tower, Handel Largo on phonograph, ships told to listen at nine, no recording survives); ARRL '100 Years of Voice' (9 PM, Largo then violin); ETHW (Dec 24 1906, Brant Rock, music + talk, ship operators several hundred miles).",
+  "sources": [
+   "https://www.npr.org/2006/12/24/6669973/marking-a-radio-centennial",
+   "https://www.arrl.org/100-years-of-voice",
+   "https://ethw.org/Fessenden%27s_Christmas_Eve_Broadcast"
+  ],
+  "variety": {
+   "hook_type": "physical-object hook (floating violin + radio rings)",
+   "palette": "warm lamplight interior to navy night coast, amber accent",
+   "set": "coast radio shack cutaway, 420-ft lattice tower, ship radio cabin, one continuous camera"
+  },
+  "self_review": "Opening gate PASS 70.8/63.6; motion check no dead stretch; one-take 3D camera with builds (key, tower, phonograph, ship). Weakness: violin model is stylised, not photoreal.",
+  "length_s": 27.8
+ }
+]
