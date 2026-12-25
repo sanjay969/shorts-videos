@@ -1,0 +1,36 @@
+[
+ {
+  "file": "2-ipo-cash-stack.mp4",
+  "cover": "2-ipo-cash-stack.jpg",
+  "slot": "explainer",
+  "style": "one-frame",
+  "title": "2026's Biggest IPOs, Stacked in $100 Bills",
+  "cover_text": "55 MILES HIGH",
+  "hook": "A stack of cash, 55 miles high.",
+  "description": "Stack the money raised in 2026's biggest US stock debuts in $100 bills and you get towers of cash: SpaceX raised $75 billion in June (about 51 miles), SK hynix $26.5 billion in July (about 18 miles) and Anthropic $81.3 billion in November (about 55 miles, ten times Mount Everest), the largest stock debut on record. Math: a $100 bill is about 0.0043 inches thick. Raising money in a stock debut is not the same as earning it. A neutral explainer, no investment advice. Subscribe for one strange true story every night.\n#explained #business #ipo #money #shorts",
+  "tags": [
+   "ipo",
+   "biggest ipo",
+   "spacex ipo",
+   "stock market",
+   "money explained",
+   "business explained",
+   "2026"
+  ],
+  "source_tag": "Trend: 2026 record IPO year (Finimize year-end brief 25 Dec 2026). Facts in 2+ pages: SpaceX $75B June 11, Anthropic $81.3B Nov 19 largest IPO by proceeds, SK hynix $26.5B July (Seeking Alpha/TradingView, Empower, Quartz). Business topic, includes a company whose maker is the narrator's own; neutral, no valuation claims.",
+  "sources": [
+   "https://www.tradingview.com/news/seekingalpha:0b000f9a4094b:0-2026-s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings/",
+   "https://www.empower.com/the-currency/money/ipo-tracker-anthropic-leads-year-news",
+   "https://qz.com/spacex-and-anthropic-s-record-ipos-to-momentive-s-filing-in-a-timeline",
+   "https://finimize.com/content/your-daily-brief-for-december-25th-2026"
+  ],
+  "variety": {
+   "hook_type": "giant object (cash tower) already built, camera sweeping up it",
+   "palette": "dusk skyline navy-orange, bill green, mint accent",
+   "set": "night plaza with three cash towers, pallets, skyline, 10-Everest stack",
+   "music": "CC0 soft shimmer bed + money SFX",
+   "captions": "white Inter-style, mint key word"
+  },
+  "self_review": "One take, 26.3 s, af_heart 1.1. Gate 50.4/88.6 PASS. Math: 813M bills x 0.0043 in = 55.2 mi. QA sheet checked: counters and labels overlap slightly at tower-build moments; towers tops sometimes out of frame mid-build."
+ }
+]
