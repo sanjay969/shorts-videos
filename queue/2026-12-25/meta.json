@@ -1,5 +1,37 @@
 [
  {
+  "file": "1-thin-ice-walk.mp4",
+  "cover": "1-thin-ice-walk.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Walk on Thin Ice",
+  "cover_text": "ICE CRACKED",
+  "hook": "The ice cracked under one footstep.",
+  "description": "What happens if you walk on thin ice? Lake ice grows from the shore, so it is thinner toward the middle, and snow on top can hide thin spots. Minnesota's DNR says to wait for at least 4 inches of new, clear ice before walking out, check the thickness yourself (not social media or the calendar), and that ice is never 100% safe. If someone falls in, call 911 and do not attempt a rescue unless it is safe. Source: Minnesota DNR ice safety, Dec 17 2026. Subscribe for tomorrow's what-if.\n#whatif #science #winter #icesafety #shorts",
+  "tags": [
+   "what if",
+   "thin ice",
+   "ice safety",
+   "frozen lake",
+   "winter safety",
+   "minnesota dnr",
+   "science"
+  ],
+  "source_tag": "Trend: Christmas-week cold/storm travel + early-ice warnings (Minnesota DNR news release 17 Dec 2026). 4 in clear ice minimum to walk stated on two DNR pages (check-ice-thickness page and the 17 Dec release); thinner toward middle, snow hinders detection, call 911 / do not rescue unless safe: DNR release. Per-vehicle thicknesses not used (page unreadable).",
+  "sources": [
+   "https://www.dnr.state.mn.us/news/2026/12/17/ice-begins-form-minnesota-dnr-urges-extreme-caution",
+   "https://www.dnr.state.mn.us/safety/ice/check-ice-thickness.html"
+  ],
+  "variety": {
+   "hook_type": "boot on cracking ice, close, crack spreading",
+   "palette": "dawn pink-blue lake, orange accent",
+   "set": "frozen lake with cabin, shack, pines, cross-section display, gauge, auger, 911 hole + life ring",
+   "music": "CC0 soft shimmer bed + foley glass",
+   "captions": "white, orange key word"
+  },
+  "self_review": "One take, 24.5 s, af_heart 1.1. Gate 52.8/31.6 PASS. Weak spots: 2.5-4.4 s and about 9 s are mostly empty ice while the camera travels; thick/thin cross-section is an illustration (no real inch values shown); the line about the crack means the ice was too thin is an inference."
+ },
+ {
   "file": "2-ipo-cash-stack.mp4",
   "cover": "2-ipo-cash-stack.jpg",
   "slot": "explainer",

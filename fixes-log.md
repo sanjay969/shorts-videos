@@ -98,3 +98,4 @@
 - 2026-12-20 am | Scan since 16 Dec: all upload/stats/edit runs success, 18-19 Dec Shorts uploaded in slot, opening_check PASS on 19 Dec; only gap = no 17 Dec build (already logged) | actions runs, uploaded.json | nothing to fix | 7-day style test did not finish (14-19 Dec one-frame): owner to confirm
 
 - 2026-12-22 build: both Shorts one-frame, opening gate PASS. Music bed skipped (owner 16 Dec: no synthesized music; no verified CC0 music), soft CC0 effects only. Facts via 2 page reads (FAA/NPR/Port Seattle; FIFA/Brussels Times/PBS). Loop frame of slot 1 not identical (coat vs frost). No vidIQ used.
+- 2026-12-25 slot 1 thin ice: travel segments at ~2.5-4.4 s and ~9 s show mostly empty ice (not fixed, time); cross-section labels THICK/THIN small.
