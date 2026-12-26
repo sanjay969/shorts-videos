@@ -1,0 +1,41 @@
+[
+ {
+  "file": "2-times-square-ball-17x.mp4",
+  "cover": "2-times-square-ball-17x.jpg",
+  "slot": "explainer",
+  "style": "one-frame",
+  "title": "Times Square's Ball Is 17x Heavier Than 1907's",
+  "cover_text": "6 TON BALL",
+  "hook": "This crystal ball weighs nearly six tons.",
+  "description": "The New Year's Eve ball in Times Square weighs 11,875 pounds, is 12 feet wide and is covered in 2,688 crystal triangles. The first ball in 1907 was iron and wood, about 700 pounds, so today's is roughly 17 times heavier, about two to three cars' worth of weight. Sources: TIME, CBS News, Scientific American (published specs; the current ball may differ slightly). Subscribe for one strange true story every night.\n#newyearseve #timessquare #nyc #facts #shorts",
+  "tags": [
+   "new years eve",
+   "times square",
+   "ball drop",
+   "times square ball",
+   "nyc",
+   "new year 2027",
+   "facts",
+   "explainer"
+  ],
+  "source_tag": "Trend: New Year's Eve 31 Dec 2026 (5 days away) / Times Square ball drop. Weight 11,875 lb + 12 ft: TIME (updated Jan 2026) and Scientific American; 2,688 Waterford crystal triangles + first ball 1907: CBS News and Scientific American; 700 lb iron-and-wood original and 2-3 cars comparison: TIME. 17x = 11,875/700 (our arithmetic). No politics, no real person.",
+  "sources": [
+   "https://time.com/6551253/new-years-eve-times-square-ball-drop-facts",
+   "https://www.cbsnews.com/news/times-square-ball-drop-everything-you-need-to-know-about-the-times-square-new-years-eve-ball",
+   "https://www.scientificamerican.com/blog/guest-blog/speaking-of-crystals-check-out-the-specs-on-times-squares-new-years-eve-ball/"
+  ],
+  "variety": {
+   "hook_type": "physical event: huge crystal ball sliding down its pole in a confetti burst",
+   "structure": "slide hook with weight counter, rewind to 1907, old iron ball + mast builds, 2026 ball builds with 12 ft ruler, 2,688 facet wave counter, weight bars x17, midnight slide with clock, three cars build, loop to hook",
+   "opening_shot": "giant faceted crystal ball filling the frame on a rooftop mast",
+   "palette": "night navy + city windows, silver crystal, one ice-cyan accent",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, cyan keyword, y 1420",
+   "transitions": "one continuous 3D camera on one rooftop",
+   "length_s": 24.1,
+   "cover_layout": "two lines bottom third, 6 TON white / BALL cyan",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": "One take, 24.1 s, af_heart 1.1. Gate 44.0/53.5 PASS, motion_check no dead stretch. Weak spots: ball specs come from 2011-2025 published sources (current ball not confirmed); 1907 ball is built from the 700 lb iron+wood description, not a photo; the cars are generic."
+ }
+]

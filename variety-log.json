@@ -127,14 +127,14 @@
   {
    "hook_type": "price-tag statement (53 cents to mail this little girl)",
    "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
-   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53\u00a2 tag",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
    "palette": "kraft-paper tan + postal red + slate and snow blue",
    "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
    "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
    "captions": "dark ink on cream plate, red keyword, y 1390, slide",
    "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
    "length_s": 27.1,
-   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53\u00a2 price tag right",
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
    "delivery": "af_heart x1.1",
    "date": "2026-12-10",
    "file": "1-mailed-girl-53-cents.mp4",
@@ -253,7 +253,7 @@
   {
    "date": "2026-12-15",
    "file": "2-artemis-ii-fiery-fall.mp4",
-   "title": "How Artemis II Survived 5,000\u00b0F Fire",
+   "title": "How Artemis II Survived 5,000°F Fire",
    "hook_type": "capsule wrapped in fire (result first)",
    "structure": "fire hook, rewind, crew windows build, 5,000F counter, speed counter, heat shield builds, ablation, 3 parachutes build, splash, collar and boats, loop",
    "opening_shot": "white capsule falling in a fireball, shield glowing, camera orbiting low",
@@ -533,6 +533,21 @@
    "palette": "dusk skyline navy-orange, bill green, mint accent",
    "set": "night plaza with three cash towers, pallets, skyline, 10-Everest stack",
    "length_s": 26.33
+  },
+  {
+   "hook_type": "physical event: huge crystal ball sliding down its pole in a confetti burst",
+   "structure": "slide hook with weight counter, rewind to 1907, old iron ball + mast builds, 2026 ball builds with 12 ft ruler, 2,688 facet wave counter, weight bars x17, midnight slide with clock, three cars build, loop to hook",
+   "opening_shot": "giant faceted crystal ball filling the frame on a rooftop mast",
+   "palette": "night navy + city windows, silver crystal, one ice-cyan accent",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, cyan keyword, y 1420",
+   "transitions": "one continuous 3D camera on one rooftop",
+   "length_s": 24.1,
+   "cover_layout": "two lines bottom third, 6 TON white / BALL cyan",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-26",
+   "file": "2-times-square-ball-17x.mp4",
+   "title": "Times Square's Ball Is 17x Heavier Than 1907's"
   }
  ],
  "long": [
