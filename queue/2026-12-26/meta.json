@@ -1,5 +1,42 @@
 [
  {
+  "file": "1-sparkler-2000-degrees.mp4",
+  "cover": "1-sparkler-2000-degrees.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Touch a Lit Sparkler",
+  "cover_text": "SPARKLER 2,000°F",
+  "hook": "This tiny stick burns at 2,000 degrees.",
+  "description": "What happens if you touch a lit sparkler? The U.S. Consumer Product Safety Commission says sparklers burn at about 2,000°F, hot enough to melt some metals, and caused an estimated 1,300 emergency-room treated injuries in 2025. Children's Hospital of Philadelphia warns a lit sparkler on skin can cause a serious burn. Keep a bucket of water or hose handy, light one at a time and never let young children use them. Subscribe for tomorrow's what-if.\n#whatif #science #newyearseve #firesafety #shorts",
+  "tags": [
+   "what if",
+   "sparkler",
+   "sparkler safety",
+   "new years eve",
+   "fireworks safety",
+   "fire safety",
+   "science"
+  ],
+  "source_tag": "Trend: New Year's Eve fireworks/sparkler season (5 days away). ~2,000°F + 'hot enough to melt some metals' + ~1,300 ER injuries in 2025 + bucket/one at a time + no young kids: US CPSC fireworks safety page; 2,000°F, serious burn, bucket/hose: CHOP 'Fireworks and Sparklers' (Apr 2025). The +1,800°F = 2,000 minus 212 (our arithmetic). No politics, no real person.",
+  "sources": [
+   "https://cpsc.gov/safety-education/safety-education-centers/fireworks",
+   "https://www.chop.edu/news/health-tip/fireworks-and-sparklers-risks-children-are-real"
+  ],
+  "variety": {
+   "hook_type": "object close-up: sparkler tip throwing a huge spark shower with temperature counter",
+   "structure": "spark hook with 2,000F counter, rewind, thermometer + boiling pot builds (+1,800F), tin ingot melts, skin pad burn mark, ER sign with 13 beds and 1,300 counter, water bucket + one-at-a-time rack, toys with no-sign, orbit back to sparkler",
+   "opening_shot": "burning sparkler in a clay pot with a spark cloud filling the frame",
+   "palette": "night backyard deck + string lights, one orange accent",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, orange keyword, y 1420",
+   "transitions": "one continuous 360-degree camera orbit around a ring of stations",
+   "length_s": 23.5,
+   "cover_layout": "two lines bottom third, SPARKLER white / 2,000°F orange",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": "One take, 23.5 s, af_heart 1.1, one 360-degree orbit. Gate 50.0/60.6 PASS, motion_check no dead stretch. Fixed after QA: first script said 'nine times hotter' (Fahrenheit ratio is misleading), now '+1,800 degrees past boiling'. Weak spots: about 1 s of empty deck while the camera travels from the ER sign to the bucket (about 14 s); sparklers at the ingot/skin stations are small; ingot melt and burn mark are illustrations, and the skin pad is an abstract pad, not a person."
+ },
+ {
   "file": "2-times-square-ball-17x.mp4",
   "cover": "2-times-square-ball-17x.jpg",
   "slot": "explainer",
