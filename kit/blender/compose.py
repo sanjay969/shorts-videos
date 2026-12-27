@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Blender frames + captions + labels + sound -> 1080x1920 mp4, 30 fps.
-python3 compose.py frames/ tl.json mix.wav out.mp4 [--labels labels.json] [--accent F5B32E] [--crf 18] [--still 3.2 cover.jpg]
+python3 compose.py frames/ tl.json mix.wav out.mp4 [--labels labels.json] [--accent F5B32E] [--crf 18] [--still 3.2 cover.jpg] [--blur 0.4]
+--blur: motion blur, as the part of a frame the shutter stays open (0.4 = default, 0.5 = strong film look, 0 = off). It follows the measured
+movement of every pixel in the render, so still things, captions and labels stay sharp.
 tl.json comes from ../one-frame/engine/tts.py (word times), mix.wav from your own copy of audio.py.
 labels.json: [{"t0":4.1,"t1":7,"text":"1,000 F","x":620,"y":700,"px":420,"py":980,"big":false}]
   x,y = text centre and px,py = the spot it points at (leave px,py out for no line), in 1080x1920 pixels.
@@ -11,7 +13,7 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 ap = argparse.ArgumentParser()
 for a in ('frames', 'tl', 'audio', 'out'): ap.add_argument(a)
-ap.add_argument('--labels'); ap.add_argument('--accent', default='F5B32E'); ap.add_argument('--crf', default='18'); ap.add_argument('--still', nargs=2)
+ap.add_argument('--labels'); ap.add_argument('--accent', default='F5B32E'); ap.add_argument('--crf', default='18'); ap.add_argument('--still', nargs=2); ap.add_argument('--blur', type=float, default=.4)
 A = ap.parse_args(); W, H = 1080, 1920
 F = sorted(glob.glob(A.frames.rstrip('/') + '/*.png')); T = json.load(open(A.tl)); L = json.load(open(A.labels)) if A.labels else []
 N = round(T['total'] * 30)
@@ -49,8 +51,23 @@ def overlay(t):
         if not l.get('big'): d.rounded_rectangle([x - hw, y - hh, x + hw, y + hh], 18, fill=(14, 15, 19, int(215 * k)))
         d.text((x, y), l['text'], font=f, anchor='mm', fill=(*(acc if l.get('accent') else (255, 255, 255)), al), stroke_width=10 if l.get('big') else 0, stroke_fill=(12, 12, 16, al))
     return np.asarray(im) if used else None
+_flow = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+def blurred(i):
+    i = min(i, len(F) - 1); v = cv2.imread(F[i])
+    if A.blur <= 0 or len(F) < 2: return v
+    a, b = (i, i + 1) if i + 1 < len(F) else (i, i - 1)
+    g = [cv2.cvtColor(cv2.imread(F[k]), cv2.COLOR_BGR2GRAY) for k in (a, b)]
+    f = _flow.calc(g[0], g[1], None); h, w = g[0].shape; X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+    # trust the movement only where the next frame really shows the same thing there (lights switching on are not movement)
+    e = cv2.GaussianBlur(cv2.absdiff(g[0], cv2.remap(g[1], X + f[..., 0], Y + f[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)).astype(np.float32), (0, 0), 2)
+    f = cv2.GaussianBlur(f * np.clip((26 - e) / 14, 0, 1)[..., None], (0, 0), 2.5); m = np.hypot(f[..., 0], f[..., 1]); f *= np.minimum(1, w * .12 / np.maximum(m, 1e-3))[..., None]
+    L = float(np.percentile(m, 99.5)) * A.blur
+    if L < .7: return v
+    n = int(np.clip(np.ceil(L), 5, 25)) | 1; acc_ = np.zeros(v.shape, np.float32)
+    for q in np.linspace(-.5, .5, n): acc_ += cv2.remap(v, X - f[..., 0] * float(q * A.blur), Y - f[..., 1] * float(q * A.blur), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return np.clip(acc_ / n + .5, 0, 255).astype(np.uint8)
 def frame(i):
-    v = cv2.resize(cv2.imread(F[min(i, len(F) - 1)]), (W, H), interpolation=cv2.INTER_LANCZOS4); v = cv2.addWeighted(v, 1.45, cv2.GaussianBlur(v, (0, 0), 1.6), -.45, 0)
+    v = cv2.resize(blurred(i), (W, H), interpolation=cv2.INTER_LANCZOS4); v = cv2.addWeighted(v, 1.45, cv2.GaussianBlur(v, (0, 0), 1.6), -.45, 0)
     o = overlay(i / 30)
     if o is not None:
         r = np.where(o[..., 3].any(1))[0]

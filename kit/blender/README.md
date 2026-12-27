@@ -42,8 +42,9 @@ Examples: example_glass.py (sun through a glass ball burns a table), example_poo
 ## From frames to finished Short
 1. Voice and word times: copy ../one-frame/engine/tts.py, write lines.json, run it (needs kokoro.onnx and voices.bin one folder up) -> tl.json, v0.wav, v1.wav ...
 2. Scene: your own scene file that reads tl.json for its timing, uses modes.py and the 12 points as in example_coin.py, and renders frames/0000.png ... for round(total*30) frames. Existing frames are skipped, so a stopped render resumes.
-3. Sound: your own audio.py (start from ../one-frame/engine/audio.py; recorded effects from the npm package @fastmotion/sfx) -> mix.wav. Listen for the right file by its exact name; never pick a sound by a loose word match.
-4. `python3 compose.py frames tl.json mix.wav final.mp4 --labels labels.json`; cover: add `--still <seconds> cover.jpg`.
+3. Sound: your own audio.py (start from mix.py here: sfx.json lists recorded effects from the npm package @fastmotion/sfx by time) -> mix.wav. Listen for the right file by its exact name; never pick a sound by a loose word match.
+4. `python3 compose.py frames tl.json mix.wav final.mp4 --labels labels.json`; cover: add `--still <seconds> --blur 0 cover.jpg` in the order `--blur 0 --still <seconds> cover.jpg`.
+   Motion blur (owner, 28 Dec 2026: in every video) is on by default at 0.4 and needs no extra render time. Leave `use_motion_blur` off in Blender, or the blur doubles. Lower it to 0.25 if a fast move hides something the viewer must read.
 
 ## Time budget (2 CPU cores)
 Render 3 test frames (start, busiest, end) at final settings. seconds per frame x total*30 = render time for one Short. Cheapest savings first: fewer glass/water layers and lights in view, 6 samples instead of 9, 432 wide instead of 480. Never below 432 wide or 6 samples. Then shorten the script.
