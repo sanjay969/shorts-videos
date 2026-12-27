@@ -1,0 +1,9 @@
+{
+  "noise": true,
+  "pbr": true,
+  "refraction": true,
+  "caustics": true,
+  "soft_shadows": true,
+  "fresnel": true,
+  "gi": true
+}

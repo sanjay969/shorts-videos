@@ -22,3 +22,19 @@ Realistic look first; never mix in low-poly packs. Save the source page and lice
 - Mixamo (royalty free): people and body movement. Never commit the raw files: this repo is public.
 - BlenderKit (royalty free or CC0): cars, buildings, furniture. Needs the add-on; never commit the raw files.
 - Sketchfab: only models marked CC0 or CC-BY, with credit. No brands or film characters.
+
+## 7 look modes (owner, 27 Dec 2026): modes.py, switches in modes.json
+Use the modes a scene needs, not all by force. `off=4` or `off=all` on the command line switches modes off for one render (run from this folder, or copy modes.json along, for the file to count).
+
+| Mode | Use it when |
+|---|---|
+| 1 noise | always: wood, stone, dust, smoke, wear on metal |
+| 2 pbr | always: real roughness, metal and bump |
+| 3 refraction | glass, water, ice, gems, lenses |
+| 4 caustics | sunlight through glass or water onto a surface |
+| 5 soft_shadows | always; larger light = softer shadow |
+| 6 fresnel | polished wood, water, car paint, tiles, plastic |
+| 7 gi | always; matters most indoors and in shade |
+
+Caustics are traced in numpy (Caustic, sphere_caustic, refract) and added to the receiving surface, which must be flat and horizontal. Cycles' own shadow caustics broke up near the focus point.
+Examples: example_glass.py (sun through a glass ball burns a table), example_pool.py (ring under moving water). About 15-20 s per frame at 480 wide, 9 samples, 2 cores. Reuse the technique, never the topic or set.
