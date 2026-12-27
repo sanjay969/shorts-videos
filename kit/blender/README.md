@@ -49,3 +49,7 @@ Examples: example_glass.py (sun through a glass ball burns a table), example_poo
 ## Time budget (2 CPU cores)
 Render 3 test frames (start, busiest, end) at final settings. seconds per frame x total*30 = render time for one Short. Cheapest savings first: fewer glass/water layers and lights in view, 6 samples instead of 9, 432 wide instead of 480. Never below 432 wide or 6 samples. Then shorten the script.
 Keep the render process alive by waiting for it in the foreground in calls of up to 10 minutes; a process left running after the reply ends is stopped.
+
+## Two complete Shorts to learn from (28 Dec 2026)
+full_village.py (27.7 s, 1879 model village) and full_party.py (24.4 s, a glass that fills itself): whole scene files that read tl.json. labels_example.py shows labels that follow moving objects. Measured: 480 wide, 7 samples, about 12-13 s per frame, so 2.5 to 3 hours per Short on 2 cores. Run one render at a time; two at once take the same total.
+Copy the technique (camera key list, state(f), object-colour lights, counters, loop), never the set, objects or story.
