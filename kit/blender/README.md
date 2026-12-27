@@ -1,6 +1,6 @@
 # Blender kit (owner, 27 Dec 2026: all new video work moves to Blender, with ready-made objects)
 
-Not used by the daily build yet. It becomes the build method after the owner approves one full Short.
+Length: up to 58 s, see LENGTH AND NEVER BORING in RUNBOOK.md. Not used by the daily build yet. It becomes the build method after the owner approves one full Short.
 
 Setup: `pip install --break-system-packages bpy` (needs Python 3.13; tested with bpy 5.3.1, CPU only).
 Run: `python3 example_coin.py out=fr w=540 spp=6` renders all frames and resumes; `f=0,36,110` renders single frames; `off=2,9` or `off=all` switches points off.

@@ -13,6 +13,15 @@
 - Where a verified one exists, pick a topic tied to a US date or event within the next 7 days.
 - Review about 20 Dec: compare stayed-to-watch and views of the two styles.
 
+### LENGTH AND NEVER BORING (OWNER ORDER, 27 Dec 2026) - replaces every older Shorts length rule in this file
+- Shorts may run up to 1 minute: hard cap 58 s including the sign-off. The story decides the length. Never stretch, repeat or slow down to fill time; if a beat adds nothing new, cut it.
+- One Short per day is LONGER (40-58 s), the other SHORT (22-32 s). Swap which slot is the longer one every day, so length can be compared fairly. meta.json carries "length_s".
+- Eye-catching: frame 1 is one huge striking thing in action, strong contrast between it and the background, one accent colour.
+- Something new every 3-4 s: a new object, scale jump, reveal, number, close-up or change of light. Never the same framing for over 4 s.
+- A longer Short needs a mini-hook about every 10-12 s (an open question or "but here is the strange part") and a twist or biggest visual between 60% and 80%. Hold the main answer until the last quarter.
+- Test before rendering: read the script beat by beat. If a viewer could guess the next beat or skip one, rewrite it.
+- `python3 kit/tall-tale/tools/motion_check.py <final.mp4>` must report no dead stretch over 1 s.
+
 ### 12-POINT QUALITY REVIEW (owner, 27 Dec 2026)
 Every Short goes through `kit/quality_review.py` after the opening gate. Switches, commands and what each point does: end of `kit/one-frame/README.md`. The owner turns a point on or off in `kit/one-frame/engine/quality.json`; the build job never changes that file.
 
@@ -47,7 +56,7 @@ Data so far (insights.md): US viewers watch longer (38 s vs 28 s), US-rooted sto
 
 1. **Topic mix every day:** 2 US-rooted mysteries / strange true stories plus 1 timely US hook (holiday, news, anniversary this week). Never 3 of the same theme (no more single-person "pinned" days unless the owner pins them).
 2. **First 1 second decides everything:** the strangest fact with a number, spoken and on screen, and frame 1 already in motion. No intro, no title card.
-3. **Retention:** 20-30 s, a visual change every 1-2 s, captions on every word. The last spoken sentence is always COMPLETE (owner, 29 Nov 2026); the replay loop is done with the picture (last shot returns to the cover framing), never by cutting the sentence.
+3. **Retention:** length per LENGTH AND NEVER BORING, a visual change every 1-2 s, captions on every word. The last spoken sentence is always COMPLETE (owner, 29 Nov 2026); the replay loop is done with the picture (last shot returns to the cover framing), never by cutting the sentence.
 4. **Comment bait:** the description and the last on-screen beat ask one simple either/or question ("Would you have brought him back?"). Comments push Shorts in the feed.
 5. **Subscriber conversion:** one 2-second subscribe beat at ~70%, phrased as a promise ("Subscribe for one strange true story every night"; owner 1 Dec 2026: always say "Subscribe", never "Follow"), never at the start.
 6. **Series identity:** keep the same character style, caption style and music bed, so a viewer recognises the channel in 1 frame.
@@ -213,7 +222,7 @@ Build and long jobs: read `plan/next-build.json` first and follow its `shorts`, 
 4. (29 Nov, widened 2 Dec) Title = concrete number / $ / clock time + one real person or object, under 50 chars. The 3 titles of one ET day use 3 DIFFERENT formulas (What Happens If… / quote or clock time / number + noun / question); no "He …" opener two days running. Evidence 2 Dec: slot-3 titles opened "He …" 3 times in 4 days.
 5. (29 Nov) Cover text max 3 words, trailer Shorts included (29 Nov trailer had 4: "5 BOMBERS GOT LOST"). Long job checks the word count before pushing. (1 Dec pm) Trailer TITLE = exact clock time or place detail + the open fact ("He Rode Up at 1:15 AM. No Camera Saw Him Leave" = 715 public views in 6.6 h, best trailer; "Flight 19: His Students Begged Him to Fly West" = 451 in 30 h).
 6. (29 Nov) If the long job already queued a trailer Short for an ET date, the daily build only fills the missing slots (max 3 Shorts per date).
-7. (30 Nov, replaces 29 Nov) Length: HARD CAP 28.0 s, target 22-27 s. Evidence: 29 Nov both new Shorts ran 29 s; Mothman Part 1 (29 s) = 160 public views in 3.2 h vs 22-26 s Shorts on 28 Nov reaching 880-1,130.
+7. (superseded 27 Dec 2026 by the owner: see LENGTH AND NEVER BORING) Old length evidence: 29 Nov both new Shorts ran 29 s; Mothman Part 1 (29 s) = 160 public views in 3.2 h vs 22-26 s Shorts on 28 Nov reaching 880-1,130.
 8. (29 Nov, re-confirmed 30 Nov) The long job pushes the long before 8:00 PM ET so it uploads in the 8:15 PM ET slot. 30 Nov: Shaffer long went up 9:05 PM ET (render 95 min + x265 45 min) - start the final render within ~60 min of the run start. 2 Dec: Welden long uploaded 9:02 PM ET (1 min after the trailer slot) after a 1-fps first chunk and 2 render restarts: benchmark the scene (instanced far trees, &shadow=1024&nobokeh=1) BEFORE the final render; max 1 restart.
 9. (1 Dec, replaces 29 Nov pm title rule, now covered by 4 + 13) Daily Shorts tell stories that HAVE an answer (a why/how the Short pays off). Pure "vanished / no one knows" mysteries go to long videos, their trailer Shorts and Part 1 cliffhangers only. Evidence (avg view %, 22-28 Nov): answer stories Black Friday named by cops 92.9%, turkey pardon 91.7%, Thanksgiving what-if 73.3%, Macy's balloons 67.7% vs no-answer mysteries 27 Men vanished 46.9%, Roanoke 50.8%, 600-yr book 50.2%, JFK witness 54.3%. Length is NOT the driver (Black Friday 30 s = 92.9%, 27 Men 27 s = 46.9%).
 10. (29 Nov, OWNER DECISION, Sanjay: "end full baat nai ho pa rhi") The last spoken line of every Short is a COMPLETE sentence with ~0.6 s of breath after it (script.json "outro": 0.6). Never end mid-sentence or on a hanging word ("because", "and", "until"). This replaces the old "last line leads straight back into the first line" loop rule everywhere, including the build prompt's retention rule. Loop with the picture instead: the last shot returns to the cover framing. Evidence: 29 Nov series Short ended "...don't try it, because" and the owner flagged it as cut off.
