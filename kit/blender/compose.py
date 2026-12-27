@@ -4,6 +4,7 @@ python3 compose.py frames/ tl.json mix.wav out.mp4 [--labels labels.json] [--acc
 tl.json comes from ../one-frame/engine/tts.py (word times), mix.wav from your own copy of audio.py.
 labels.json: [{"t0":4.1,"t1":7,"text":"1,000 F","x":620,"y":700,"px":420,"py":980,"big":false}]
   x,y = text centre and px,py = the spot it points at (leave px,py out for no line), in 1080x1920 pixels.
+  "cut":true = no fade (counters), "size":px, "accent":true = accent colour, "big":true = no box.
   px,py may also be lists with one value per frame of the label, so the line follows a moving object (bpy_extras.object_utils.world_to_camera_view)."""
 import argparse, glob, json, subprocess, sys
 import cv2, numpy as np
@@ -39,14 +40,14 @@ def overlay(t):
         used = True; break
     for l in L:
         if not l['t0'] <= t < l['t1']: continue
-        k = min(sm((t - l['t0']) / .3), sm((l['t1'] - t) / .2)); al = int(255 * k); f = font(120 if l.get('big') else 54); used = True
+        k = 1 if l.get('cut') else min(sm((t - l['t0']) / .3), sm((l['t1'] - t) / .2)); al = int(255 * k); f = font(l.get('size', 120 if l.get('big') else 54)); used = True
         i = int((t - l['t0']) * 30); at = lambda v: v[min(i, len(v) - 1)] if isinstance(v, list) else v
         hw = f.getlength(l['text']) / 2 + 26; hh = f.size * .78; x = min(max(l['x'], 60 + hw), W - 60 - hw); y = l['y']
         if 'px' in l:
             px, py = at(l['px']), at(l['py']); q = (x, y + (hh if py > y else -hh)); e = (q[0] + (px - q[0]) * k, q[1] + (py - q[1]) * k)
             d.line([q, e], fill=(0, 0, 0, al // 2), width=9); d.line([q, e], fill=(*acc, al), width=5); d.ellipse([e[0] - 11, e[1] - 11, e[0] + 11, e[1] + 11], fill=(*acc, al))
         if not l.get('big'): d.rounded_rectangle([x - hw, y - hh, x + hw, y + hh], 18, fill=(14, 15, 19, int(215 * k)))
-        d.text((x, y), l['text'], font=f, anchor='mm', fill=(255, 255, 255, al), stroke_width=10 if l.get('big') else 0, stroke_fill=(12, 12, 16, al))
+        d.text((x, y), l['text'], font=f, anchor='mm', fill=(*(acc if l.get('accent') else (255, 255, 255)), al), stroke_width=10 if l.get('big') else 0, stroke_fill=(12, 12, 16, al))
     return np.asarray(im) if used else None
 def frame(i):
     v = cv2.resize(cv2.imread(F[min(i, len(F) - 1)]), (W, H), interpolation=cv2.INTER_LANCZOS4); v = cv2.addWeighted(v, 1.45, cv2.GaussianBlur(v, (0, 0), 1.6), -.45, 0)
