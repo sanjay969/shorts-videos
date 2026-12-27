@@ -1,19 +1,43 @@
 {
- "generated_utc": "2026-12-26T08:46:11.087115Z",
+ "generated_utc": "2026-12-27T03:43:34.133084Z",
  "errors": [],
  "channel": {
-  "viewCount": "77365",
+  "viewCount": "77487",
   "subscriberCount": "74",
   "hiddenSubscriberCount": false,
-  "videoCount": "86"
+  "videoCount": "88"
  },
  "videos_public": [
+  {
+   "id": "1yFkmOkTlx0",
+   "title": "Times Square's Ball Is 17x Heavier Than 1907's",
+   "published": "2026-12-27T00:34:36Z",
+   "duration": "PT25S",
+   "views": 691,
+   "likes": 14,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
+  {
+   "id": "W-jSq28k6ME",
+   "title": "What Happens If You Touch a Lit Sparkler",
+   "published": "2026-12-26T23:03:45Z",
+   "duration": "PT24S",
+   "views": 841,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
   {
    "id": "AjS4WAkzSd8",
    "title": "2026's Biggest IPOs, Stacked in $100 Bills",
    "published": "2026-12-26T00:34:41Z",
    "duration": "PT27S",
-   "views": 64,
+   "views": 100,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -25,8 +49,8 @@
    "title": "What Happens If You Walk on Thin Ice",
    "published": "2026-12-25T23:03:24Z",
    "duration": "PT25S",
-   "views": 819,
-   "likes": 6,
+   "views": 822,
+   "likes": 7,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -37,8 +61,8 @@
    "title": "The Christmas Eve Violin That Beat the Wire",
    "published": "2026-12-25T00:33:39Z",
    "duration": "PT28S",
-   "views": 383,
-   "likes": 8,
+   "views": 540,
+   "likes": 9,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -49,8 +73,8 @@
    "title": "What Happens If You Pop Champagne",
    "published": "2026-12-24T23:03:20Z",
    "duration": "PT28S",
-   "views": 862,
-   "likes": 13,
+   "views": 923,
+   "likes": 17,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -61,7 +85,7 @@
    "title": "Nobody Signed the Poem With Santa's Reindeer",
    "published": "2026-12-24T00:33:47Z",
    "duration": "PT24S",
-   "views": 795,
+   "views": 796,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -73,7 +97,7 @@
    "title": "What If Santa Visited Every Home in One Night",
    "published": "2026-12-23T23:03:55Z",
    "duration": "PT28S",
-   "views": 1072,
+   "views": 1082,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -85,7 +109,7 @@
    "title": "6.8 Million Fans: A World Cup Record",
    "published": "2026-12-23T00:33:21Z",
    "duration": "PT25S",
-   "views": 1012,
+   "views": 1011,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -97,7 +121,7 @@
    "title": "What Happens If You Fly With Frost on the Wing",
    "published": "2026-12-22T23:02:48Z",
    "duration": "PT26S",
-   "views": 988,
+   "views": 991,
    "likes": 15,
    "comments": 0,
    "privacy": "public",
@@ -121,7 +145,7 @@
    "title": "What Happens If You Hit Black Ice on a Bridge",
    "published": "2026-12-21T23:03:11Z",
    "duration": "PT26S",
-   "views": 964,
+   "views": 966,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
@@ -169,7 +193,7 @@
    "title": "What Happens If Your Pipes Freeze",
    "published": "2026-12-19T23:02:29Z",
    "duration": "PT25S",
-   "views": 969,
+   "views": 970,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
@@ -205,7 +229,7 @@
    "title": "Boston Dumped So Much Tea It Piled Up",
    "published": "2026-12-17T00:33:52Z",
    "duration": "PT27S",
-   "views": 99,
+   "views": 100,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -583,30 +607,6 @@
    "privacy": "public",
    "upload_status": "processed",
    "reject_reason": null
-  },
-  {
-   "id": "UqKZDOkpLx0",
-   "title": "It Chased Their Car at 100 MPH (Part 1)",
-   "published": "2026-11-30T00:31:59Z",
-   "duration": "PT29S",
-   "views": 392,
-   "likes": 7,
-   "comments": 1,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
-  },
-  {
-   "id": "N5Vb9zpFQZ0",
-   "title": "What Happens If You Don't Sleep for 11 Days",
-   "published": "2026-11-29T23:01:48Z",
-   "duration": "PT29S",
-   "views": 1136,
-   "likes": 18,
-   "comments": 2,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
   }
  ],
  "by_video_7d": {
@@ -624,24 +624,24 @@
   ],
   "rows": [
    [
-    "k14jzkc8KDc",
-    1087,
-    524,
-    150,
-    14,
-    63.24999999999999,
-    2,
+    "97S5OV3sj4Q",
+    1054,
+    638,
+    201,
     15,
+    56.89999999999999,
+    0,
+    2,
     0,
     0
    ],
    [
     "PGb4zGTHgrc",
-    1035,
-    594,
-    191,
+    1053,
+    605,
+    194,
     16,
-    61.260000000000005,
+    61.11,
     1,
     21,
     0,
@@ -660,14 +660,26 @@
     0
    ],
    [
-    "jvAuBN-WSzw",
-    967,
-    468,
-    141,
-    15,
-    60.14000000000001,
+    "wd5QC3ggU8I",
+    986,
+    547,
+    199,
+    18,
+    75.3,
+    1,
+    4,
     0,
-    10,
+    0
+   ],
+   [
+    "1JZqE1P-zhs",
+    982,
+    574,
+    162,
+    14,
+    54.33,
+    0,
+    15,
     0,
     0
    ],
@@ -684,48 +696,12 @@
     0
    ],
    [
-    "1JZqE1P-zhs",
-    919,
-    539,
-    151,
-    14,
-    54.43,
-    0,
-    13,
-    0,
-    0
-   ],
-   [
-    "97S5OV3sj4Q",
-    907,
-    547,
-    169,
-    15,
-    55.71,
-    0,
-    2,
-    0,
-    0
-   ],
-   [
-    "wd5QC3ggU8I",
-    886,
-    492,
-    179,
-    18,
-    75.76,
-    1,
-    4,
-    0,
-    0
-   ],
-   [
     "tjpKFu_p-cY",
-    790,
-    451,
-    109,
+    802,
+    459,
+    111,
     12,
-    52.77,
+    52.99,
     2,
     6,
     0,
@@ -744,26 +720,74 @@
     0
    ],
    [
-    "G6ihvSW6lyk",
-    175,
-    97,
-    25,
-    12,
-    51.82,
+    "3hqmhH2V9wA",
+    516,
+    283,
+    76,
+    14,
+    51.239999999999995,
     0,
-    2,
+    8,
+    0,
+    0
+   ],
+   [
+    "EKy8ler6XzQ",
+    208,
+    123,
+    32,
+    13,
+    48.93,
+    0,
+    5,
+    0,
+    0
+   ],
+   [
+    "jvAuBN-WSzw",
+    163,
+    84,
+    25,
+    15,
+    60.25,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    "k14jzkc8KDc",
+    110,
+    55,
+    16,
+    15,
+    69.35,
+    1,
+    0,
     0,
     0
    ],
    [
     "-DoDPRL0F2k",
-    149,
-    90,
-    25,
-    15,
-    60.06,
+    107,
+    67,
+    17,
+    14,
+    55.76,
     0,
     4,
+    0,
+    0
+   ],
+   [
+    "G6ihvSW6lyk",
+    94,
+    52,
+    14,
+    14,
+    57.26,
+    0,
+    1,
     0,
     0
    ],
@@ -781,11 +805,11 @@
    ],
    [
     "0zNpmGZwtIs",
-    11,
+    12,
     4,
     1,
-    13,
-    48.85,
+    16,
+    61.64999999999999,
     0,
     0,
     0,
@@ -793,35 +817,11 @@
    ],
    [
     "HChLvD71Y9o",
-    6,
-    3,
-    0,
-    16,
-    58.3,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "ObUXq52xsds",
-    6,
-    1,
-    1,
-    54,
-    99.09,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "VQnv7FZXeTc",
-    6,
+    7,
     4,
-    0,
-    10,
-    37.59,
+    1,
+    15,
+    54.44,
     0,
     0,
     0,
@@ -856,8 +856,20 @@
     4,
     2,
     0,
-    14,
-    57.14,
+    7,
+    27.67,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "VQnv7FZXeTc",
+    4,
+    2,
+    0,
+    6,
+    24.18,
     0,
     0,
     0,
@@ -900,6 +912,18 @@
     0
    ],
    [
+    "nsewuA6BzeE",
+    3,
+    2,
+    7,
+    211,
+    42.22,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
     "1kfidDVWTVw",
     2,
     1,
@@ -936,18 +960,6 @@
     0
    ],
    [
-    "nsewuA6BzeE",
-    2,
-    2,
-    7,
-    211,
-    42.22,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "u-MZpwTc51o",
     2,
     1,
@@ -966,18 +978,6 @@
     0,
     7,
     26.979999999999997,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "-wP4No1l0wc",
-    1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -1020,18 +1020,6 @@
     0
    ],
    [
-    "K23NTWkeYSk",
-    1,
-    1,
-    0,
-    26,
-    98.52,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "KE_ab8u98hA",
     1,
     0,
@@ -1044,7 +1032,19 @@
     0
    ],
    [
-    "NJcYyoaXbUI",
+    "ObUXq52xsds",
+    1,
+    1,
+    0,
+    54,
+    99.09,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "aVBDJT-Bqxw",
     1,
     0,
     0,
@@ -1180,18 +1180,6 @@
     1
    ],
    [
-    "rp5uMPV4gvI",
-    1173,
-    615,
-    174,
-    14,
-    64.06,
-    3,
-    14,
-    0,
-    1
-   ],
-   [
     "N5Vb9zpFQZ0",
     1136,
     642,
@@ -1217,11 +1205,11 @@
    ],
    [
     "k14jzkc8KDc",
-    1087,
-    524,
+    1086,
+    523,
     150,
     14,
-    63.24999999999999,
+    63.34000000000001,
     2,
     15,
     0,
@@ -1265,23 +1253,47 @@
    ],
    [
     "HChLvD71Y9o",
-    1057,
-    569,
-    218,
+    1059,
+    570,
+    219,
     20,
-    72.33,
+    72.28,
     0,
     19,
     0,
     0
    ],
    [
+    "97S5OV3sj4Q",
+    1054,
+    638,
+    201,
+    15,
+    56.89999999999999,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    "PGb4zGTHgrc",
+    1053,
+    605,
+    194,
+    16,
+    61.11,
+    1,
+    21,
+    0,
+    0
+   ],
+   [
     "6MDYXcHxWVI",
-    1044,
-    592,
+    1045,
+    593,
     209,
     19,
-    75.46,
+    75.37,
     1,
     22,
     0,
@@ -1312,18 +1324,6 @@
     0
    ],
    [
-    "PGb4zGTHgrc",
-    1035,
-    594,
-    191,
-    16,
-    61.260000000000005,
-    1,
-    21,
-    0,
-    0
-   ],
-   [
     "6Ej0l0sWsx4",
     1027,
     606,
@@ -1348,6 +1348,18 @@
     1
    ],
    [
+    "0zNpmGZwtIs",
+    1007,
+    567,
+    189,
+    17,
+    64.06,
+    1,
+    7,
+    0,
+    0
+   ],
+   [
     "2BYfnNTtXo8",
     1006,
     545,
@@ -1356,18 +1368,6 @@
     60.45,
     3,
     15,
-    0,
-    0
-   ],
-   [
-    "0zNpmGZwtIs",
-    1005,
-    566,
-    189,
-    17,
-    64.06,
-    1,
-    7,
     0,
     0
    ],
@@ -1468,6 +1468,18 @@
     0
    ],
    [
+    "wd5QC3ggU8I",
+    986,
+    547,
+    199,
+    18,
+    75.3,
+    1,
+    4,
+    0,
+    0
+   ],
+   [
     "K23NTWkeYSk",
     983,
     434,
@@ -1477,6 +1489,18 @@
     0,
     17,
     1,
+    0
+   ],
+   [
+    "1JZqE1P-zhs",
+    982,
+    574,
+    162,
+    14,
+    54.33,
+    0,
+    15,
+    0,
     0
    ],
    [
@@ -1540,18 +1564,6 @@
     0
    ],
    [
-    "Razs_4cSFqs",
-    960,
-    348,
-    111,
-    16,
-    63.13999999999999,
-    3,
-    12,
-    0,
-    1
-   ],
-   [
     "NJcYyoaXbUI",
     959,
     382,
@@ -1564,60 +1576,12 @@
     0
    ],
    [
-    "GXnKlS_62-w",
-    924,
-    307,
-    87,
-    12,
-    47.61,
-    0,
-    5,
-    0,
-    0
-   ],
-   [
-    "1JZqE1P-zhs",
-    919,
-    539,
-    151,
-    14,
-    54.43,
-    0,
-    13,
-    0,
-    0
-   ],
-   [
-    "97S5OV3sj4Q",
-    907,
-    547,
-    169,
-    15,
-    55.71,
-    0,
-    2,
-    0,
-    0
-   ],
-   [
-    "wd5QC3ggU8I",
-    886,
-    492,
-    179,
-    18,
-    75.76,
-    1,
-    4,
-    0,
-    0
-   ],
-   [
     "tjpKFu_p-cY",
-    790,
-    451,
-    109,
+    802,
+    459,
+    111,
     12,
-    52.77,
+    52.99,
     2,
     6,
     0,
@@ -1648,6 +1612,18 @@
     1
    ],
    [
+    "Razs_4cSFqs",
+    604,
+    227,
+    74,
+    16,
+    64.58,
+    3,
+    6,
+    0,
+    0
+   ],
+   [
     "Qy_Yd8AgIHA",
     553,
     185,
@@ -1658,6 +1634,30 @@
     7,
     0,
     1
+   ],
+   [
+    "GXnKlS_62-w",
+    544,
+    192,
+    53,
+    12,
+    48.04,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    "3hqmhH2V9wA",
+    516,
+    283,
+    76,
+    14,
+    51.239999999999995,
+    0,
+    8,
+    0,
+    0
    ],
    [
     "UqKZDOkpLx0",
@@ -1672,14 +1672,26 @@
     1
    ],
    [
-    "GtUzds9Ox-8",
-    233,
-    117,
+    "EKy8ler6XzQ",
+    208,
+    123,
     32,
-    14,
-    50.64999999999999,
+    13,
+    48.93,
     0,
-    6,
+    5,
+    0,
+    0
+   ],
+   [
+    "rp5uMPV4gvI",
+    121,
+    61,
+    26,
+    20,
+    91.06,
+    0,
+    -1,
     0,
     0
    ],
@@ -1696,36 +1708,36 @@
     0
    ],
    [
-    "BJDfXIyBmNE",
-    71,
-    28,
-    8,
-    16,
-    57.35,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
     "1bThWQbjIa4",
-    66,
-    28,
-    12,
-    20,
-    65.17,
+    41,
+    16,
+    8,
+    24,
+    78.96,
     0,
     1,
     0,
     0
    ],
    [
-    "f8w64YmA2KA",
-    35,
-    21,
+    "GtUzds9Ox-8",
+    31,
+    18,
     5,
-    13,
-    43.68,
+    16,
+    57.89,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    "BJDfXIyBmNE",
+    23,
+    7,
+    2,
+    18,
+    64.78,
     0,
     1,
     0,
@@ -1733,25 +1745,13 @@
    ],
    [
     "ObUXq52xsds",
-    20,
-    7,
-    3,
-    23,
-    43.43,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "R-dVnvXFZhY",
     16,
-    9,
-    1,
-    10,
-    36.38,
-    0,
+    5,
     2,
+    28,
+    52.62,
+    0,
+    0,
     0,
     0
    ]
@@ -1765,12 +1765,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-11-28",
-    2148,
-    4,
-    4
-   ],
    [
     "2026-11-29",
     3043,
@@ -1911,7 +1905,7 @@
    ],
    [
     "2026-12-22",
-    1739,
+    1729,
     0,
     1
    ],
@@ -1920,6 +1914,12 @@
     2107,
     3,
     2
+   ],
+   [
+    "2026-12-24",
+    1080,
+    0,
+    0
    ]
   ]
  },
@@ -1931,31 +1931,31 @@
   "rows": [
    [
     "SHORTS",
-    9172
+    8336
    ],
    [
     "YT_SEARCH",
-    436
+    420
    ],
    [
     "YT_OTHER_PAGE",
-    53
+    50
    ],
    [
     "YT_CHANNEL",
-    32
+    30
+   ],
+   [
+    "SUBSCRIBER",
+    7
    ],
    [
     "NO_LINK_OTHER",
     5
    ],
    [
-    "SUBSCRIBER",
-    5
-   ],
-   [
     "EXT_URL",
-    5
+    4
    ],
    [
     "HASHTAGS",
@@ -1975,31 +1975,31 @@
   "rows": [
    [
     "US",
-    6933
+    6297
    ],
    [
     "IN",
-    376
+    303
    ],
    [
     "PH",
-    341
+    275
    ],
    [
     "CA",
-    276
-   ],
-   [
-    "AU",
-    208
+    269
    ],
    [
     "GB",
-    199
+    264
+   ],
+   [
+    "AU",
+    207
    ],
    [
     "ID",
-    108
+    65
    ],
    [
     "BD",
@@ -2023,35 +2023,35 @@
   "rows": [
    [
     "US",
-    31798
+    31471
    ],
    [
     "PH",
-    2175
+    1961
    ],
    [
     "IN",
-    1441
+    1330
    ],
    [
     "CA",
-    673
+    630
    ],
    [
     "AU",
-    529
+    479
    ],
    [
     "GB",
-    465
+    478
    ],
    [
     "ID",
-    356
+    268
    ],
    [
     "MY",
-    174
+    116
    ],
    [
     "ZA",
@@ -2072,7 +2072,7 @@
   "rows": [
    [
     "YT_SEARCH",
-    4,
+    5,
     4
    ],
    [
@@ -2179,37 +2179,37 @@
    [
     "age13-17",
     "female",
-    5.3
+    5
    ],
    [
     "age13-17",
     "male",
-    19.3
+    20.4
    ],
    [
     "age18-24",
     "female",
-    0.9
+    1
    ],
    [
     "age18-24",
     "male",
-    9.3
+    8.7
    ],
    [
     "age25-34",
     "female",
-    7.4
+    7.1
    ],
    [
     "age25-34",
     "male",
-    19
+    17.5
    ],
    [
     "age35-44",
     "female",
-    11.4
+    12.6
    ],
    [
     "age35-44",
@@ -2219,12 +2219,12 @@
    [
     "age45-54",
     "female",
-    5.1
+    5.5
    ],
    [
     "age45-54",
     "male",
-    8.2
+    8
    ]
   ]
  },
