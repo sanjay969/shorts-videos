@@ -1,5 +1,60 @@
 [
  {
+  "file": "1-stay-awake-24-hours.mp4",
+  "cover": "1-stay-awake-24-hours.jpg",
+  "slot": "series",
+  "style": "one-frame",
+  "title": "What Happens If You Stay Awake Until Midnight",
+  "cover_text": "AWAKE 24 HOURS",
+  "hook": "Your eyelid droops, and you don't even notice.",
+  "description": "What happens if you stay up until midnight on New Year's Eve? CDC/NIOSH says 17 hours awake is similar to a 0.05% blood alcohol level and 24 hours awake is similar to 0.10%, above the US driving limit of 0.08. In a Williamson and Feyer study, response speeds were up to 50% slower on some tests. If you're up that late, get a ride. Subscribe for tomorrow's what-if.\n#whatif #sleep #newyearseve #science #shorts",
+  "tags": [
+   "what if",
+   "stay awake",
+   "sleep deprivation",
+   "new years eve",
+   "drowsy driving",
+   "sleep",
+   "science"
+  ],
+  "source_tag": "Trend: New Year's Eve in 4 days. 17 h = ~0.05% BAC, 24 h = ~0.10% (above US 0.08): CDC/NIOSH 'Impaired Performance' page; 17-19 h performance equal or worse than 0.05% BAC and response speeds up to 50% slower for some tests: Williamson & Feyer, Occup Environ Med 2000 (PMC1739867). Advice 'don't drive, get a ride' is ours. No politics, no real person.",
+  "sources": [
+   "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1739867"
+  ],
+  "variety": {
+   "hook_type": "object close-up: giant bloodshot eye, eyelid droops then snaps open with BAC counter",
+   "structure": "eye hook with BAC counter and reaction bar, rewind, alarm clock builds (7 AM to 11:59), BAC gauge builds to 0.05, reaction race builds, gauge to 0.10, steering wheel + no-drive sign builds, bed builds, loop to the eye",
+   "opening_shot": "huge bloodshot green eye in a gold gimbal, lids half closed, filling the frame",
+   "palette": "night navy bedroom + warm gold, one amber accent",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera glide along a bedroom wall of stations",
+   "length_s": 26.03,
+   "cover_layout": "two lines top: AWAKE / 24 HOURS over the eye",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": {
+   "opening_check": "PASS 73.7/84.0",
+   "motion_check": "no dead stretch",
+   "facts": "each claim has 2 sources (CDC + PMC study) or is advice"
+  },
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  }
+ },
+ {
   "file": "2-edison-bulb-night.mp4",
   "cover": "2-edison-bulb-night.jpg",
   "slot": "true story",

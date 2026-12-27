@@ -578,6 +578,21 @@
    "length_s": 25.77,
    "cover_layout": "two lines top: BULB LIT / TOWN",
    "delivery": "af_heart x1.1"
+  },
+  {
+   "date": "2026-12-27",
+   "file": "1-stay-awake-24-hours.mp4",
+   "title": "What Happens If You Stay Awake Until Midnight",
+   "hook_type": "object close-up: giant bloodshot eye, eyelid droops then snaps open with BAC counter",
+   "structure": "eye hook with BAC counter and reaction bar, rewind, alarm clock builds (7 AM to 11:59), BAC gauge builds to 0.05, reaction race builds, gauge to 0.10, steering wheel + no-drive sign builds, bed builds, loop to the eye",
+   "opening_shot": "huge bloodshot green eye in a gold gimbal, lids half closed, filling the frame",
+   "palette": "night navy bedroom + warm gold, one amber accent",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous camera glide along a bedroom wall of stations",
+   "length_s": 26.03,
+   "cover_layout": "two lines top: AWAKE / 24 HOURS over the eye",
+   "delivery": "af_heart x1.1"
   }
  ],
  "long": [
