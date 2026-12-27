@@ -2,6 +2,8 @@ import bpy,math,random,sys,json,os
 from mathutils import Vector,Euler,noise
 A=dict(x.split('=') for x in sys.argv[1:] if '=' in x)
 off=set(A.get('off','').split(','))
+qp=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../one-frame/engine/quality.json') # the owner's 12 switches
+if os.path.exists(qp):off|={k.split('_')[0] for k,v in json.load(open(qp)).items() if not v}
 Q=lambda n:'all' not in off and str(n) not in off
 W=int(A.get('w',540));SPP=int(A.get('spp',40));N=135
 random.seed(4)

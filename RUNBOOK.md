@@ -13,6 +13,12 @@
 - Where a verified one exists, pick a topic tied to a US date or event within the next 7 days.
 - Review about 20 Dec: compare stayed-to-watch and views of the two styles.
 
+### BLENDER IS THE STYLE (OWNER ORDER, 27 Dec 2026) - replaces every older render engine and style rule in this file
+- The owner approved the two Blender samples (glass ball setting wood on fire, gold ring in a pool): all coming videos look like that. Real Blender (bpy, Cycles), realistic materials and light, never a cartoon or game look.
+- Use the 12 points and the 7 look modes: noise, PBR, soft shadows and global illumination in every scene; refraction, caustics and Fresnel wherever the scene has glass, water, polish or sunlight. Prefer topics and sets that show them.
+- How: kit/blender/README.md. Older sections about Three.js, Deep Dive, Tall Tale or cuts apply only to facts, hooks, sound and captions, not to the look.
+- Fallback only when Blender cannot be finished in time: kit/one-frame. Say so in the summary and in meta.json "style".
+
 ### LENGTH AND NEVER BORING (OWNER ORDER, 27 Dec 2026) - replaces every older Shorts length rule in this file
 - Shorts may run up to 1 minute: hard cap 58 s including the sign-off. The story decides the length. Never stretch, repeat or slow down to fill time; if a beat adds nothing new, cut it.
 - One Short per day is LONGER (40-58 s), the other SHORT (22-32 s). Swap which slot is the longer one every day, so length can be compared fairly. meta.json carries "length_s".

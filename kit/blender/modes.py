@@ -4,8 +4,9 @@ In a scene: import modes as Mo; Mo.setup(off='4,7' or 'all' or ''); then the hel
 import bpy, json, os
 NAMES = {1: 'noise', 2: 'pbr', 3: 'refraction', 4: 'caustics', 5: 'soft_shadows', 6: 'fresnel', 7: 'gi'}
 _off = set()
-def setup(off='', config='modes.json'):
+def setup(off='', config=None):
     global _off
+    config = config or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modes.json')
     _off = set(NAMES) if off == 'all' else {int(x) for x in off.split(',') if x}
     if os.path.exists(config):
         _off |= {n for n, k in NAMES.items() if json.load(open(config)).get(k) is False}
