@@ -563,6 +563,21 @@
    "date": "2026-12-26",
    "file": "1-sparkler-2000-degrees.mp4",
    "title": "What Happens If You Touch a Lit Sparkler"
+  },
+  {
+   "date": "2026-12-27",
+   "file": "2-edison-bulb-night.mp4",
+   "title": "Edison's New Year's Eve Night of 53 Lamps",
+   "hook_type": "object close-up: giant glass bulb switching on as the street lights row by row",
+   "structure": "bulb hook with lamp counter, rewind, gas lamp builds, lab/office/street lamps build with counter to 53, train builds, filament close-up, loop to the bulb",
+   "opening_shot": "oversized bulb on an iron pole filling the frame, dim amber, then flash",
+   "palette": "night navy + warm amber, brass",
+   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "captions": "white, amber keyword, y 1420",
+   "transitions": "one continuous moving camera along the street, parts build in view",
+   "length_s": 25.77,
+   "cover_layout": "two lines top: BULB LIT / TOWN",
+   "delivery": "af_heart x1.1"
   }
  ],
  "long": [
