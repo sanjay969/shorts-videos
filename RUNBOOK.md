@@ -13,6 +13,9 @@
 - Where a verified one exists, pick a topic tied to a US date or event within the next 7 days.
 - Review about 20 Dec: compare stayed-to-watch and views of the two styles.
 
+### 12-POINT QUALITY REVIEW (owner, 27 Dec 2026)
+Every Short goes through `kit/quality_review.py` after the opening gate. Switches, commands and what each point does: end of `kit/one-frame/README.md`. The owner turns a point on or off in `kit/one-frame/engine/quality.json`; the build job never changes that file.
+
 ### FIRST 3 SECONDS (12 Dec 2026, from Studio "stayed to watch", 13 Nov - 10 Dec)
 Best: Freeze 6 hours 65%, stairs to nowhere 64%, never cut nails 63%, 115 colonists 62%. Worst: headless chicken 38%, turkey pardon 40%, rod through head 40%, Brian Shaffer 42%. About 1,000 views each, so treat these as working rules to test, not proof.
 1. First sentence: max 10 words, one physical thing the viewer can picture ("Her skin was so hard, the needle wouldn't go in."). No name, year, place or vague "Would you..." question.

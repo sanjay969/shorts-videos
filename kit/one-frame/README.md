@@ -29,3 +29,25 @@ Generic helpers (lib.js), voice + pause-anchored captions (tts.py), auto whoosh 
 Copy engine/* into a work dir whose PARENT holds kokoro.onnx, voices.bin and node_modules (symlink node_modules into the work dir).
 Run: python3 tts.py; node render.js test 0 0.7 1.5; node render.js all; python3 audio.py; then ffmpeg fr/%04d.jpg + mix.wav.
 main.js + lines.json + audio.py are the 14 Dec "no air" example (owner approved it; never reuse the topic or set). About 1 s per frame.
+
+## 12-point quality review with ON/OFF switches (owner, 27 Dec 2026)
+engine/quality.json holds one true/false switch per point; copy it with the rest of engine/. `QOFF=2,9 node render.js ...` switches points off for one render, `QOFF=all` gives the old look.
+
+| Switch | What it changes in the render | What kit/quality_review.py checks |
+|---|---|---|
+| 1 consistency | nothing | exposure or colour shifts |
+| 2 materials | fine surface grain on rough, untextured materials | your eyes |
+| 3 lighting | softer sun shadow edges, less shadow acne | blown highlights, crushed blacks |
+| 4 reflections | stronger environment reflections on metal and gloss | your eyes |
+| 5 camera | gentler start and stop on every camera move | camera jolts |
+| 6 physics | L.build() parts fall and settle with a small bounce | your eyes |
+| 7 stability | less depth fighting and texture shimmer (near plane 0.2) | glitch and black frames |
+| 8 subject | nothing | outlines, switches off vs on (`node render.js ab <times>`) |
+| 9 post limit | lower bloom, vignette and contrast | oversaturation |
+| 10 performance | point lights cast no shadows | file size, ms per frame |
+| 11 composition | nothing | your eyes |
+| 12 finishing | very light film grain | size, fps, loudness, peak |
+
+Per-material opt-out from 2, 4 and 7: `material.userData.q=false`.
+Run after encoding: `python3 kit/quality_review.py final.mp4 --config quality.json --ab ab --perf perf.json --notes notes.json`
+Fix problems without changing the approved subject, props, story, composition or existing functions. Never edit the script to get a pass.

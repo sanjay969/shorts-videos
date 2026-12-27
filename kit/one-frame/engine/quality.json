@@ -1,0 +1,14 @@
+{
+  "1_consistency": true,
+  "2_materials": true,
+  "3_lighting": true,
+  "4_reflections": true,
+  "5_camera": true,
+  "6_physics": true,
+  "7_stability": true,
+  "8_subject": true,
+  "9_post_limit": true,
+  "10_performance": true,
+  "11_composition": true,
+  "12_finishing": true
+}
