@@ -3,11 +3,11 @@
   "file": "1-stay-awake-24-hours.mp4",
   "cover": "1-stay-awake-24-hours.jpg",
   "slot": "series",
-  "style": "one-frame",
-  "title": "What Happens If You Stay Awake Until Midnight",
+  "style": "blender",
+  "title": "What Happens If You Stay Awake for 24 Hours",
   "cover_text": "AWAKE 24 HOURS",
-  "hook": "Your eyelid droops, and you don't even notice.",
-  "description": "What happens if you stay up until midnight on New Year's Eve? CDC/NIOSH says 17 hours awake is similar to a 0.05% blood alcohol level and 24 hours awake is similar to 0.10%, above the US driving limit of 0.08. In a Williamson and Feyer study, response speeds were up to 50% slower on some tests. If you're up that late, get a ride. Subscribe for tomorrow's what-if.\n#whatif #sleep #newyearseve #science #shorts",
+  "hook": "This glass fills up every hour you stay awake.",
+  "description": "What happens if you stay awake for 24 hours? CDC/NIOSH says 17 hours awake is similar to a 0.05% blood alcohol level and 24 hours is similar to 0.10%. That is over the driving limit in every US state (0.08, or 0.05 in Utah). In a Williamson and Feyer study, response speeds were up to 50% slower on some tests. If you're up late on New Year's Eve, get a ride. Subscribe for tomorrow's what-if.\n#whatif #sleep #newyearseve #science #shorts",
   "tags": [
    "what if",
    "stay awake",
@@ -23,21 +23,22 @@
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1739867"
   ],
   "variety": {
-   "hook_type": "object close-up: giant bloodshot eye, eyelid droops then snaps open with BAC counter",
-   "structure": "eye hook with BAC counter and reaction bar, rewind, alarm clock builds (7 AM to 11:59), BAC gauge builds to 0.05, reaction race builds, gauge to 0.10, steering wheel + no-drive sign builds, bed builds, loop to the eye",
-   "opening_shot": "huge bloodshot green eye in a gold gimbal, lids half closed, filling the frame",
-   "palette": "night navy bedroom + warm gold, one amber accent",
-   "music": "none; quiet CC0 shimmer bed + soft CC0 effects",
+   "hook_type": "object close-up: a glass fills itself as an hour counter runs to 24",
+   "structure": "glass hook, drains, clock, fills to 0.05, ball race, fills past the red limit line to 0.10, midnight alarm, car keys drop, sleep empties the glass, loop",
+   "opening_shot": "champagne flute filling by itself beside a brass scale with a red limit line",
+   "palette": "warm gold + deep blue night window, red line",
+   "music": "soft warm keys + recorded effects",
    "captions": "white, amber keyword, y 1420",
-   "transitions": "one continuous camera glide along a bedroom wall of stations",
-   "length_s": 26.03,
+   "transitions": "one continuous camera glide over a party table",
+   "length_s": 24.4,
    "cover_layout": "two lines top: AWAKE / 24 HOURS over the eye",
    "delivery": "af_heart x1.1"
   },
   "self_review": {
-   "opening_check": "PASS 73.7/84.0",
+   "opening_check": "PASS 22.9/36.4",
    "motion_check": "no dead stretch",
-   "facts": "each claim has 2 sources (CDC + PMC study) or is advice"
+   "quality_note": "point 7 flagged 17.8-18.1 s: the alarm clock ringing, planned",
+   "facts": "CDC/NIOSH + Williamson & Feyer 2000; state limits 0.08, Utah 0.05"
   },
   "quality_review": {
    "1": "PASS",
@@ -52,7 +53,18 @@
    "10": "PASS",
    "11": "PASS",
    "12": "PASS"
-  }
+  },
+  "length_s": 24.4,
+  "modes_used": [
+   "noise",
+   "pbr",
+   "refraction",
+   "caustics",
+   "soft_shadows",
+   "fresnel",
+   "gi"
+  ],
+  "assets": "all objects built by us"
  },
  {
   "file": "2-edison-bulb-night.mp4",
