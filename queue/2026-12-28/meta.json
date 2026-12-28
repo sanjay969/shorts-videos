@@ -1,0 +1,68 @@
+[
+ {
+  "file": "2-boiling-water-snow.mp4",
+  "cover": "2-boiling-water-snow.jpg",
+  "slot": "true story",
+  "style": "blender",
+  "title": "Why Boiling Water Turns to Snow in Mid-Air",
+  "cover_text": "INSTANT SNOW",
+  "hook": "Boiling water can turn into snow before it lands.",
+  "description": "Boiling water can turn into snow before it lands, but only in brutal cold. Think about minus 20\u00b0F or colder (Live Science; Minnesota climatologists often wait for minus 30). Thrown water breaks into thousands of tiny droplets, gives off steam very fast, and the cold air can't hold the vapor, so it freezes onto dust as ice crystals. Please don't try it: boiling water can scald in seconds (FOX Weather / Children's Mercy). Subscribe for tomorrow's what-if.\n#whatif #science #winter #snow #shorts",
+  "tags": [
+   "boiling water snow",
+   "boiling water in cold",
+   "arctic cold",
+   "polar vortex",
+   "winter science",
+   "what if",
+   "science",
+   "snow"
+  ],
+  "source_tag": "Trend: US Arctic cold / winter storm week (Christmas-week storm coverage); boiling-water-to-snow is a repeat viral cold-snap video. Facts: Live Science 'How Can Boiling Water Turn into Snow?' (about -22F, Minnesota climatologist waits for -30F, droplets and vapor condensing on particles); FOX Weather 'Not worth the risk' (scald burns within seconds, hot water soaks clothes). Sources disagree on the exact temperature, so the script says about minus twenty or colder. No politics, no real person.",
+  "sources": [
+   "https://www.livescience.com/32951-how-can-boiling-water-turn-snow.html",
+   "https://www.foxweather.com/learn/not-worth-the-risk-several-dangers-behind-cold-weather-hot-water-trick"
+  ],
+  "variety": {
+   "hook_type": "object close-up: a boiling-water stream turning into a steam cloud",
+   "structure": "hook stream, cold dial to -22F, droplets, steam, ice crystal macro, scald warning, answer, loop",
+   "opening_shot": "red kettle stream arcing into a huge cloud on a snowy night deck",
+   "palette": "night navy + snow white, red enamel kettle, amber accent",
+   "music": "soft warm keys + recorded effects",
+   "captions": "white, amber keyword, y 1330",
+   "transitions": "one continuous camera glide, no cuts",
+   "length_s": 30.47,
+   "cover_layout": "two lines top: INSTANT / SNOW",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": {
+   "opening_check": "PASS 27.2/36.0",
+   "motion_check": "no dead stretch (fixed 16.9-18.0 s with a camera orbit)",
+   "facts": "Live Science + FOX Weather; temperature sources disagree, stated as about -20F or colder; scald warning, no steps to copy"
+  },
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "length_s": 30.47,
+  "modes_used": [
+   "noise",
+   "pbr",
+   "refraction",
+   "soft_shadows",
+   "fresnel",
+   "gi"
+  ],
+  "assets": []
+ }
+]

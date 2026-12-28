@@ -83,3 +83,4 @@ What Happens If You Touch a Lit Sparkler: ~2,000F, hot enough to melt some metal
 
 Edison's New Year's Eve Night of 53 Lamps: Menlo Park public demo 31 Dec 1879, 25 lab + 8 office + 20 street/houses lamps (Herald via Rutgers Edison Papers), extra trains, hundreds of sightseers; trend: New Year's Eve in 4 days [true story, one-frame]
 What Happens If You Stay Awake Until Midnight: 17 h awake ~0.05% BAC, 24 h ~0.10% (CDC/NIOSH), response speeds up to 50% slower (Williamson & Feyer 2000), drowsy-driving advice; trend: New Year's Eve in 4 days [What Happens If series, one-frame]
+Why Boiling Water Turns to Snow in Mid-Air: boiling water thrown in about -20F or colder air flashes to steam and ice crystals (Live Science, FOX Weather), scald warning; trend: Arctic cold snap [explainer, Blender]

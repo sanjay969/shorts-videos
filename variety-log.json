@@ -127,14 +127,14 @@
   {
    "hook_type": "price-tag statement (53 cents to mail this little girl)",
    "structure": "price first, map, the child and the goal, loophole, weigh-in, stamping, mail train ride, 'cheap ticket' take, ban, sign-off, loop",
-   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53¢ tag",
+   "opening_shot": "cartoon girl covered in stamps on a post-office parcel scale, swinging 53\u00a2 tag",
    "palette": "kraft-paper tan + postal red + slate and snow blue",
    "set": "1914 post office, snowy Idaho railway, mail car interior, Grandma's snowy house",
    "music": "new 'waltz' bed: oom-pah-pah + glockenspiel, 3/4",
    "captions": "dark ink on cream plate, red keyword, y 1390, slide",
    "transitions": "hard cuts between 3D and kraft/blue cards, smear on train, zoom-blur on loop",
    "length_s": 27.1,
-   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53¢ price tag right",
+   "cover_layout": "one word MAILED? across top, figure lower-left, hanging 53\u00a2 price tag right",
    "delivery": "af_heart x1.1",
    "date": "2026-12-10",
    "file": "1-mailed-girl-53-cents.mp4",
@@ -253,7 +253,7 @@
   {
    "date": "2026-12-15",
    "file": "2-artemis-ii-fiery-fall.mp4",
-   "title": "How Artemis II Survived 5,000°F Fire",
+   "title": "How Artemis II Survived 5,000\u00b0F Fire",
    "hook_type": "capsule wrapped in fire (result first)",
    "structure": "fire hook, rewind, crew windows build, 5,000F counter, speed counter, heat shield builds, ablation, 3 parachutes build, splash, collar and boats, loop",
    "opening_shot": "white capsule falling in a fireball, shield glowing, camera orbiting low",
@@ -558,7 +558,7 @@
    "captions": "white, orange keyword, y 1420",
    "transitions": "one continuous 360-degree camera orbit around a ring of stations",
    "length_s": 23.5,
-   "cover_layout": "two lines bottom third, SPARKLER white / 2,000°F orange",
+   "cover_layout": "two lines bottom third, SPARKLER white / 2,000\u00b0F orange",
    "delivery": "af_heart x1.1",
    "date": "2026-12-26",
    "file": "1-sparkler-2000-degrees.mp4",
@@ -593,6 +593,23 @@
    "length_s": 26.03,
    "cover_layout": "two lines top: AWAKE / 24 HOURS over the eye",
    "delivery": "af_heart x1.1"
+  },
+  {
+   "hook_type": "object close-up: a boiling-water stream turning into a steam cloud",
+   "structure": "hook stream, cold dial to -22F, droplets, steam, ice crystal macro, scald warning, answer, loop",
+   "opening_shot": "red kettle stream arcing into a huge cloud on a snowy night deck",
+   "palette": "night navy + snow white, red enamel kettle, amber accent",
+   "music": "soft warm keys + recorded effects",
+   "captions": "white, amber keyword, y 1330",
+   "transitions": "one continuous camera glide, no cuts",
+   "length_s": 30.47,
+   "cover_layout": "two lines top: INSTANT / SNOW",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-28",
+   "file": "2-boiling-water-snow.mp4",
+   "title": "Why Boiling Water Turns to Snow in Mid-Air",
+   "set": "snowy night deck with kettle, dial thermometer, crystal macro",
+   "style": "blender"
   }
  ],
  "long": [
