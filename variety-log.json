@@ -610,6 +610,23 @@
    "title": "Why Boiling Water Turns to Snow in Mid-Air",
    "set": "snowy night deck with kettle, dial thermometer, crystal macro",
    "style": "blender"
+  },
+  {
+   "hook_type": "object close-up: salt pours on an ice pyramid that melts away with an lb counter",
+   "structure": "hook melt 46 lb, 30F dial, not heat, brine macro, 20F 9 lb, 1F 4 lb, three-lane compare, 15F dial, -6F, calcium chloride -20F, answer, loop to pyramid",
+   "opening_shot": "glass salt shaker over a 46-cube ice pyramid on a dawn road",
+   "palette": "dawn peach sky + asphalt grey + ice cyan accent",
+   "music": "soft music-box keys + recorded effects",
+   "captions": "white, cyan keyword, y 1330",
+   "transitions": "one continuous camera glide along the road, no cuts",
+   "length_s": 41.73,
+   "cover_layout": "two lines top: 1 LB MELTS / 46 LB",
+   "delivery": "af_heart x1.1",
+   "date": "2026-12-28",
+   "file": "1-road-salt-deep-cold.mp4",
+   "title": "What Happens If You Salt Ice in Deep Cold",
+   "set": "dawn road with ice pyramids, salt shaker stands, dial thermometers",
+   "style": "blender"
   }
  ],
  "long": [

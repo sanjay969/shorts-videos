@@ -1,5 +1,71 @@
 [
  {
+  "file": "1-road-salt-deep-cold.mp4",
+  "cover": "1-road-salt-deep-cold.jpg",
+  "slot": "series",
+  "style": "blender",
+  "title": "What Happens If You Salt Ice in Deep Cold",
+  "cover_text": "1 LB MELTS 46 LB",
+  "hook": "One pound of salt can melt forty-six pounds of ice.",
+  "description": "What happens if you salt ice in deep cold? At about 30\u00b0F, one pound of rock salt can melt roughly 46 pounds of ice. At 20\u00b0F it melts about 9, and at 1\u00b0F only about 4 (Cargill). Salt works by lowering the freezing point of water, and the Minnesota Pollution Control Agency says to avoid dry rock salt below about 15\u00b0F because it is too slow. It still works down to about minus 6\u00b0F, and calcium chloride is practical to about minus 20\u00b0F. Our scene is a time-lapse. Subscribe for tomorrow's what-if.\n#whatif #science #winter #roadsalt #shorts",
+  "tags": [
+   "what if",
+   "road salt",
+   "salt on ice",
+   "deicing",
+   "winter storm",
+   "arctic cold",
+   "winter science",
+   "science"
+  ],
+  "source_tag": "Trend: US Arctic cold / winter storm week (Christmas-week storm coverage). Facts: Cargill 'At What Temperature Does Rock Salt Stop Working?' (46 lb ice per lb at 30F, about 9 lb at 20F, about 4 lb at +1F; works to -6F, practical 15-20F); Minnesota Pollution Control Agency Stormwater Manual 'How salt works' (lowers freeze point, avoid dry rock salt below 15F, calcium chloride -20F). No politics, no real person.",
+  "sources": [
+   "https://www.cargill.com/at-what-temperature-does-rock-salt-stop-working",
+   "https://stormwater.pca.state.mn.us/How_salt_works_and_overview_of_deicing_chemicals"
+  ],
+  "variety": {
+   "hook_type": "object close-up: salt pours on an ice pyramid that melts away with an lb counter",
+   "structure": "hook melt 46 lb, 30F dial, not heat, brine macro, 20F 9 lb, 1F 4 lb, three-lane compare, 15F dial, -6F, calcium chloride -20F, answer, loop to pyramid",
+   "opening_shot": "glass salt shaker over a 46-cube ice pyramid on a dawn road",
+   "palette": "dawn peach sky + asphalt grey + ice cyan accent",
+   "music": "soft music-box keys + recorded effects",
+   "captions": "white, cyan keyword, y 1330",
+   "transitions": "one continuous camera glide along the road, no cuts",
+   "length_s": 41.73,
+   "cover_layout": "two lines top: 1 LB MELTS / 46 LB",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": {
+   "opening_check": "PASS 41.0/40.2 (first try failed 22.2/21.4, fixed with faster melt and bigger camera push)",
+   "motion_check": "no dead stretch (fixed 4.1-6.1, 22.5-25.5, 36.6-41.6 s)",
+   "facts": "Cargill + MN PCA; 46:4 is 11.5x, said as ten times less; scene is a time-lapse and labelled so"
+  },
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "length_s": 41.73,
+  "modes_used": [
+   "noise",
+   "pbr",
+   "refraction",
+   "soft_shadows",
+   "fresnel",
+   "gi"
+  ],
+  "assets": []
+ },
+ {
   "file": "2-boiling-water-snow.mp4",
   "cover": "2-boiling-water-snow.jpg",
   "slot": "true story",
