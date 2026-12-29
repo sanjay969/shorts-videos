@@ -85,3 +85,5 @@ Edison's New Year's Eve Night of 53 Lamps: Menlo Park public demo 31 Dec 1879, 2
 What Happens If You Stay Awake Until Midnight: 17 h awake ~0.05% BAC, 24 h ~0.10% (CDC/NIOSH), response speeds up to 50% slower (Williamson & Feyer 2000), drowsy-driving advice; trend: New Year's Eve in 4 days [What Happens If series, one-frame]
 Why Boiling Water Turns to Snow in Mid-Air: boiling water thrown in about -20F or colder air flashes to steam and ice crystals (Live Science, FOX Weather), scald warning; trend: Arctic cold snap [explainer, Blender]
 What Happens If You Salt Ice in Deep Cold: 1 lb salt melts ~46 lb ice at 30F, ~9 at 20F, ~4 at 1F (Cargill); rock salt practical limit ~15F, works to -6F, calcium chloride to -20F (MN PCA); trend: Arctic cold snap [What Happens If series, Blender]
+
+What Happens If Freezing Rain Hits a Power Line: supercooled drops freeze on contact, ice storm = at least 0.25 in ice (NOAA NSSL), branches and power lines snap under the ice; trend: winter storm season [What Happens If series, Blender]

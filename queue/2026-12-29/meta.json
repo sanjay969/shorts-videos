@@ -1,0 +1,69 @@
+[
+ {
+  "file": "2-freezing-rain-power-line.mp4",
+  "cover": "2-freezing-rain-power-line.jpg",
+  "slot": "series",
+  "style": "blender",
+  "length_s": 40.33,
+  "title": "What Happens If Freezing Rain Hits a Power Line",
+  "cover_text": "ICE ON CONTACT",
+  "hook": "This raindrop is below freezing, and still liquid.",
+  "description": "What happens if freezing rain hits a power line? The drop is supercooled: still liquid below freezing until it touches something at or below 32F, then it freezes on contact. NOAA's National Severe Storms Laboratory defines an ice storm as at least 0.25 inch of ice on exposed surfaces, and says tree branches and power lines can snap under the weight of the ice. Our scene is a stylized animation, not a real storm. If you ever see a fallen line, stay far away. Subscribe for tomorrow's what-if.\n#whatif #science #winter #icestorm #shorts",
+  "tags": [
+   "what if",
+   "freezing rain",
+   "ice storm",
+   "supercooled water",
+   "power lines",
+   "winter weather",
+   "winter science",
+   "science"
+  ],
+  "source_tag": "Season trend only (winter storm / cold-snap weeks); no verified current-news tie. Facts: NOAA NSSL 'Winter weather types' (supercooled drops refreeze on contact; ice storm = at least 0.25 in of ice; branches and power lines snap under the ice) + Wikipedia 'Freezing rain' and 'Ice storm' (glaze, heavy ice on lines, poles and insulators break). The '500 lb per span' figure is single-source and not used. No politics, no real person.",
+  "sources": [
+   "https://www.nssl.noaa.gov/education/svrwx101/winter/types/",
+   "https://en.wikipedia.org/wiki/Freezing_rain",
+   "https://en.wikipedia.org/wiki/Ice_storm"
+  ],
+  "variety": {
+   "hook_type": "object close-up: a glass-clear supercooled raindrop falls at terminal speed toward a power line",
+   "structure": "hook drop, supercooled, touches wire, freezes on contact, hours of rain, glaze thickness counter 0.25 in, ice storm, branch+fence+line, heavy, branch snaps, wire falls, stay away, loop to drop",
+   "opening_shot": "giant refracting raindrop against amber street-light bokeh at dusk",
+   "palette": "dusk steel-blue + one amber accent",
+   "music": "soft shimmer bed + recorded effects",
+   "captions": "white, amber keyword, y 1330",
+   "transitions": "one continuous camera take, no cuts",
+   "length_s": 40.33,
+   "cover_layout": "two lines top: ICE ON / CONTACT over the drop",
+   "delivery": "af_heart x1.08"
+  },
+  "self_review": {
+   "opening_check": "PASS 22.7/48.0 (first draft 21.9 failed, fixed with bigger camera push)",
+   "motion_check": "no dead stretch (fixed 5.1-7.5 s with a camera swing and denser rain)",
+   "facts": "two sources each (NOAA NSSL + Wikipedia); 500 lb figure dropped; scene labelled stylized"
+  },
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "modes_used": [
+   "noise",
+   "pbr",
+   "refraction",
+   "soft_shadows",
+   "fresnel",
+   "gi"
+  ],
+  "assets": []
+ }
+]

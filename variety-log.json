@@ -627,6 +627,22 @@
    "title": "What Happens If You Salt Ice in Deep Cold",
    "set": "dawn road with ice pyramids, salt shaker stands, dial thermometers",
    "style": "blender"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "What Happens If Freezing Rain Hits a Power Line",
+   "variety": {
+    "hook_type": "object close-up: a glass-clear supercooled raindrop falls at terminal speed toward a power line",
+    "structure": "hook drop, supercooled, touches wire, freezes on contact, hours of rain, glaze thickness counter 0.25 in, ice storm, branch+fence+line, heavy, branch snaps, wire falls, stay away, loop to drop",
+    "opening_shot": "giant refracting raindrop against amber street-light bokeh at dusk",
+    "palette": "dusk steel-blue + one amber accent",
+    "music": "soft shimmer bed + recorded effects",
+    "captions": "white, amber keyword, y 1330",
+    "transitions": "one continuous camera take, no cuts",
+    "length_s": 40.33,
+    "cover_layout": "two lines top: ICE ON / CONTACT over the drop",
+    "delivery": "af_heart x1.08"
+   }
   }
  ],
  "long": [
