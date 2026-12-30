@@ -1,5 +1,73 @@
 [
  {
+  "file": "1-earth-closest-to-sun.mp4",
+  "cover": "1-earth-closest-to-sun.jpg",
+  "slot": "series",
+  "style": "blender",
+  "length_s": 42.23,
+  "title": "What Happens When Earth Is Closest to the Sun",
+  "cover_text": "SUN IS CLOSEST",
+  "hook": "The Sun is biggest in the coldest week of the year.",
+  "description": "Earth reaches perihelion, its closest point to the Sun, on Jan 3, 2027 at 02:33 UTC (Saturday Jan 2, 9:33 p.m. Eastern): about 91.4 million miles, versus about 94.5 million in July. The Sun looks about 3% bigger and its light is about 7% stronger, yet it is winter in the Northern Hemisphere because seasons come from Earth's 23.4 degree axial tilt, not distance. Sunlight arrives at a low angle in the north and spreads thin, while the Southern Hemisphere is in summer. Earth also moves fastest now, so northern winter is the shortest season. Our scene is a stylized model, not to scale. Subscribe for tomorrow's what-if.\n#whatif #space #astronomy #science #shorts",
+  "tags": [
+   "what if",
+   "perihelion",
+   "earth closest to the sun",
+   "perihelion 2027",
+   "seasons",
+   "axial tilt",
+   "astronomy",
+   "space science"
+  ],
+  "source_tag": "Trend: perihelion Jan 3 2027 (Sat evening Jan 2 in the US), 3 days after the build. Facts agree across three pages: Heliotempo (Astronomy Engine calculation: 02:33 UTC, 147,104,000 km, sun 3.4% larger, light 6.9% stronger), StarScoped (91.4 M mi vs 94.5 M mi, 7% more intense citing NASA, 23.4 deg tilt, Earth speed 18.8 vs 18.2 mi/s, northern winter about 89 days, shortest) and Explore Scientific (02:33 UTC, ~147 M km, 30.3 vs 29.3 km/s, southern summer, 23.5 deg tilt). No politics, no real person.",
+  "sources": [
+   "https://heliotempo.com/events/perihelion-2027/",
+   "https://starscoped.com/en/learn/perihelion-and-aphelion",
+   "https://explorescientific.com/blogs/explorescientific/january-3rd-when-earth-is-closest-to-the-sun"
+  ],
+  "variety": {
+   "hook_type": "fact sentence over a giant Sun behind a snowy diorama, snow falling",
+   "structure": "hook Sun over snow, perihelion time, 91.4 vs 94.5 M mi, July roasting, Sun +3% and light +7%, freezing mini-hook, 23.4 deg axis reveal, beams show low sun and thin light, south summer, Earth speed and shortest winter, loop to the Sun",
+   "opening_shot": "huge amber Sun filling the frame behind pine silhouettes in falling snow",
+   "palette": "night navy + amber Sun accent, warm grey wood",
+   "music": "soft warm keys + recorded effects",
+   "captions": "white, gold keyword, y 1330",
+   "transitions": "one continuous camera take, no cuts",
+   "length_s": 42.23,
+   "cover_layout": "two lines top: SUN IS / CLOSEST over the Sun",
+   "delivery": "af_heart x1.08"
+  },
+  "self_review": {
+   "opening_check": "PASS 36.8/40.6 first v2 compose (rechecked on final)",
+   "motion_check": "first render had 5 dead stretches; v2 added Earth spin and camera drift, then camera sweeps in the 16-19.8, 22.4-29.1 and 34.2-37.6 s segments",
+   "fix_pass": "1: whole re-render (saturation 178 -> under 175, brighter fill, greyer wood); 2: camera sweeps in dead segments"
+  },
+  "modes_used": [
+   "noise",
+   "pbr",
+   "soft_shadows",
+   "gi",
+   "fresnel (wood table, ring, ocean)"
+  ],
+  "modes_not_used": "refraction and caustics: no glass or water in this set",
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "assets": "none: Poly Haven api returned 403 in this session, all objects and materials built procedurally in Blender; sound effects from npm @fastmotion/sfx",
+  "topic_line": "What Happens When Earth Is Closest to the Sun: perihelion Jan 3 2027 02:33 UTC (Sat Jan 2, 9:33 PM ET), ~91.4M mi vs ~94.5M mi in July, Sun ~3% bigger, light ~7% stronger, 23.4 deg tilt causes seasons, S. Hemisphere summer, Earth fastest, N. winter shortest ~89 days (Heliotempo, StarScoped, Explore Scientific); trend: perihelion in 3 days [What Happens If series, Blender]"
+ },
+ {
   "file": "2-confetti-times-square.mp4",
   "cover": "2-confetti-times-square.jpg",
   "slot": "series",

@@ -104,3 +104,5 @@
 
 - 2026-12-30 am | Scan since 27 Dec: duplicate public upload 'Why Boiling Water Turns to Snow' (ODC43dsiAt8, 7 views, 29 Dec 00:36 UTC, 3 min after cndGQZxqqu0): schedule + dispatch upload runs queued together, 2nd run checked out the dispatch-time SHA (no uploaded.json of run 1) and RSS lagged | .github/workflows/youtube-upload.yml: checkout now ref: main | open: Sanjay removes ODC43dsiAt8 in Studio (I never delete videos) | not yet seen live
 - 2026-12-30 am | 29 Dec slot 1 not built (single-source facts), already logged in 2026-12-29 build note | none | rule added: swap the topic early
+
+- 2026-12-30 slot 1 (Earth closest to the Sun): quality review all PASS, but motion_check still reports one dead stretch 11.8-15.0 s (July Earth close-up, slow camera) after 2 fix passes (full re-render for saturation/dead holds, then camera sweeps in 16-19.8, 22.4-29.1, 34.2-37.6 s). Left as is under the 2-pass cap. Poly Haven API blocked (403): objects built procedurally.
