@@ -101,3 +101,6 @@
 - 2026-12-25 slot 1 thin ice: travel segments at ~2.5-4.4 s and ~9 s show mostly empty ice (not fixed, time); cross-section labels THICK/THIN small.
 
 - 2026-12-29: slot 1 (short) not built: thermal-shock-in-glass facts reached only one source (Wikipedia); NSSL/Britannica/Corning/LiveScience fetches blocked. Not pushed rather than publish unverified facts. Poly Haven blocked, all objects self-built.
+
+- 2026-12-30 am | Scan since 27 Dec: duplicate public upload 'Why Boiling Water Turns to Snow' (ODC43dsiAt8, 7 views, 29 Dec 00:36 UTC, 3 min after cndGQZxqqu0): schedule + dispatch upload runs queued together, 2nd run checked out the dispatch-time SHA (no uploaded.json of run 1) and RSS lagged | .github/workflows/youtube-upload.yml: checkout now ref: main | open: Sanjay removes ODC43dsiAt8 in Studio (I never delete videos) | not yet seen live
+- 2026-12-30 am | 29 Dec slot 1 not built (single-source facts), already logged in 2026-12-29 build note | none | rule added: swap the topic early

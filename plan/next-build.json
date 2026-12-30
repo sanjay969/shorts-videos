@@ -1,41 +1,40 @@
 {
- "written_ist": "2026-12-27 09:25",
- "for_et_date": "2026-12-27",
- "note": "Run at ~10:45 PM ET 26 Dec (both 26 Dec Shorts live); for_et_date = ET upload date of the next build (built 3:43 PM IST 27 Dec). Style: one-frame (Sanjay 20 Dec) - the 12 Dec Deep Dive/Tall Tale test is closed.",
+ "written_ist": "2026-12-30 09:30",
+ "for_et_date": "2026-12-30",
+ "note": "Run at ~10:40 PM ET 29 Dec; for_et_date = ET upload date of the next build (built 3:43 PM IST 30 Dec). Style: Blender (Sanjay 27 Dec). Length swap: slot 1 LONG (40-58 s), slot 2 SHORT (22-32 s); 28 Dec slot 1 long, 29 Dec slot 2 long.",
  "shorts": [
   {
    "file_slot": 1,
    "slot": "series",
-   "topic": "What happens if you stay awake until midnight on New Year's Eve: 17-19 h awake impairs like ~0.05% blood alcohol, ~24 h like ~0.10% (Williamson & Feyer 2000; verify on a source page such as NIH/CDC/Sleep Foundation); microsleeps, slower reaction, drowsy driving warning. Tie: New Year's Eve 31 Dec (4 days).",
-   "title": "What Happens If You Stay Awake Until Midnight",
-   "hook": "After 24 hours awake, you think like you're drunk.",
-   "cover_text": "AWAKE 24 HOURS",
-   "variety_hint": "Frame 1 = giant bloodshot cartoon eye filling the frame with a clock needle at 11:59; 0.7 s eyelid droops and snaps open; 1.5 s a reaction-time bar slows and a BAC-style gauge climbs. Night navy + one gold. Last line answers: sleep is the fix; reason to follow.",
-   "why": "Body what-if a viewer can picture (the 88-90% type), dated to NYE, not a history recap. Old Randy Gardner topic is a different story."
+   "length_hint_s": "40-58 (long)",
+   "topic": "What happens if Earth gets closest to the Sun in winter: perihelion on 3 Jan 2027 (~91 million mi vs ~94.5 million mi in July), seasons come from the 23.4 degree tilt not distance, Earth moves a little faster, Sun looks ~3% bigger; Southern Hemisphere summer. Verify on NASA/Space.com/EarthSky pages and the exact 2027 time.",
+   "title": "What Happens When Earth Is Closest to the Sun in Winter",
+   "hook": "The Sun is biggest in the coldest week of the year.",
+   "cover_text": "SUN IS CLOSEST",
+   "variety_hint": "Frame 1 = huge glowing Sun filling the frame over a snowy US field (strong contrast, one amber accent); 0.7 s camera pulls back, Earth appears with a distance counter; 1.5 s snow falls under the giant Sun; mini-hook ~12 s 'but here is the strange part' (July is farther), twist at ~65% tilt shown with a tilting globe; answer in last quarter; Blender, Cycles, refraction/sun light.",
+   "why": "Dated within 4 days (3 Jan), body/physics-type picture (size of Sun), surprise hook; long slot suits mini-hooks."
   },
   {
    "file_slot": 2,
-   "slot": "true story",
-   "topic": "Edison's first public lighting demonstration at Menlo Park, NJ on 31 Dec 1879: a crowd came by train to see bulbs lit along the lab and street (verify crowd size, source: Smithsonian/NPS Thomas Edison NHP/Edison Papers). One picture: one glowing bulb vs a gas lamp.",
-   "title": "The New Year's Eve Edison Lit a Whole Town",
-   "hook": "One glass bulb made a whole crowd travel to see it.",
-   "cover_text": "BULB NIGHT 1879",
-   "variety_hint": "Frame 1 = huge glowing bulb filling the frame, gas lamp flickering beside it; 0.7 s bulb switches on and the dark street lights up row by row; 1.5 s a crowd silhouette line grows with a counter. Warm amber on dark blue. Answer: the demo date and why it mattered; reason to follow.",
-   "why": "Dated within 4 days, one clear picture (light vs flame), not a business recap. Slot 2 true stories have been soft (Poem 796, Violin 540), so keep the opening on the object, not the date."
+   "slot": "series",
+   "length_hint_s": "22-32 (short)",
+   "topic": "What happens when confetti falls on Times Square at midnight: weight of confetti released on New Year's Eve (Times Square Alliance says about 3,000 lb; verify), thousands of pieces per second, sweep-up crew overnight. One picture: a mountain of paper vs a car.",
+   "title": "What Happens When Confetti Hits Times Square",
+   "hook": "Thousands of pounds of paper fall in one minute.",
+   "cover_text": "3,000 LB CONFETTI",
+   "variety_hint": "Frame 1 = giant cloud of confetti pieces crashing toward camera, one gold accent on dark blue; 0.7 s pile hits the street; 1.5 s weight counter vs a car; Blender, glossy paper refraction/shadows.",
+   "why": "NYE is tomorrow (31 Dec), one weight picture, not a history or business recap (rule 1). If the confetti figure has only one source, swap to Why Fireworks Have Colors (metal salts)."
   }
  ],
  "fix_rules": [
-  "2 Shorts per day; long videos paused.",
-  "Style: ONE-FRAME ONLY (Sanjay 20 Dec). Set meta.json 'style' to 'one-frame'.",
+  "2 Shorts per day; long videos paused. Slot 1 long (40-58 s), slot 2 short (22-32 s) today; cap 58 s, meta.json 'length_s'.",
+  "Style: Blender (Sanjay 27 Dec), meta.json 'style': 'blender'.",
   "First sentence max 10 words, one physical thing; no name, year, place or 'Would you'.",
-  "Frame 1 = the strange thing, large; change by 0.7 s and 1.5 s; opening_check must PASS (do not lower it).",
-  "Every question the script raises is answered in the last line; end with a one-line reason to follow.",
-  "Cover max 3 words; 22-28 s; complete last line; source tag and one take line.",
-  "Write meta.json with 'style' before or with the MP4s; without it nothing uploads.",
-  "Do not frame a history event as a what-if (Earthrise 45%, Mississippi 42% flopped); what-ifs = body/physics a viewer can picture.",
-  "Slot 2 needs one picture a viewer can compare (size, speed, weight); no date-and-business recap (IPO stack 100 views, Violin 49%).",
-  "Sound: no synthesized sfx or melody; 5-8 soft real CC0 effects at low gain under the voice.",
-  "Open the source pages at build time; this run only read search listings, so the sleep-loss figures and Edison crowd/date must be checked."
+  "Frame 1 = one huge striking thing in action; change by 0.7 s and 1.5 s; opening_check PASS (do not lower it); motion_check no dead stretch over 1 s.",
+  "Slot 2 must be one comparable picture (size, speed, weight); no date-and-business or history recap.",
+  "Open two source pages before building; if only one opens, swap the topic early so no slot is skipped (29 Dec slot 1 was).",
+  "Long Short: mini-hook every 10-12 s, twist at 60-80%, answer in the last quarter.",
+  "Every question raised is answered in the last line; one-line reason to follow; complete last sentence."
  ],
- "owner_decision": "Sanjay 20 Dec: one-frame explainer only; every Short tied to news / dated event in the next 7 days."
+ "owner_decision": "Sanjay 27 Dec: Blender style; Shorts up to 58 s, one longer and one shorter daily, swapped each day."
 }
