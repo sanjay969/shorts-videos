@@ -1,0 +1,70 @@
+[
+ {
+  "file": "2-confetti-times-square.mp4",
+  "cover": "2-confetti-times-square.jpg",
+  "slot": "series",
+  "style": "blender",
+  "length_s": 29.9,
+  "title": "What Happens When Confetti Hits Times Square",
+  "cover_text": "3,000 LB CONFETTI",
+  "hook": "Three thousand pounds of paper fall in under a minute.",
+  "description": "About 3,000 pounds of confetti are thrown over Times Square at midnight on New Year's Eve, roughly the weight of a compact car. NBC New York reports each piece is a 2-inch square of recycled, biodegradable, flame retardant tissue paper, packed in about 70 boxes of roughly 45 lb, and thrown by hand by crews on nearby buildings, starting about 20 seconds before midnight and running until about 30 seconds after. Our scene is a stylized animation, not live footage. Subscribe for tomorrow's what-if.\n#whatif #newyearseve #timessquare #science #shorts",
+  "tags": [
+   "what if",
+   "confetti",
+   "times square",
+   "new year's eve",
+   "new years eve 2026",
+   "3000 pounds",
+   "nyc",
+   "science"
+  ],
+  "source_tag": "Trend: New Year's Eve tomorrow (31 Dec). Facts confirmed in two sources: NBC New York (about 3,000 lb, ~70 boxes x ~45 lb, 2-in tissue squares, thrown by hand from about seven buildings, starts ~20 s before midnight to ~30 s after, recycled / biodegradable / flame retardant) and NY1 (about 3,000 lb, tossed by hand by crews on nearby buildings). Both pages dated Dec 2025 (NYE 2025 event); the 3,000 lb figure is not attributed to the Times Square Alliance by either page. Compact car ~3,000 lb is general knowledge. No politics, no real person.",
+  "sources": [
+   "https://www.nbcnewyork.com/news/local/new-years-eve-confetti-times-square-treb-heining/6437494/",
+   "https://ny1.com/nyc/all-boroughs/news/2025/12/29/times-square-prepares-for-new-year-s-ever-confetti-drop"
+  ],
+  "variety": {
+   "hook_type": "object close-up: a dense cloud of confetti crashing toward the camera with a 3,000 LB counter",
+   "structure": "hook cloud, compact car comparison, 2-inch ruler macro, rooftop box tips and burst, 70-box counter, midnight clock 20 s before / 30 s after, glass ball with recycled / biodegradable / flame retardant stamps, street fills, loop to cloud",
+   "opening_shot": "huge confetti cloud falling through a night street canyon",
+   "palette": "night navy street + gold accent, multicolour paper",
+   "music": "music box + recorded effects",
+   "captions": "white, gold keyword, y 1330",
+   "transitions": "one continuous camera take, no cuts",
+   "length_s": 29.9,
+   "cover_layout": "two lines top: 3,000 LB / OF CONFETTI over the cloud",
+   "delivery": "af_heart x1.08"
+  },
+  "self_review": {
+   "opening_check": "PASS 49.6/59.9 (final mp4)",
+   "motion_check": "no dead stretch, avg motion 25",
+   "fix_pass": "1: labels over the cream backdrop at 20-23 s moved onto dark boxes (readability), recomposed only"
+  },
+  "modes_used": [
+   "noise",
+   "pbr",
+   "soft_shadows",
+   "gi",
+   "refraction (glass ball, car glass)",
+   "fresnel (wet street, car paint)"
+  ],
+  "modes_not_used": "caustics: night scene without sunlight",
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "assets": "none: Poly Haven api returned 403 in this session, all objects and materials built procedurally in Blender; sound effects from npm @fastmotion/sfx",
+  "topic_line": "What Happens When Confetti Hits Times Square: about 3,000 lb thrown by hand, ~70 boxes x ~45 lb, 2-in recycled biodegradable flame-retardant tissue, from ~20 s before to ~30 s after midnight (NBC New York, NY1); trend: New Year's Eve tomorrow [What Happens If series, Blender]"
+ }
+]
