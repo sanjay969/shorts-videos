@@ -1,5 +1,74 @@
 [
  {
+  "file": "1-bomb-cyclone-barometer.mp4",
+  "cover": "1-bomb-cyclone-barometer.jpg",
+  "slot": "series",
+  "style": "blender",
+  "length_s": 26.67,
+  "title": "What Happens When Pressure Falls 26 Millibars",
+  "cover_text": "NEEDLE FALLS",
+  "hook": "This barometer needle just fell off a cliff.",
+  "description": "Under the post-Christmas East Coast nor'easter, pressure fell about 26 millibars in a day. When a storm's central pressure drops about 24 millibars in 24 hours, forecasters call it a bomb cyclone (bombogenesis). The faster pressure falls, the harder air rushes in and the stronger the wind. This storm went from off South Carolina to near Delaware Bay. A quickly falling barometer is the first warning. Our map is a schematic, not to scale. Subscribe for tomorrow's what-if.\n#whatif #weather #bombcyclone #science #shorts",
+  "tags": [
+   "what if",
+   "bomb cyclone",
+   "barometer",
+   "nor'easter",
+   "air pressure",
+   "bombogenesis",
+   "winter storm",
+   "weather science"
+  ],
+  "source_tag": "Trend: East Coast nor'easter that became a bomb cyclone after Christmas 2026. Facts: PBS NewsHour (bombogenesis = about 24 mb in 24 h), Fox Weather (24 mb in 24 h, forecast 23-25 Dec), Severe Weather Europe (26 Dec: more than 25 mbar fall, low near or below 985 mbar, off South Carolina to Delmarva) and The Watchers (29 Dec: drop of 26 hPa in 24 h, 1014 hPa off South Carolina to 988 hPa near Delaware Bay, citing NOAA WPC). Deaths, outages and wind/snow totals left out (only one source). No politics, no real person.",
+  "sources": [
+   "https://www.pbs.org/newshour/science/how-bomb-cyclones-form-and-create-hazardous-conditions",
+   "https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast",
+   "https://www.severe-weather.eu/global-weather/powerful-noreaster-bomb-cyclone-northeast-mid-atlantic-snow-storm-brooke-december-2026-mk/",
+   "https://watchers.news/2026/12/29/east-coast-noreaster-bomb-cyclone/"
+  ],
+  "variety": {
+   "hook_type": "object close-up: a brass barometer needle plunging across the dial in a snowstorm window",
+   "structure": "needle hook, rewind, 26 mb counter with 24 h clock, bomb zone on the dial, anemometer and blowing snow, schematic coast map with low-pressure marker, needle again, loop to the dial",
+   "opening_shot": "huge brass barometer dial filling the frame, needle swinging down, snow streaking behind",
+   "palette": "warm brass + burl wood, storm navy window, red bomb zone",
+   "music": "soft warm keys + recorded effects",
+   "captions": "white, gold keyword, y 1330",
+   "transitions": "one continuous camera take, no cuts",
+   "length_s": 26.67,
+   "cover_layout": "two lines top: NEEDLE / FALLS over the dial",
+   "delivery": "af_heart x1.08"
+  },
+  "self_review": {
+   "opening_check": "PASS 47.3/40.6 on final",
+   "motion_check": "no dead stretch (avg motion 14.18)",
+   "fix_pass": "1: black patch from overlapping wall boxes at 11-20 s re-rendered (286 frames); glass dome and gloss removed after Sanjay said the transparent look was overdone"
+  },
+  "modes_used": [
+   "noise",
+   "pbr",
+   "soft_shadows",
+   "gi",
+   "fresnel (brass, wood)"
+  ],
+  "modes_not_used": "refraction and caustics: no glass or water in this set (dome removed on purpose)",
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "assets": [],
+  "assets_note": "Poly Haven api returned 403 (blocked), every object procedural"
+ },
+ {
   "file": "2-fireworks-colors.mp4",
   "cover": "2-fireworks-colors.jpg",
   "slot": "explainer",

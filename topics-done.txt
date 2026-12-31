@@ -93,3 +93,5 @@ What Happens When Confetti Hits Times Square: about 3,000 lb thrown by hand, ~70
 What Happens When Earth Is Closest to the Sun: perihelion Jan 3 2027 02:33 UTC (Sat Jan 2, 9:33 PM ET), ~91.4M mi vs ~94.5M mi in July, Sun ~3% bigger, light ~7% stronger, 23.4 deg tilt causes seasons, S. Hemisphere summer, Earth fastest, N. winter shortest ~89 days (Heliotempo, StarScoped, Explore Scientific); trend: perihelion in 3 days [What Happens If series, Blender]
 
 Why Every Firework Color Is Burning Metal: strontium red, barium green, sodium yellow, copper blue, blue hardest (overheating washes it to white, sky already blue), electrons excited then release light (PBS NOVA, The Conversation); trend: New Year's Eve fireworks tonight [explainer, Blender]
+
+What Happens When Pressure Falls 26 Millibars: bomb cyclone = about 24 mb in 24 h (PBS NewsHour, Fox Weather), post-Christmas nor'easter dropped about 26 mb in a day, off South Carolina to near Delaware Bay (Severe Weather Europe, The Watchers/NOAA WPC); trend: East Coast bomb cyclone this week [What Happens If series, Blender]
