@@ -91,3 +91,5 @@ What Happens If Freezing Rain Hits a Power Line: supercooled drops freeze on con
 What Happens When Confetti Hits Times Square: about 3,000 lb thrown by hand, ~70 boxes x ~45 lb, 2-in recycled biodegradable flame-retardant tissue, from ~20 s before to ~30 s after midnight (NBC New York, NY1); trend: New Year's Eve tomorrow [What Happens If series, Blender]
 
 What Happens When Earth Is Closest to the Sun: perihelion Jan 3 2027 02:33 UTC (Sat Jan 2, 9:33 PM ET), ~91.4M mi vs ~94.5M mi in July, Sun ~3% bigger, light ~7% stronger, 23.4 deg tilt causes seasons, S. Hemisphere summer, Earth fastest, N. winter shortest ~89 days (Heliotempo, StarScoped, Explore Scientific); trend: perihelion in 3 days [What Happens If series, Blender]
+
+Why Every Firework Color Is Burning Metal: strontium red, barium green, sodium yellow, copper blue, blue hardest (overheating washes it to white, sky already blue), electrons excited then release light (PBS NOVA, The Conversation); trend: New Year's Eve fireworks tonight [explainer, Blender]

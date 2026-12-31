@@ -677,6 +677,23 @@
     "cover_layout": "two lines top: SUN IS / CLOSEST over the Sun",
     "delivery": "af_heart x1.08"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "file": "2-fireworks-colors.mp4",
+   "title": "Why Every Firework Color Is Burning Metal",
+   "variety": {
+    "hook_type": "object close-up: a giant firework burst over a night harbor with metal-salt jars in front",
+    "structure": "hook burst, shell cutaway with stars, electron orrery, jar-by-jar colours with matching bursts, blue-is-hard mini-hook, blue on blue sky, rare blue, finale, safe-distance pull-back, loop to the hook burst",
+    "opening_shot": "huge red firework burst above skyline with jars at the frame edge",
+    "palette": "night navy + firework colours, brass, orange cones",
+    "music": "soft warm keys + recorded effects",
+    "captions": "white, gold keyword, y 1330",
+    "transitions": "one continuous camera take, no cuts",
+    "length_s": 41.6,
+    "cover_layout": "two lines top: METAL / ON FIRE over the burst",
+    "delivery": "af_heart x1.08"
+   }
   }
  ],
  "long": [
