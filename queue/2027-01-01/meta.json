@@ -1,0 +1,73 @@
+[
+ {
+  "file": "2-quadrantids-lost-constellation.mp4",
+  "cover": "2-quadrantids-lost-constellation.jpg",
+  "slot": "explainer",
+  "style": "blender",
+  "length_s": 31.17,
+  "title": "The Meteor Shower Named for a Lost Constellation",
+  "cover_text": "STARS FALLING",
+  "hook": "A brass quadrant hangs under a sky of falling stars.",
+  "description": "The Quadrantid meteor shower peaks the night of Sunday, January 3 into Monday, January 4. Its debris trail comes from an asteroid called 2003 EH1, the peak lasts only about six hours, and under dark skies in the US you can expect around 25 meteors an hour. The name comes from Quadrans Muralis, a constellation that no longer exists, named for the mural quadrant, a wall-mounted brass tool for measuring star positions. Best viewing is after midnight, before dawn Monday. Our scene is a stylized model. Subscribe for one strange true story every night.\n#quadrantids #meteorshower #astronomy #space #shorts",
+  "tags": [
+   "quadrantids",
+   "meteor shower",
+   "meteor shower january 2027",
+   "astronomy",
+   "night sky",
+   "space facts",
+   "constellation",
+   "shooting stars"
+  ],
+  "source_tag": "Trend: Quadrantid meteor shower peak Jan 3-4 2027 (first big shower of the year), New Year week. Facts confirmed in 2+ pages: EarthSky, Farmer's Almanac, IBTimes (peak Jan 3-4, asteroid 2003 EH1, peak about 6 h, AMS about 25/h dark skies, thin waning crescent moon, Quadrans Muralis constellation no longer exists); Wikipedia and Constellation Guide (Quadrans Muralis = mural quadrant, shower still named after it). Left out single-source speed claim. No politics, no real person.",
+  "sources": [
+   "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+   "https://www.farmersalmanac.com/quadrantid-meteor-shower",
+   "https://www.ibtimes.co.uk/2027-quadrantid-meteor-shower-us-peak-1841753",
+   "https://en.wikipedia.org/wiki/Quadrans_Muralis",
+   "https://www.constellation-guide.com/constellations/former-constellations/quadrans-muralis"
+  ],
+  "variety": {
+   "hook_type": "object close-up: a brass mural quadrant in front of a star field with meteor streaks",
+   "structure": "hook streaks, asteroid trail, six-hour peak at the glass ball, 25 per hour, lost constellation, quadrant pointer sweep, name kept, after-midnight sky, loop to the quadrant",
+   "opening_shot": "huge brass quadrant against stars with two streaks already crossing",
+   "palette": "night navy + brass gold, walnut desk, glass sphere",
+   "music": "soft warm keys + recorded effects",
+   "captions": "white, gold keyword, y 1330",
+   "transitions": "one continuous camera take, no cuts",
+   "length_s": 31.17,
+   "cover_layout": "two lines top: STARS / FALLING over the quadrant",
+   "delivery": "af_heart x1.1"
+  },
+  "self_review": {
+   "opening_check": "PASS 30.1/33.2 on final",
+   "motion_check": "no dead stretch (avg motion 13.03)",
+   "fix_pass": "1: camera segment 17-22 s had entered the glass ball (black frames); re-rendered only frames 510-656"
+  },
+  "modes_used": [
+   "noise",
+   "pbr",
+   "soft_shadows",
+   "gi",
+   "fresnel (brass, walnut, glass)",
+   "refraction (glass ball)"
+  ],
+  "modes_not_used": "caustics: no sunlight, night scene",
+  "quality_review": {
+   "1": "PASS",
+   "2": "PASS",
+   "3": "PASS",
+   "4": "PASS",
+   "5": "PASS",
+   "6": "PASS",
+   "7": "PASS",
+   "8": "PASS",
+   "9": "PASS",
+   "10": "PASS",
+   "11": "PASS",
+   "12": "PASS"
+  },
+  "assets": [],
+  "assets_note": "Poly Haven api returned 403 (blocked), every object procedural"
+ }
+]

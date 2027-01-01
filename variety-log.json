@@ -711,6 +711,22 @@
     "cover_layout": "two lines top: NEEDLE / FALLS over the dial",
     "delivery": "af_heart x1.08"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "The Meteor Shower Named for a Lost Constellation",
+   "variety": {
+    "hook_type": "object close-up: a brass mural quadrant in front of a star field with meteor streaks",
+    "structure": "hook streaks, asteroid trail, six-hour peak at the glass ball, 25 per hour, lost constellation, quadrant pointer sweep, name kept, after-midnight sky, loop to the quadrant",
+    "opening_shot": "huge brass quadrant against stars with two streaks already crossing",
+    "palette": "night navy + brass gold, walnut desk, glass sphere",
+    "music": "soft warm keys + recorded effects",
+    "captions": "white, gold keyword, y 1330",
+    "transitions": "one continuous camera take, no cuts",
+    "length_s": 31.17,
+    "cover_layout": "two lines top: STARS / FALLING over the quadrant",
+    "delivery": "af_heart x1.1"
+   }
   }
  ],
  "long": [

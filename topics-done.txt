@@ -95,3 +95,5 @@ What Happens When Earth Is Closest to the Sun: perihelion Jan 3 2027 02:33 UTC (
 Why Every Firework Color Is Burning Metal: strontium red, barium green, sodium yellow, copper blue, blue hardest (overheating washes it to white, sky already blue), electrons excited then release light (PBS NOVA, The Conversation); trend: New Year's Eve fireworks tonight [explainer, Blender]
 
 What Happens When Pressure Falls 26 Millibars: bomb cyclone = about 24 mb in 24 h (PBS NewsHour, Fox Weather), post-Christmas nor'easter dropped about 26 mb in a day, off South Carolina to near Delaware Bay (Severe Weather Europe, The Watchers/NOAA WPC); trend: East Coast bomb cyclone this week [What Happens If series, Blender]
+
+What Happens When a Meteor Shower Outlives Its Constellation: Quadrantids peak Jan 3-4 2027 (EarthSky, Farmers' Almanac, IBTimes), asteroid 2003 EH1, ~6 h peak, ~25/h dark US skies, Quadrans Muralis = mural quadrant, no longer a constellation (Wikipedia, Constellation Guide); trend: first major shower of the year [explainer, Blender]
