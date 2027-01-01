@@ -1,19 +1,43 @@
 {
- "generated_utc": "2026-12-31T09:31:31.131957Z",
+ "generated_utc": "2027-01-01T09:53:11.397469Z",
  "errors": [],
  "channel": {
-  "viewCount": "83976",
+  "viewCount": "85830",
   "subscriberCount": "77",
   "hiddenSubscriberCount": false,
-  "videoCount": "96"
+  "videoCount": "98"
  },
  "videos_public": [
+  {
+   "id": "-PeZL3mKaNE",
+   "title": "Why Every Firework Color Is Burning Metal",
+   "published": "2027-01-01T00:33:10Z",
+   "duration": "PT42S",
+   "views": 905,
+   "likes": 11,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
+  {
+   "id": "m-N19bYTrQM",
+   "title": "What Happens When Pressure Falls 26 Millibars",
+   "published": "2026-12-31T23:04:51Z",
+   "duration": "PT27S",
+   "views": 90,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "upload_status": "processed",
+   "reject_reason": null
+  },
   {
    "id": "gQzwWk9LMOU",
    "title": "What Happens When Confetti Hits Times Square",
    "published": "2026-12-31T00:33:09Z",
    "duration": "PT30S",
-   "views": 950,
+   "views": 1007,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -25,8 +49,8 @@
    "title": "What Happens When Earth Is Closest to the Sun",
    "published": "2026-12-30T23:07:38Z",
    "duration": "PT43S",
-   "views": 323,
-   "likes": 2,
+   "views": 864,
+   "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -37,8 +61,8 @@
    "title": "What Happens If Freezing Rain Hits a Power Line",
    "published": "2026-12-29T23:03:52Z",
    "duration": "PT41S",
-   "views": 119,
-   "likes": 0,
+   "views": 126,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -49,7 +73,7 @@
    "title": "Why Boiling Water Turns to Snow in Mid-Air",
    "published": "2026-12-29T00:36:26Z",
    "duration": "PT31S",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -61,7 +85,7 @@
    "title": "Why Boiling Water Turns to Snow in Mid-Air",
    "published": "2026-12-29T00:33:26Z",
    "duration": "PT31S",
-   "views": 1072,
+   "views": 1081,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -73,7 +97,7 @@
    "title": "What Happens If You Salt Ice in Deep Cold",
    "published": "2026-12-28T23:05:43Z",
    "duration": "PT42S",
-   "views": 1008,
+   "views": 1012,
    "likes": 18,
    "comments": 0,
    "privacy": "public",
@@ -85,7 +109,7 @@
    "title": "Edison's New Year's Eve Night of 53 Lamps",
    "published": "2026-12-28T00:34:10Z",
    "duration": "PT28S",
-   "views": 24,
+   "views": 28,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -97,7 +121,7 @@
    "title": "What Happens If You Stay Awake for 24 Hours",
    "published": "2026-12-27T23:05:28Z",
    "duration": "PT25S",
-   "views": 992,
+   "views": 995,
    "likes": 34,
    "comments": 0,
    "privacy": "public",
@@ -121,8 +145,8 @@
    "title": "What Happens If You Touch a Lit Sparkler",
    "published": "2026-12-26T23:03:45Z",
    "duration": "PT24S",
-   "views": 982,
-   "likes": 3,
+   "views": 986,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -169,7 +193,7 @@
    "title": "What Happens If You Pop Champagne",
    "published": "2026-12-24T23:03:20Z",
    "duration": "PT28S",
-   "views": 940,
+   "views": 941,
    "likes": 17,
    "comments": 0,
    "privacy": "public",
@@ -217,7 +241,7 @@
    "title": "What Happens If You Fly With Frost on the Wing",
    "published": "2026-12-22T23:02:48Z",
    "duration": "PT26S",
-   "views": 1003,
+   "views": 1006,
    "likes": 15,
    "comments": 0,
    "privacy": "public",
@@ -290,7 +314,7 @@
    "published": "2026-12-19T23:02:29Z",
    "duration": "PT25S",
    "views": 971,
-   "likes": 11,
+   "likes": 10,
    "comments": 0,
    "privacy": "public",
    "upload_status": "processed",
@@ -361,7 +385,7 @@
    "title": "What Happens If 70,000 Fans Jump at Once",
    "published": "2026-12-15T23:01:15Z",
    "duration": "PT29S",
-   "views": 1073,
+   "views": 1074,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -409,7 +433,7 @@
    "title": "What Happens If You Breathe Moon Dust",
    "published": "2026-12-13T23:02:45Z",
    "duration": "PT28S",
-   "views": 1131,
+   "views": 1133,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -421,7 +445,7 @@
    "title": "The First Airplane Flipped With a Man Inside",
    "published": "2026-12-13T00:33:24Z",
    "duration": "PT24S",
-   "views": 1004,
+   "views": 1006,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -433,7 +457,7 @@
    "title": "What Happens If You Lose 40% of Your Blood",
    "published": "2026-12-12T23:02:56Z",
    "duration": "PT26S",
-   "views": 1050,
+   "views": 1051,
    "likes": 22,
    "comments": 0,
    "privacy": "public",
@@ -583,30 +607,6 @@
    "privacy": "public",
    "upload_status": "processed",
    "reject_reason": null
-  },
-  {
-   "id": "aFieeMsqMY8",
-   "title": "What Happens If Your Spacesuit Fails",
-   "published": "2026-12-02T23:02:00Z",
-   "duration": "PT27S",
-   "views": 1026,
-   "likes": 17,
-   "comments": 1,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
-  },
-  {
-   "id": "aN0zG80NKeA",
-   "title": "The Bennington Triangle: What Happened to Paula Welden?",
-   "published": "2026-12-02T02:03:42Z",
-   "duration": "PT9M4S",
-   "views": 16,
-   "likes": 0,
-   "comments": 1,
-   "privacy": "public",
-   "upload_status": "processed",
-   "reject_reason": null
   }
  ],
  "by_video_7d": {
@@ -624,68 +624,68 @@
   ],
   "rows": [
    [
+    "cndGQZxqqu0",
+    1061,
+    648,
+    191,
+    15,
+    50.42,
+    3,
+    13,
+    0,
+    0
+   ],
+   [
     "1yFkmOkTlx0",
-    994,
-    595,
+    997,
+    596,
     178,
     15,
-    63.07000000000001,
+    63.190000000000005,
     0,
     12,
     0,
     0
    ],
    [
+    "NQMXmsQaweA",
+    996,
+    678,
+    312,
+    26,
+    62.79,
+    0,
+    18,
+    0,
+    0
+   ],
+   [
     "LtcRaSB06hU",
-    994,
+    992,
     643,
     273,
     24,
-    96.62,
+    96.61,
     1,
     34,
     0,
     0
    ],
    [
-    "cndGQZxqqu0",
-    992,
-    607,
-    176,
-    15,
-    49.44,
-    2,
-    11,
-    0,
-    0
-   ],
-   [
     "W-jSq28k6ME",
-    977,
-    596,
+    981,
+    597,
     173,
     15,
-    62.7,
+    62.75999999999999,
     0,
     3,
     0,
     0
    ],
    [
-    "3hqmhH2V9wA",
-    936,
-    517,
-    135,
-    13,
-    49.08,
-    0,
-    17,
-    0,
-    0
-   ],
-   [
     "tmsL_DNKTyY",
-    909,
+    910,
     333,
     91,
     12,
@@ -696,50 +696,26 @@
     0
    ],
    [
-    "NQMXmsQaweA",
-    755,
-    509,
-    251,
-    28,
-    67.64,
-    0,
+    "3hqmhH2V9wA",
+    428,
+    236,
+    60,
     13,
-    0,
-    0
-   ],
-   [
-    "EKy8ler6XzQ",
-    547,
-    316,
-    82,
-    13,
-    48.08,
+    47.07,
     0,
     9,
     0,
     0
    ],
    [
-    "97S5OV3sj4Q",
-    186,
-    108,
-    39,
-    18,
-    65.89,
+    "EKy8ler6XzQ",
+    339,
+    193,
+    49,
+    13,
+    47.54,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    "wd5QC3ggU8I",
-    138,
-    70,
-    26,
-    17,
-    68.65,
-    0,
-    0,
+    4,
     0,
     0
    ],
@@ -756,48 +732,72 @@
     0
    ],
    [
-    "1JZqE1P-zhs",
-    76,
-    38,
+    "tu4uQ2kWr1g",
+    104,
+    21,
     11,
-    13,
-    51.31,
+    27,
+    66.19,
     0,
-    2,
+    0,
+    0,
+    0
+   ],
+   [
+    "97S5OV3sj4Q",
+    39,
+    17,
+    7,
+    21,
+    75.44,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "wd5QC3ggU8I",
+    32,
+    13,
+    5,
+    16,
+    66.4,
+    0,
+    0,
     0,
     0
    ],
    [
     "5XvEQJCLxh8",
-    23,
-    11,
-    3,
-    16,
-    58.29,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "PGb4zGTHgrc",
-    18,
-    11,
-    2,
+    24,
     12,
-    45.82,
+    4,
+    16,
+    60.01,
     0,
     0,
     0,
     0
    ],
    [
-    "tjpKFu_p-cY",
-    13,
-    9,
-    2,
-    14,
-    60.6,
+    "1JZqE1P-zhs",
+    17,
+    3,
+    1,
+    8,
+    33.67,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "ODC43dsiAt8",
+    7,
+    5,
+    1,
+    20,
+    67.21,
     0,
     0,
     0,
@@ -805,7 +805,7 @@
    ],
    [
     "k14jzkc8KDc",
-    6,
+    7,
     3,
     0,
     16,
@@ -840,12 +840,12 @@
     0
    ],
    [
-    "6MDYXcHxWVI",
+    "VQnv7FZXeTc",
     3,
-    1,
+    2,
     0,
-    5,
-    21.15,
+    25,
+    90.15,
     0,
     0,
     0,
@@ -864,12 +864,12 @@
     0
    ],
    [
-    "0zNpmGZwtIs",
+    "6MDYXcHxWVI",
     2,
-    1,
     0,
-    16,
-    62.33,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -888,24 +888,36 @@
     0
    ],
    [
-    "HChLvD71Y9o",
-    2,
-    1,
-    0,
-    12,
-    42.86,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "aFieeMsqMY8",
     2,
     1,
     0,
     1,
     7.04,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "bVMS2md7Dfw",
+    2,
+    1,
+    0,
+    6,
+    22.93,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "nsewuA6BzeE",
+    2,
+    2,
+    0,
+    25,
+    5.2,
     0,
     0,
     0,
@@ -925,6 +937,18 @@
    ],
    [
     "-wP4No1l0wc",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "0zNpmGZwtIs",
     1,
     0,
     0,
@@ -972,12 +996,24 @@
     0
    ],
    [
-    "ODC43dsiAt8",
+    "PGb4zGTHgrc",
     1,
     1,
     0,
-    7,
-    22.75,
+    5,
+    21.48,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "SOdJ7OFiHo0",
+    1,
+    1,
+    0,
+    0,
+    0.75,
     0,
     0,
     0,
@@ -996,36 +1032,12 @@
     0
    ],
    [
-    "VQnv7FZXeTc",
-    1,
-    1,
-    0,
-    26,
-    96.07,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "VRKBvkMlwn0",
     1,
     1,
     0,
     27,
     100,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "aVBDJT-Bqxw",
-    1,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -1044,24 +1056,12 @@
     0
    ],
    [
-    "bVMS2md7Dfw",
+    "tjpKFu_p-cY",
+    1,
     1,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "nsewuA6BzeE",
-    1,
-    0,
-    0,
-    0,
-    0,
+    4,
+    20.25,
     0,
     0,
     0,
@@ -1082,6 +1082,18 @@
    [
     "y1G5DlpuqOw",
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "1kfidDVWTVw",
+    0,
     0,
     0,
     0,
@@ -1133,11 +1145,11 @@
    ],
    [
     "VQnv7FZXeTc",
-    1129,
-    638,
+    1131,
+    639,
     211,
     18,
-    64.78,
+    64.81,
     0,
     16,
     0,
@@ -1145,7 +1157,7 @@
    ],
    [
     "k14jzkc8KDc",
-    1092,
+    1093,
     526,
     151,
     14,
@@ -1169,11 +1181,11 @@
    ],
    [
     "bVMS2md7Dfw",
-    1067,
-    584,
+    1068,
+    585,
     276,
     25,
-    88.99,
+    88.87,
     2,
     6,
     0,
@@ -1188,6 +1200,18 @@
     87.86,
     0,
     9,
+    0,
+    0
+   ],
+   [
+    "cndGQZxqqu0",
+    1061,
+    648,
+    191,
+    15,
+    50.42,
+    3,
+    13,
     0,
     0
    ],
@@ -1241,9 +1265,9 @@
    ],
    [
     "wd5QC3ggU8I",
-    1012,
+    1015,
     560,
-    204,
+    205,
     18,
     75.12,
     1,
@@ -1300,6 +1324,18 @@
     0
    ],
    [
+    "1JZqE1P-zhs",
+    999,
+    577,
+    163,
+    14,
+    54.22,
+    0,
+    15,
+    0,
+    0
+   ],
+   [
     "aoM2kExhcZM",
     998,
     577,
@@ -1336,36 +1372,36 @@
     0
    ],
    [
-    "1JZqE1P-zhs",
-    994,
-    577,
-    163,
-    14,
-    54.22,
-    0,
-    15,
-    0,
-    0
-   ],
-   [
     "1yFkmOkTlx0",
-    994,
-    595,
+    997,
+    596,
     178,
     15,
-    63.07000000000001,
+    63.190000000000005,
     0,
     12,
     0,
     0
    ],
    [
+    "NQMXmsQaweA",
+    996,
+    678,
+    312,
+    26,
+    62.79,
+    0,
+    18,
+    0,
+    0
+   ],
+   [
     "LtcRaSB06hU",
-    994,
+    992,
     643,
     273,
     24,
-    96.62,
+    96.61,
     1,
     34,
     0,
@@ -1384,18 +1420,6 @@
     0
    ],
    [
-    "cndGQZxqqu0",
-    992,
-    607,
-    176,
-    15,
-    49.44,
-    2,
-    11,
-    0,
-    0
-   ],
-   [
     "K23NTWkeYSk",
     983,
     434,
@@ -1409,11 +1433,11 @@
    ],
    [
     "W-jSq28k6ME",
-    977,
-    596,
+    981,
+    597,
     173,
     15,
-    62.7,
+    62.75999999999999,
     0,
     3,
     0,
@@ -1481,11 +1505,11 @@
    ],
    [
     "3hqmhH2V9wA",
-    936,
-    517,
-    135,
+    940,
+    518,
+    136,
     13,
-    49.08,
+    49.11,
     0,
     17,
     0,
@@ -1493,7 +1517,7 @@
    ],
    [
     "tmsL_DNKTyY",
-    909,
+    910,
     333,
     91,
     12,
@@ -1512,18 +1536,6 @@
     52.92,
     2,
     6,
-    0,
-    0
-   ],
-   [
-    "NQMXmsQaweA",
-    755,
-    509,
-    251,
-    28,
-    67.64,
-    0,
-    13,
     0,
     0
    ],
@@ -1553,13 +1565,13 @@
    ],
    [
     "FMqw9Y-s1OI",
-    330,
-    129,
-    56,
-    17,
-    78.1,
+    127,
+    61,
+    14,
+    12,
+    52.629999999999995,
     0,
-    1,
+    0,
     0,
     0
    ],
@@ -1570,6 +1582,18 @@
     11,
     10,
     37.12,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "tu4uQ2kWr1g",
+    104,
+    21,
+    11,
+    27,
+    66.19,
     0,
     0,
     0,
@@ -1588,60 +1612,12 @@
     0
    ],
    [
-    "aFieeMsqMY8",
-    36,
-    17,
-    5,
-    14,
-    54.97,
-    0,
-    1,
-    0,
-    0
-   ],
-   [
-    "SOdJ7OFiHo0",
-    28,
-    13,
-    3,
-    16,
-    58.46,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
     "5XvEQJCLxh8",
-    23,
-    11,
-    3,
+    24,
+    12,
+    4,
     16,
-    58.29,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "6Ej0l0sWsx4",
-    14,
-    9,
-    2,
-    17,
-    62.66,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "aN0zG80NKeA",
-    13,
-    11,
-    21,
-    115,
-    21.24,
+    60.01,
     0,
     0,
     0,
@@ -1660,48 +1636,24 @@
     0
    ],
    [
-    "xc2hxllvaWs",
+    "aN0zG80NKeA",
+    12,
+    10,
+    11,
+    70,
+    13.03,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "6Ej0l0sWsx4",
     11,
     6,
-    0,
-    8,
-    29.94,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "GXnKlS_62-w",
-    7,
     2,
-    0,
-    3,
-    12.04,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "j9wlLStUrkY",
-    7,
-    2,
-    0,
-    15,
-    55.1,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    "lfyNQvCDPT0",
-    6,
-    4,
-    0,
-    11,
-    42.79,
+    19,
+    70.36,
     0,
     0,
     0,
@@ -1709,11 +1661,71 @@
    ],
    [
     "nsewuA6BzeE",
+    8,
+    6,
+    12,
+    121,
+    24.22,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "ODC43dsiAt8",
+    7,
+    5,
+    1,
+    20,
+    67.21,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "aFieeMsqMY8",
+    7,
+    4,
+    0,
+    8,
+    30.45,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "SOdJ7OFiHo0",
     6,
     4,
-    11,
-    168,
-    33.74,
+    0,
+    6,
+    24.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "U5CqD3rldzc",
+    5,
+    1,
+    0,
+    33,
+    80.48,
+    1,
+    -1,
+    0,
+    0
+   ],
+   [
+    "fyklEAea7ik",
+    5,
+    2,
+    0,
+    6,
+    24.98,
     0,
     0,
     0,
@@ -1729,12 +1741,6 @@
    "subscribersLost"
   ],
   "rows": [
-   [
-    "2026-12-03",
-    285,
-    0,
-    0
-   ],
    [
     "2026-12-04",
     133,
@@ -1875,7 +1881,7 @@
    ],
    [
     "2026-12-27",
-    783,
+    779,
     0,
     0
    ],
@@ -1884,6 +1890,12 @@
     2239,
     3,
     1
+   ],
+   [
+    "2026-12-29",
+    450,
+    1,
+    0
    ]
   ]
  },
@@ -1895,26 +1907,26 @@
   "rows": [
    [
     "SHORTS",
-    7418
+    6745
    ],
    [
     "YT_SEARCH",
-    223
+    266
    ],
    [
     "YT_OTHER_PAGE",
-    60
+    58
    ],
    [
     "YT_CHANNEL",
-    7
+    9
+   ],
+   [
+    "EXT_URL",
+    3
    ],
    [
     "NO_LINK_OTHER",
-    2
-   ],
-   [
-    "SUBSCRIBER",
     2
    ],
    [
@@ -1935,19 +1947,15 @@
   "rows": [
    [
     "US",
-    4925
+    4395
    ],
    [
     "IN",
-    419
+    404
    ],
    [
     "PH",
-    311
-   ],
-   [
-    "GB",
-    235
+    285
    ],
    [
     "ID",
@@ -1955,15 +1963,19 @@
    ],
    [
     "CA",
-    207
+    202
+   ],
+   [
+    "GB",
+    188
    ],
    [
     "AU",
-    110
+    93
    ],
    [
     "ZA",
-    20
+    36
    ],
    [
     "DE",
@@ -1983,23 +1995,23 @@
   "rows": [
    [
     "US",
-    26305
+    26406
    ],
    [
     "PH",
-    1562
+    1526
    ],
    [
     "IN",
-    1366
+    1410
    ],
    [
     "CA",
-    705
+    721
    ],
    [
     "GB",
-    514
+    532
    ],
    [
     "AU",
@@ -2011,7 +2023,7 @@
    ],
    [
     "ZA",
-    46
+    62
    ],
    [
     "DE",
@@ -2032,8 +2044,13 @@
   "rows": [
    [
     "YT_SEARCH",
-    5,
+    6,
     4
+   ],
+   [
+    "YT_OTHER_PAGE",
+    1,
+    0
    ],
    [
     "EXT_URL",
@@ -2071,35 +2088,6 @@
    ]
   ]
  },
- "long_traffic_aN0zG80NKeA": {
-  "cols": [
-   "insightTrafficSourceType",
-   "views",
-   "estimatedMinutesWatched"
-  ],
-  "rows": [
-   [
-    "YT_SEARCH",
-    10,
-    11
-   ],
-   [
-    "NO_LINK_OTHER",
-    1,
-    0
-   ],
-   [
-    "YT_OTHER_PAGE",
-    1,
-    0
-   ],
-   [
-    "EXT_URL",
-    1,
-    9
-   ]
-  ]
- },
  "retention_by_age_gender_7d": {
   "cols": [
    "ageGroup",
@@ -2110,57 +2098,57 @@
    [
     "age13-17",
     "female",
-    3.8
+    4.1
    ],
    [
     "age13-17",
     "male",
-    16.9
+    14.6
    ],
    [
     "age18-24",
     "female",
-    2.3
+    2.5
    ],
    [
     "age18-24",
     "male",
-    12.3
+    12.5
    ],
    [
     "age25-34",
     "female",
-    7.1
+    7.9
    ],
    [
     "age25-34",
     "male",
-    25.2
+    26.3
    ],
    [
     "age35-44",
     "female",
-    8.7
+    8.9
    ],
    [
     "age35-44",
     "male",
-    12.4
+    12.8
    ],
    [
     "age45-54",
     "female",
-    3.4
+    3.1
    ],
    [
     "age45-54",
     "male",
-    6.5
+    6
    ],
    [
     "age55-64",
     "male",
-    1.4
+    1.5
    ]
   ]
  },
@@ -2331,14 +2319,6 @@
    "author": "@Thump3r118",
    "text": "and we all know she was actually with Doctor Who those days",
    "published": "2026-11-22T16:35:16Z",
-   "replies": 1
-  },
-  {
-   "thread_id": "Ugy9ybySAaqqJ0JH1Ot4AaABAg",
-   "video_id": "fYeBXgHZAxc",
-   "author": "@AddisonPluto-zy8ef",
-   "text": "It\u2019s that\u2019s my real",
-   "published": "2026-11-22T15:04:38Z",
    "replies": 1
   },
   {
